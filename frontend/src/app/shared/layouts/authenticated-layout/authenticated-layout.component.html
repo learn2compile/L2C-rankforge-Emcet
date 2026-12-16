@@ -1,0 +1,8 @@
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<app-desktop-sidebar [attr.inert]="drawerOpen() ? '' : null" (signOut)="signOut()" />
+<div class="body" [attr.inert]="drawerOpen() ? '' : null">
+  <app-header [pageTitle]="pageTitle()" [menuOpen]="drawerOpen()" (menuToggle)="openDrawer()" />
+  <main id="main-content" class="main" tabindex="-1"><router-outlet /></main>
+</div>
+<app-mobile-bottom-nav [attr.inert]="drawerOpen() ? '' : null" />
+<app-mobile-menu-drawer [open]="drawerOpen()" (closed)="closeDrawer()" (signOut)="signOut()" />

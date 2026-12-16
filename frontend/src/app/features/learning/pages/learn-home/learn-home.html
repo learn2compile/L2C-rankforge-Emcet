@@ -1,0 +1,88 @@
+<div class="page">
+  <header class="heading">
+    <div>
+      <p class="eyebrow">Learn</p>
+      <h1>Learning home</h1>
+      <p class="lede">Pick up where you left off, check today's plan and see how each subject is going.</p>
+    </div>
+    <app-learn-tabs />
+  </header>
+
+  <!-- Continue learning -->
+  @if (syllabus.overview()) {
+    @if (resume(); as r) {
+      <section class="resume" [class]="theme(r.subject.code).cssClass" aria-labelledby="resume-title">
+        <span class="badge" aria-hidden="true">{{ theme(r.subject.code).letter }}</span>
+        <div class="resume-text">
+          <p class="label">{{ r.started ? 'Continue learning' : 'Start learning' }} · {{ r.subject.name }}</p>
+          <h2 id="resume-title">{{ r.subject.nextTopic?.name }}</h2>
+          @if (r.subject.nextTopic?.chapter) { <p class="meta">in {{ r.subject.nextTopic?.chapter }}</p> }
+        </div>
+        <a class="cta" [routerLink]="['/learn/subjects', r.subject.code]">Open subject<app-icon name="chevron-right" /></a>
+      </section>
+    } @else if (syllabus.overview()!.subjects.length) {
+      <section class="resume done" aria-label="Syllabus complete">
+        <app-icon name="check" /><p>You have completed every topic in the syllabus outline. Great work.</p>
+      </section>
+    }
+  } @else if (syllabus.overviewError()) {
+    <app-error-state title="Could not load your syllabus" [message]="syllabus.overviewError()" (retry)="loadSyllabus()" />
+  } @else {
+    <app-loading-state label="Loading your syllabus" [count]="1" />
+  }
+
+  <!-- Today's plan -->
+  @if (today(); as t) {
+    <section class="today" aria-labelledby="today-title">
+      <div class="section-head">
+        <h2 id="today-title">Today's plan</h2>
+        <a routerLink="/learn/study-plan">Open study plan<app-icon name="chevron-right" /></a>
+      </div>
+      <dl class="stats">
+        <div><dt>Missions</dt><dd>{{ t.done }} / {{ t.total }}</dd></div>
+        <div><dt>Streak</dt><dd>{{ t.plan.streak }} {{ t.plan.streak === 1 ? 'day' : 'days' }}</dd></div>
+        <div><dt>Level</dt><dd>{{ t.plan.xp.level }}</dd></div>
+        <div><dt>XP</dt><dd>{{ t.plan.xp.total }}</dd></div>
+      </dl>
+      <div class="goal">
+        <div class="goal-text"><span>Study time</span><strong>{{ t.plan.progress.minutes }} / {{ t.plan.goals.dailyMinutes }} min</strong></div>
+        <app-progress-bar [value]="t.minutesPercent" label="Daily study time goal" />
+      </div>
+      <div class="goal">
+        <div class="goal-text"><span>Questions</span><strong>{{ t.plan.progress.questions }} / {{ t.plan.goals.dailyQuestions }}</strong></div>
+        <app-progress-bar [value]="t.questionsPercent" label="Daily questions goal" />
+      </div>
+    </section>
+  } @else if (studyPlan.loadError()) {
+    <app-error-state title="Could not load today's plan" [message]="studyPlan.loadError()" (retry)="loadPlan()" />
+  } @else {
+    <app-loading-state label="Loading today's plan" [count]="1" />
+  }
+
+  <!-- Subject progress -->
+  @if (syllabus.overview(); as data) {
+    <section aria-labelledby="subjects-title">
+      <div class="section-head">
+        <h2 id="subjects-title">Subject progress</h2>
+        <a routerLink="/learn/subjects">All subjects<app-icon name="chevron-right" /></a>
+      </div>
+      @if (data.subjects.length) {
+        <ul class="subjects">
+          @for (s of data.subjects; track s.code) {
+            <li [class]="theme(s.code).cssClass">
+              <a [routerLink]="['/learn/subjects', s.code]">
+                <span class="badge small" aria-hidden="true">{{ theme(s.code).letter }}</span>
+                <span class="name">{{ s.name }}<small>{{ s.topicsCompleted }} of {{ s.topicsTotal }} topics</small></span>
+                <strong>{{ s.progressPercent }}%</strong>
+                <app-progress-bar class="bar" [value]="s.progressPercent" [label]="s.name + ' progress'" />
+              </a>
+            </li>
+          }
+        </ul>
+        <p class="fine-print">Overall: {{ data.overall.topicsCompleted }} of {{ data.overall.topicsTotal }} topics completed ({{ data.overall.progressPercent }}%). Topic lists follow the RankForge outline; confirm the official syllabus for your exam year.</p>
+      } @else {
+        <app-empty-state title="No subjects yet" message="The syllabus has not been set up. Please check back soon." />
+      }
+    </section>
+  }
+</div>

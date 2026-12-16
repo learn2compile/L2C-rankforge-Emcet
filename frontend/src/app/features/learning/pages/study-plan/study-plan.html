@@ -1,0 +1,315 @@
+
+<div class="study-page">
+  <!-- The shared authenticated shell provides navigation and header. -->
+  <div class="study-body">
+    <div class="page-container">
+      <ng-container *ngIf="plan() as p; else stateTpl">
+      <app-learn-tabs class="learn-tabs" />
+      <p class="plan-notice" role="alert" *ngIf="service.actionError()">{{ service.actionError() }}</p>
+      <!-- Page heading -->
+      <section class="page-heading">
+        <div>
+          <span class="eyebrow">YOUR PERSONAL LEARNING JOURNEY</span>
+          <h1>Your Study Plan <span class="heading-emoji">🗺️</span></h1>
+          <p>One mission at a time. One step closer to your dream college.</p>
+        </div>
+        <label class="exam-selector">
+          <span aria-hidden="true">🎯</span>
+          <select [ngModel]="exam.exam()" (ngModelChange)="changeExam($event)" aria-label="Select examination">
+            @for (option of exam.options; track option.code) { <option [value]="option.code">{{ option.label }}</option> }
+          </select>
+        </label>
+        <div class="today-date">
+          <span>📅</span>
+          <div>
+            <strong>{{ todayLabel }}</strong>
+            <small>Let's make today count!</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hero progress card -->
+      <section class="journey-hero">
+        <div class="hero-content">
+          <div class="hero-label">
+            <span class="live-dot"></span>
+            YOUR PREPARATION JOURNEY
+          </div>
+
+          <h2>You're building something<br /> <span>awesome!</span> 🚀</h2>
+          <p>Keep showing up every day. Your future self will thank you.</p>
+
+          <div class="hero-level">
+            <div class="level-icon">🏆</div>
+            <div class="level-info">
+              <div class="level-title">
+                <strong>Level {{ p.xp.level }} · Explorer</strong>
+                <span>{{ p.xp.total }} XP</span>
+              </div>
+              <div class="xp-track">
+                <div class="xp-fill" [style.width.%]="levelProgress()"></div>
+              </div>
+              <small>{{ p.xp.xpToNextLevel }} XP to reach Level {{ p.xp.level + 1 }}</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-planet">🌍</div>
+          <span class="floating-star star-one">⭐</span>
+          <span class="floating-star star-two">✨</span>
+          <span class="floating-star star-three">💫</span>
+          <div class="hero-rocket">🚀</div>
+        </div>
+      </section>
+
+      <!-- Daily goals -->
+      <section class="goals-section">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">YOUR DAILY TARGETS</span>
+            <h2>Today's goals 🎯</h2>
+          </div>
+          <button class="text-button" (click)="toggleGoalEditor()">
+            {{ showGoalEditor ? 'Close editor' : '✏️ Edit goals' }}
+          </button>
+        </div>
+
+        <div class="goal-editor" *ngIf="showGoalEditor">
+          <div class="goal-input">
+            <label for="minutesGoal">Study time target (minutes)</label>
+            <input id="minutesGoal" type="number" min="15" max="600"
+              [(ngModel)]="draftMinutes" />
+          </div>
+          <div class="goal-input">
+            <label for="questionsGoal">Question target</label>
+            <input id="questionsGoal" type="number" min="5" max="300"
+              [(ngModel)]="draftQuestions" />
+          </div>
+          <button class="save-goals-btn" [disabled]="service.busy()" (click)="saveGoals()">{{ service.busy() ? 'Saving…' : 'Save goals' }}</button>
+        </div>
+
+        <div class="goal-grid">
+          <article class="goal-card time-goal">
+            <div class="goal-top">
+              <div class="goal-icon">⏱️</div>
+              <span class="goal-tag">STUDY TIME</span>
+            </div>
+            <div class="goal-value">
+              {{ p.progress.minutes }} <small>/ {{ p.goals.dailyMinutes }} min</small>
+            </div>
+            <div class="goal-progress">
+              <div [style.width.%]="minuteProgress()"></div>
+            </div>
+            <p>{{ remainingMinutes() }} minutes left to reach your goal</p>
+          </article>
+
+          <article class="goal-card question-goal">
+            <div class="goal-top">
+              <div class="goal-icon">🧠</div>
+              <span class="goal-tag">QUESTIONS</span>
+            </div>
+            <div class="goal-value">
+              {{ p.progress.questions }} <small>/ {{ p.goals.dailyQuestions }} questions</small>
+            </div>
+            <div class="goal-progress">
+              <div [style.width.%]="questionProgress()"></div>
+            </div>
+            <p>{{ remainingQuestions() }} questions left to reach your goal</p>
+          </article>
+
+          <article class="goal-card mission-goal">
+            <div class="goal-top">
+              <div class="goal-icon">🏁</div>
+              <span class="goal-tag">MISSIONS</span>
+            </div>
+            <div class="goal-value">
+              {{ completedMissions() }} <small>/ {{ p.missions.length }} completed</small>
+            </div>
+            <div class="goal-progress">
+              <div [style.width.%]="missionProgress()"></div>
+            </div>
+            <p>Complete your missions to earn more XP</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Daily missions -->
+      <section class="missions-section">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">YOUR ACTION PLAN</span>
+            <h2>Today's missions ⚡</h2>
+            <p class="section-description">Finish these tasks to power up your preparation.</p>
+          </div>
+          <span class="mission-count">{{ completedMissions() }}/{{ p.missions.length }} DONE</span>
+        </div>
+
+        <div class="mission-list">
+          <article class="mission-card"
+            *ngFor="let mission of missionCards(); trackBy: trackById"
+            [class.mission-completed]="mission.completed">
+
+            <div class="mission-subject-icon" [ngClass]="mission.color">
+              {{ mission.icon }}
+            </div>
+
+            <div class="mission-details">
+              <div class="mission-meta">
+                <span [ngClass]="mission.color + '-text'">{{ mission.subject }}</span>
+                <span class="mission-dot">•</span>
+                <span>{{ mission.duration }} min</span>
+              </div>
+              <h3>{{ mission.title }}</h3>
+              <p>{{ mission.description }}</p>
+              <div class="mission-reward">⭐ {{ mission.xp }} XP</div>
+            </div>
+
+            <button class="mission-action"
+              [class.completed-action]="mission.completed"
+              [disabled]="mission.completed || service.busy()"
+              (click)="onMissionAction(mission)">
+              {{ missionActionLabel(mission) }}
+            </button>
+          </article>
+        </div>
+
+        <div class="bonus-mission">
+          <div class="bonus-icon">🎁</div>
+          <div>
+            <strong>Feeling motivated?</strong>
+            <p>Complete an extra {{ p.bonus.minutes }}-minute study session and earn {{ p.bonus.xp }} bonus XP. {{ p.bonus.completedToday }}/{{ p.bonus.maxPerDay }} claimed today.</p>
+          </div>
+          <button [disabled]="bonusRemaining() === 0 || service.busy()" (click)="claimBonus()">+ Bonus session</button>
+        </div>
+      </section>
+
+      <!-- Weekly streak -->
+      <section class="streak-section">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">CONSISTENCY IS YOUR SUPERPOWER</span>
+            <h2>Your weekly streak 🔥</h2>
+          </div>
+          <div class="streak-total">
+            <strong>🔥 {{ p.streak }} days</strong>
+            <small>Current streak</small>
+          </div>
+        </div>
+
+        <div class="week-strip">
+          <div class="week-day" *ngFor="let day of p.week; trackBy: trackByDay2"
+            [class.day-completed]="day.completed"
+            [class.day-today]="day.isToday">
+            <span class="day-name">{{ day.name }}</span>
+            <div class="day-circle">
+              <span *ngIf="day.completed">✓</span>
+              <span *ngIf="!day.completed && day.isToday">•</span>
+              <span *ngIf="!day.completed && !day.isToday">{{ day.date }}</span>
+            </div>
+            <small>{{ day.completed ? 'Done' : day.isToday ? 'Today' : ' ' }}</small>
+          </div>
+        </div>
+
+        <div class="streak-message">
+          <span>💡</span>
+          <p>{{ streakMessage() }}</p>
+        </div>
+      </section>
+
+      <!-- Preparation journey -->
+      <section class="path-section">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">YOUR ROAD TO EAPCET</span>
+            <h2>Preparation journey 🏔️</h2>
+            <p class="section-description">Follow your learning path and unlock each milestone.</p>
+          </div>
+          <span class="path-progress-label">{{ pathProgress() }}% completed</span>
+        </div>
+
+        <div class="path-card">
+          <div class="path-line"></div>
+
+          <article class="path-stage"
+            *ngFor="let stage of stageCards(); let i = index; trackBy: trackByKey"
+            [class.stage-done]="stage.status === 'completed'"
+            [class.stage-current]="stage.status === 'current'"
+            [class.stage-locked]="stage.status === 'locked'">
+
+            <div class="stage-marker">
+              <span *ngIf="stage.status === 'completed'">✓</span>
+              <span *ngIf="stage.status === 'current'">{{ stage.icon }}</span>
+              <span *ngIf="stage.status === 'locked'">🔒</span>
+            </div>
+
+            <div class="stage-content">
+              <div class="stage-topline">
+                <span class="stage-number">STAGE {{ i + 1 }}</span>
+                <span class="stage-status"
+                  [class.status-done]="stage.status === 'completed'"
+                  [class.status-current]="stage.status === 'current'">
+                  {{ stage.status === 'completed' ? 'COMPLETED' :
+                     stage.status === 'current' ? 'IN PROGRESS' : 'LOCKED' }}
+                </span>
+              </div>
+              <h3>{{ stage.title }}</h3>
+              <p>{{ stage.description }}</p>
+              <div class="stage-bottom">
+                <span>📚 {{ stage.done }}/{{ stage.tasks }} learning tasks</span>
+                <span *ngIf="stage.status === 'completed'">🏅 Milestone unlocked</span>
+                <span *ngIf="stage.status === 'current'">✨ Your next milestone</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Weekly subject rhythm -->
+      <section class="weekly-section">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">STAY BALANCED</span>
+            <h2>Your weekly rhythm 📅</h2>
+            <p class="section-description">A sample subject rotation to keep your preparation balanced.</p>
+          </div>
+        </div>
+
+        <div class="rhythm-grid">
+          <article class="rhythm-card" *ngFor="let item of rhythmCards(); trackBy: trackByDay">
+            <span class="rhythm-day">{{ item.day }}</span>
+            <div class="rhythm-icon" [ngClass]="item.color">{{ item.icon }}</div>
+            <strong>{{ item.subject }}</strong>
+            <small>{{ item.focus }}</small>
+          </article>
+        </div>
+      </section>
+
+      <!-- Recommendation -->
+      <section class="recommendation-card">
+        <div class="recommendation-icon">🦉</div>
+        <div class="recommendation-content">
+          <span class="section-kicker">YOUR STUDY TIP</span>
+          <h3>{{ currentTip.title }}</h3>
+          <p>{{ currentTip.description }}</p>
+        </div>
+        <button class="tip-refresh" (click)="nextTip()" aria-label="Next study tip">↻</button>
+      </section>
+
+      <footer class="page-footer">
+        <span>⚡ RankForge</span>
+        <p>Keep learning. Keep growing. Your rank is waiting.</p>
+      </footer>
+      </ng-container>
+      <ng-template #stateTpl>
+        @if (service.loadError()) {
+          <app-error-state [message]="service.loadError()" (retry)="reload()" />
+        } @else {
+          <app-loading-state label="Loading your study plan" [count]="3" />
+        }
+      </ng-template>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+<a class="brand" routerLink="/home" aria-label="RankForge home">
+  <span class="mark">R</span><span class="word">Rank<span>Forge</span></span>
+</a>
+<nav aria-label="Primary" class="primary">
+  @for (item of primary; track item.path) {
+    <a class="link" [routerLink]="item.path" routerLinkActive="active" ariaCurrentWhenActive="page" [attr.title]="item.label">
+      <app-icon [name]="item.icon" /><span class="label">{{ item.label }}</span>
+    </a>
+  }
+</nav>
+@for (group of groups; track group.heading) {
+  <nav [attr.aria-label]="group.heading" class="group">
+    <p class="heading">{{ group.heading }}</p>
+    @for (item of group.items; track item.path) {
+      <a class="link" [routerLink]="item.path" routerLinkActive="active" ariaCurrentWhenActive="page" [attr.title]="item.label">
+        <app-icon [name]="item.icon" /><span class="label">{{ item.label }}</span>
+      </a>
+    }
+  </nav>
+}
+<button type="button" class="link signout" (click)="signOut.emit()" title="Sign out">
+  <app-icon name="logout" /><span class="label">Sign out</span>
+</button>

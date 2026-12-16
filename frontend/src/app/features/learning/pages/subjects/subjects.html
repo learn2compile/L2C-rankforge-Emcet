@@ -1,0 +1,58 @@
+<div class="page">
+  <header class="heading">
+    <div>
+      <p class="eyebrow">Your syllabus</p>
+      <h1>Subjects &amp; syllabus</h1>
+      <p class="lede">Open a subject to see its chapters and topics, and keep track of what you have covered.</p>
+    </div>
+    <app-learn-tabs />
+  </header>
+
+  @if (syllabus.overview(); as data) {
+    <section class="overall" aria-label="Overall syllabus progress">
+      <div>
+        <p class="overall-label">Overall syllabus progress</p>
+        <p class="overall-value"><strong>{{ data.overall.progressPercent }}%</strong>
+          <span>{{ data.overall.topicsCompleted }} of {{ data.overall.topicsTotal }} topics completed</span></p>
+      </div>
+      <app-progress-bar class="overall-bar" [value]="data.overall.progressPercent" label="Overall syllabus progress" />
+    </section>
+
+    @if (data.subjects.length) {
+      <ul class="grid">
+        @for (subject of data.subjects; track subject.code) {
+          <li>
+            <article class="card" [class]="theme(subject.code).cssClass">
+              <div class="card-top">
+                <span class="badge" aria-hidden="true">{{ theme(subject.code).letter }}</span>
+                <div>
+                  <h2>{{ subject.name }}</h2>
+                  <p class="counts">{{ subject.chaptersTotal }} chapters · {{ subject.topicsTotal }} topics</p>
+                </div>
+              </div>
+              <div class="progress">
+                <div class="progress-text"><span>{{ subject.topicsCompleted }} of {{ subject.topicsTotal }} topics</span><strong>{{ subject.progressPercent }}%</strong></div>
+                <app-progress-bar [value]="subject.progressPercent" [label]="subject.name + ' progress'" />
+              </div>
+              @if (subject.nextTopic; as next) {
+                <p class="next"><span>{{ subject.topicsCompleted ? 'Up next' : 'Start with' }}</span>{{ next.name }}@if (next.chapter) { <small>in {{ next.chapter }}</small> }</p>
+              } @else {
+                <p class="next done"><app-icon name="check" /> You have completed every topic in this subject.</p>
+              }
+              <a class="open" [routerLink]="['/learn/subjects', subject.code]">
+                {{ subject.topicsCompleted ? 'Continue' : 'Open subject' }}<app-icon name="chevron-right" />
+              </a>
+            </article>
+          </li>
+        }
+      </ul>
+    } @else {
+      <app-empty-state title="No subjects yet" message="The syllabus has not been set up. Please check back soon." />
+    }
+    <p class="fine-print">Topic lists follow the RankForge outline. Always confirm the official syllabus for your exam year.</p>
+  } @else if (syllabus.overviewError()) {
+    <app-error-state [message]="syllabus.overviewError()" (retry)="reload()" />
+  } @else {
+    <app-loading-state label="Loading subjects" [count]="3" />
+  }
+</div>

@@ -1,0 +1,6 @@
+:host { display: block; min-height: 100vh; background: var(--color-page, #f8f8f5); }
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 14px; border-radius: 10px; background: #22241f; color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; &:focus { top: 12px; } }
+.body { min-height: 100vh; display: flex; flex-direction: column; min-width: 0; }
+.main { flex: 1; min-width: 0; outline: none; padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 768px) { .body { margin-left: 76px; } .main { padding-bottom: 0; } }
+@media (min-width: 1100px) { .body { margin-left: 248px; } }

@@ -1,0 +1,62 @@
+<div class="page">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a routerLink="/learn/subjects"><app-icon name="chevron-left" /> Subjects</a>
+  </nav>
+
+  @if (subject(); as s) {
+    <section class="hero" [class]="theme(s.code).cssClass">
+      <span class="badge" aria-hidden="true">{{ theme(s.code).letter }}</span>
+      <div class="hero-main">
+        <h1>{{ s.name }}</h1>
+        <p class="meta">{{ s.chapters.length }} chapters · {{ s.topicsCompleted }} of {{ s.topicsTotal }} topics completed</p>
+        <div class="hero-progress"><app-progress-bar [value]="s.progressPercent" [label]="s.name + ' progress'" /><strong>{{ s.progressPercent }}%</strong></div>
+      </div>
+    </section>
+
+    @if (s.nextTopic; as next) {
+      <p class="next" [class]="theme(s.code).cssClass"><span>{{ s.topicsCompleted ? 'Up next' : 'Start with' }}</span><strong>{{ next.name }}</strong>@if (next.chapter) { <small>{{ next.chapter }}</small> }</p>
+    }
+
+    @if (actionError()) { <p class="action-error" role="alert">{{ actionError() }}</p> }
+
+    @if (s.chapters.length) {
+      <div class="chapters" [class]="theme(s.code).cssClass">
+        @for (chapter of s.chapters; track chapter.id; let i = $index) {
+          <details class="chapter" [open]="isOpen(i, s)">
+            <summary>
+              <span class="chapter-title">
+                <strong>{{ chapter.name }}</strong>
+                <small>{{ chapter.topicsCompleted }} of {{ chapter.topicsTotal }} topics</small>
+              </span>
+              <span class="chapter-percent">{{ chapter.progressPercent }}%</span>
+              <app-icon class="chevron" name="chevron-right" />
+            </summary>
+            <app-progress-bar class="chapter-bar" [value]="chapter.progressPercent" [label]="chapter.name + ' progress'" />
+            <ul class="topics">
+              @for (topic of chapter.topics; track topic.id) {
+                <li class="topic" [attr.data-status]="topic.status">
+                  <span class="status-icon" aria-hidden="true">@if (topic.status === 'completed') { <app-icon name="check" /> }</span>
+                  <div class="topic-main">
+                    <a class="topic-link" [routerLink]="['/learn/topics', topic.id]"><strong>{{ topic.name }}</strong></a>
+                    <span class="topic-meta"><span class="pill">{{ statusLabel(topic.status) }}</span> ~{{ topic.estimatedMinutes }} min · {{ topic.practiceQuestions }} practice questions</span>
+                  </div>
+                  <button type="button" class="action" [class.secondary]="topic.status === 'completed'" [disabled]="busyTopicId() !== null"
+                          [attr.aria-label]="actionLabel(topic.status) + ': ' + topic.name" (click)="advance(topic)">
+                    {{ busyTopicId() === topic.id ? 'Saving…' : actionLabel(topic.status) }}
+                  </button>
+                </li>
+              } @empty { <li class="topic-empty">No topics in this chapter yet.</li> }
+            </ul>
+          </details>
+        }
+      </div>
+    } @else {
+      <app-empty-state title="No chapters yet" message="This subject's chapters have not been added yet." />
+    }
+    <p class="fine-print">Marking topics gives no XP. XP comes only from study-plan missions. Topic lists follow the RankForge outline; confirm the official syllabus for your exam year.</p>
+  } @else if (error()) {
+    <app-error-state [message]="error()" (retry)="load()" />
+  } @else if (loading()) {
+    <app-loading-state label="Loading subject" [count]="2" />
+  }
+</div>

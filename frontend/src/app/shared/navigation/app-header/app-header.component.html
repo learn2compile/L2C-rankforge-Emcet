@@ -1,0 +1,12 @@
+<header>
+  <button type="button" class="icon-button menu" aria-haspopup="dialog" [attr.aria-expanded]="menuOpen()" aria-label="Open menu" (click)="menuToggle.emit()">
+    <app-icon name="menu" />
+  </button>
+  <a class="brand" routerLink="/home" aria-label="RankForge home"><span class="mark">R</span><span class="word">Rank<span>Forge</span></span></a>
+  <p class="title">{{ pageTitle() }}</p>
+  <div class="actions">
+    @if (exam.label()) { <span class="exam-pill"><i></i>{{ exam.label() }}</span> }
+    <a class="icon-button" routerLink="/notifications" aria-label="Notifications"><app-icon name="bell" /></a>
+    <a class="avatar" routerLink="/profile" aria-label="Open profile">{{ initial() }}</a>
+  </div>
+</header>

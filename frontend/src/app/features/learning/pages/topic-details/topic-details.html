@@ -1,0 +1,56 @@
+<div class="page">
+  @if (topic(); as t) {
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a [routerLink]="['/learn/subjects', t.subject.code]"><app-icon name="chevron-left" />{{ t.subject.name }}</a>
+    </nav>
+
+    <header class="hero" [class]="theme().cssClass">
+      <span class="badge" aria-hidden="true">{{ theme().letter }}</span>
+      <div>
+        <p class="eyebrow">{{ t.subject.name }}@if (t.chapter) { · {{ t.chapter.name }} }</p>
+        <h1>{{ t.name }}</h1>
+        <p class="meta">Topic {{ t.position.index }} of {{ t.position.total }} · about {{ t.estimatedMinutes }} min · {{ t.practiceQuestions }} planned practice questions</p>
+      </div>
+    </header>
+
+    <section class="status" [attr.data-status]="t.status" aria-labelledby="status-title">
+      <div>
+        <h2 id="status-title">Your progress</h2>
+        <p class="pill">{{ statusLabel() }}</p>
+      </div>
+      <div class="actions">
+        @if (t.status === 'not_started') {
+          <button type="button" class="primary" [disabled]="saving()" (click)="setStatus('in_progress')">{{ saving() ? 'Saving…' : 'Start topic' }}</button>
+        } @else if (t.status === 'in_progress') {
+          <button type="button" class="primary" [disabled]="saving()" (click)="setStatus('completed')">{{ saving() ? 'Saving…' : 'Mark complete' }}</button>
+        } @else {
+          <button type="button" class="secondary" [disabled]="saving()" (click)="setStatus('not_started')">{{ saving() ? 'Saving…' : 'Undo' }}</button>
+        }
+      </div>
+      @if (actionError()) { <p class="error" role="alert">{{ actionError() }}</p> }
+      <p class="fine-print">You mark this yourself. Marking topics gives no XP; XP comes only from study-plan missions.</p>
+    </section>
+
+    <section class="soon" aria-labelledby="soon-title">
+      <h2 id="soon-title">Not available yet</h2>
+      <ul>
+        <li><strong>Lesson notes</strong> for this topic have not been published.</li>
+        <li><strong>Topic practice</strong> will arrive with the Practice section. The question count above is a plan, not a question bank.</li>
+      </ul>
+    </section>
+
+    <nav class="pager" aria-label="Topic navigation">
+      @if (t.previousTopic; as prev) {
+        <a class="prev" [routerLink]="['/learn/topics', prev.id]"><span>Previous</span>{{ prev.name }}</a>
+      } @else { <span></span> }
+      @if (t.nextTopic; as next) {
+        <a class="next" [routerLink]="['/learn/topics', next.id]"><span>Next</span>{{ next.name }}</a>
+      }
+    </nav>
+  } @else if (error()) {
+    <app-error-state title="Could not load this topic" [message]="error()" (retry)="load()" />
+    <p class="back"><a routerLink="/learn/subjects">Back to subjects</a></p>
+  } @else {
+    <app-loading-state label="Loading topic" [count]="2" />
+  }
+</div>

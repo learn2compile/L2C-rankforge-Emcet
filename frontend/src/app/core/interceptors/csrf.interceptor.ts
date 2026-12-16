@@ -2,14 +2,7 @@ import { HttpInterceptorFn } from '@angular/common/http';
 import { isPlatformBrowser } from '@angular/common';
 import { inject, PLATFORM_ID } from '@angular/core';
 import { API_BASE_URL } from '../config/api.config';
-
-function readCookie(name: string): string | null {
-  if (typeof document === 'undefined') return null;
-  const prefix = `${name}=`;
-  const match = document.cookie.split(';').map((item) => item.trim()).find((item) => item.startsWith(prefix));
-  if (!match) return null;
-  try { return decodeURIComponent(match.slice(prefix.length)); } catch { return match.slice(prefix.length); }
-}
+import { readCookie } from '../utils/cookies';
 
 export const csrfInterceptor: HttpInterceptorFn = (request, next) => {
   const platformId = inject(PLATFORM_ID);

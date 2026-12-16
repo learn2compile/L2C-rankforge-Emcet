@@ -1,7 +1,8 @@
-import { HttpClient, HttpErrorResponse } from '@angular/common/http';
+import { HttpClient } from '@angular/common/http';
 import { Injectable, inject, signal } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
 import { API_BASE_URL } from '../config/api.config';
+import { apiErrorMessage } from '../utils/api-error';
 
 export interface RankForgeUser {
   id: string;
@@ -79,15 +80,7 @@ export class AuthService {
     try { await this.post<void>('/auth/logout', {}); } finally { this.user.set(null); }
   }
 
-  errorMessage(error: unknown): string {
-    if (error instanceof HttpErrorResponse) {
-      const apiMessage = error.error?.error?.message;
-      if (typeof apiMessage === 'string') return apiMessage;
-      if (error.status === 0) return 'Could not connect to the RankForge API. Start the backend and check its API URL.';
-      if (error.status >= 500) return 'RankForge could not complete that request. Please try again shortly.';
-    }
-    return error instanceof Error ? error.message : 'Something went wrong. Please try again.';
-  }
+  errorMessage(error: unknown): string { return apiErrorMessage(error); }
 
   private async get<T>(path: string): Promise<T> {
     return firstValueFrom(this.http.get<T>(`${API_BASE_URL}${path}`, { withCredentials: true }));
