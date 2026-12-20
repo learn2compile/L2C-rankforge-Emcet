@@ -1,0 +1,51 @@
+<div class="page">
+  <app-page-header eyebrow="Practice" title="Practice" description="Practice is where you turn what you have studied into exam skill." />
+
+  <app-notice variant="pending" title="Practice sessions are not open yet">
+    You cannot start a practice session today. Exam questions will only appear here once they have been verified. Until sessions open, studying your topics is the best use of your time.
+  </app-notice>
+
+  @if (demoOnly()) {
+    <app-notice variant="info" title="Only demo questions are loaded">
+      The questions in the bank are sample content for development. They are not exam material and are not counted as verified questions.
+    </app-notice>
+  }
+
+  <section aria-labelledby="subjects-title">
+    <h2 id="subjects-title" class="section-title">Your subjects</h2>
+    @if (syllabus.overview(); as data) {
+      @if (data.subjects.length) {
+        <ul class="subjects">
+          @for (s of data.subjects; track s.code) {
+            <li class="subject">
+              <app-subject-badge [code]="s.code" />
+              <div class="subject-text">
+                <h3>{{ s.name }}</h3>
+                <p>{{ s.topicsCompleted }} of {{ s.topicsTotal }} topics studied</p>
+                <p class="status">{{ questionsLabel(s.code) }}</p>
+              </div>
+              <a class="study" [routerLink]="['/learn/subjects', s.code]">Study topics<app-icon name="chevron-right" /></a>
+            </li>
+          }
+        </ul>
+      } @else {
+        <app-empty-state title="No subjects yet" message="The syllabus has not been set up. Please check back soon." />
+      }
+    } @else if (syllabus.overviewError()) {
+      <app-error-state title="Could not load your subjects" [message]="syllabus.overviewError()" (retry)="reload()" />
+    } @else {
+      <app-loading-state label="Loading your subjects" [count]="3" />
+    }
+  </section>
+
+  <section aria-labelledby="modes-title">
+    <h2 id="modes-title" class="section-title">Planned practice modes</h2>
+    <ul class="modes">
+      @for (mode of modes; track mode.title) {
+        <li><div><h3>{{ mode.title }}</h3><p>{{ mode.description }}</p></div><app-status-pill>Planned</app-status-pill></li>
+      }
+    </ul>
+  </section>
+
+  <p class="next-step"><a routerLink="/learn/study-plan">Open your study plan<app-icon name="chevron-right" /></a></p>
+</div>

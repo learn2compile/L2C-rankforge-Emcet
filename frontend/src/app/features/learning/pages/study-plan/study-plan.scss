@@ -1555,7 +1555,7 @@ button {
 /* ── Shell integration (the shared layout supplies navigation and the header) ── */
 .study-body { min-width: 0; }
 .learn-tabs { display: block; margin-bottom: 18px; }
-.plan-notice { margin: 0 0 16px; padding: 12px 14px; border: 1px solid #f3c9c9; border-radius: 12px; background: #fff6f6; color: #8f2f2f; font-size: 13px; }
+.plan-notice { display: block; margin: 0 0 16px; }
 .mission-action:focus-visible, .bonus-mission button:focus-visible, .save-goals-btn:focus-visible { outline: 3px solid #24304a; outline-offset: 2px; }
 .save-goals-btn:disabled, .bonus-mission button:disabled { opacity: .55; cursor: not-allowed; }
 @media (max-width: 600px) { .page-heading .exam-selector { align-self: stretch; justify-content: space-between; } }

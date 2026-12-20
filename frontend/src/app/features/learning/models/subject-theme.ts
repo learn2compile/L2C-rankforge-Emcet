@@ -1,10 +1,2 @@
-import { SubjectCode } from './syllabus.model';
-
-export interface SubjectTheme { letter: string; cssClass: string }
-const THEMES: Record<SubjectCode, SubjectTheme> = {
-  math: { letter: 'M', cssClass: 'subject-math' },
-  physics: { letter: 'P', cssClass: 'subject-physics' },
-  chemistry: { letter: 'C', cssClass: 'subject-chemistry' },
-};
-/** Colour classes live in global styles.scss; this only maps a subject code to its class and badge letter. */
-export const subjectTheme = (code: string): SubjectTheme => THEMES[code as SubjectCode] ?? { letter: code.charAt(0).toUpperCase(), cssClass: '' };
+// Moved to shared/utils so every feature can use it. Re-exported here so existing imports keep working.
+export { subjectTheme, type SubjectTheme } from '../../../shared/utils/subject-theme';

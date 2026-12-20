@@ -3,9 +3,9 @@
     <a routerLink="/learn/subjects"><app-icon name="chevron-left" /> Subjects</a>
   </nav>
 
-  @if (subject(); as s) {
-    <section class="hero" [class]="theme(s.code).cssClass">
-      <span class="badge" aria-hidden="true">{{ theme(s.code).letter }}</span>
+  @if (subject.data(); as s) {
+    <section class="hero" [class]="themeClass(s.code)">
+      <app-subject-badge [code]="s.code" />
       <div class="hero-main">
         <h1>{{ s.name }}</h1>
         <p class="meta">{{ s.chapters.length }} chapters · {{ s.topicsCompleted }} of {{ s.topicsTotal }} topics completed</p>
@@ -14,13 +14,13 @@
     </section>
 
     @if (s.nextTopic; as next) {
-      <p class="next" [class]="theme(s.code).cssClass"><span>{{ s.topicsCompleted ? 'Up next' : 'Start with' }}</span><strong>{{ next.name }}</strong>@if (next.chapter) { <small>{{ next.chapter }}</small> }</p>
+      <p class="next" [class]="themeClass(s.code)"><span>{{ s.topicsCompleted ? 'Up next' : 'Start with' }}</span><strong>{{ next.name }}</strong>@if (next.chapter) { <small>{{ next.chapter }}</small> }</p>
     }
 
-    @if (actionError()) { <p class="action-error" role="alert">{{ actionError() }}</p> }
+    @if (change.error()) { <app-notice variant="error">{{ change.error() }}</app-notice> }
 
     @if (s.chapters.length) {
-      <div class="chapters" [class]="theme(s.code).cssClass">
+      <div class="chapters" [class]="themeClass(s.code)">
         @for (chapter of s.chapters; track chapter.id; let i = $index) {
           <details class="chapter" [open]="isOpen(i, s)">
             <summary>
@@ -38,7 +38,7 @@
                   <span class="status-icon" aria-hidden="true">@if (topic.status === 'completed') { <app-icon name="check" /> }</span>
                   <div class="topic-main">
                     <a class="topic-link" [routerLink]="['/learn/topics', topic.id]"><strong>{{ topic.name }}</strong></a>
-                    <span class="topic-meta"><span class="pill">{{ statusLabel(topic.status) }}</span> ~{{ topic.estimatedMinutes }} min · {{ topic.practiceQuestions }} practice questions</span>
+                    <span class="topic-meta"><app-status-pill [variant]="topic.status === 'completed' ? 'success' : 'neutral'">{{ statusLabel(topic.status) }}</app-status-pill> ~{{ topic.estimatedMinutes }} min · {{ topic.practiceQuestions }} practice questions</span>
                   </div>
                   <button type="button" class="action" [class.secondary]="topic.status === 'completed'" [disabled]="busyTopicId() !== null"
                           [attr.aria-label]="actionLabel(topic.status) + ': ' + topic.name" (click)="advance(topic)">
@@ -54,9 +54,9 @@
       <app-empty-state title="No chapters yet" message="This subject's chapters have not been added yet." />
     }
     <p class="fine-print">Marking topics gives no XP. XP comes only from study-plan missions. Topic lists follow the RankForge outline; confirm the official syllabus for your exam year.</p>
-  } @else if (error()) {
-    <app-error-state [message]="error()" (retry)="load()" />
-  } @else if (loading()) {
+  } @else if (subject.error()) {
+    <app-error-state [message]="subject.error()" (retry)="reload()" />
+  } @else {
     <app-loading-state label="Loading subject" [count]="2" />
   }
 </div>

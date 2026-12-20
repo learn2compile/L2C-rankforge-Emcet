@@ -1,13 +1,60 @@
-<div class="workspace-shell"><div class="workspace-main"><div class="workspace-content"><div class="page-heading"><div><p class="eyebrow">{{info.eyebrow}}</p><h1><span class="heading-icon">{{info.icon}}</span>{{info.title}}</h1><p>{{info.description}}</p></div><a class="back-dashboard" routerLink="/home">← Overview</a></div>
-@if (screen()==='practice') {<section class="content-panel"><p class="panel-kicker">SET UP A SESSION</p><h2>What do you want to practice?</h2><div class="choice-grid"><button type="button" class="choice-card" (click)="action('Mathematics selected. Connect the question bank API to load available questions.')"><span class="choice-letter orange">M</span><strong>Mathematics</strong><small>Concepts & problem solving</small></button><button type="button" class="choice-card" (click)="action('Physics selected. Connect the question bank API to load available questions.')"><span class="choice-letter teal">P</span><strong>Physics</strong><small>Principles & applications</small></button><button type="button" class="choice-card" (click)="action('Chemistry selected. Connect the question bank API to load available questions.')"><span class="choice-letter gold">C</span><strong>Chemistry</strong><small>Foundations & reactions</small></button></div><div class="session-row"><div><strong>Session length</strong><small>Choose a comfortable starting point</small></div><div class="session-options"><button type="button" (click)="action('A 10-question practice session is selected. Real questions are not configured yet.')">10 questions</button><button type="button" (click)="action('A 20-question practice session is selected. Real questions are not configured yet.')">20 questions</button><button type="button" (click)="action('A 25-minute practice session is selected. Real questions are not configured yet.')">25 minutes</button></div></div><p class="fine-print">Question content, answer evaluation and saved attempts require the question bank and practice-session APIs.</p></section>}
-@else if (screen()==='mock-tests') {<div class="test-grid"><article class="test-card featured-test"><span class="test-tag">FULL PRACTICE</span><h2>EAMCET-style practice test</h2><p>A timed practice environment to help you build a steady exam rhythm.</p><div class="test-meta"><span>◷ Timed session</span><span>▤ Subject mix</span></div><button type="button" class="primary-action" (click)="action('Mock test setup is ready as a UI preview. Connect verified test content and scoring rules before enabling an attempt.')">Set up a mock test →</button></article><article class="test-card"><span class="test-tag muted-tag">SUBJECT PRACTICE</span><h2>Subject-focused test</h2><p>Work on one subject at a time and review your approach.</p><div class="test-meta"><span>◷ Choose duration</span><span>◎ Topic focus</span></div><button type="button" class="outline-action" (click)="action('Subject test setup requires configured questions and an attempt API.')">Choose a subject →</button></article></div><p class="fine-print">This preview does not claim to reproduce an official exam paper or official scoring. Confirm the applicable exam-year format before launch.</p>}
-@else if (screen()==='revision') {<section class="empty-panel"><span class="empty-icon">↻</span><h2>Your revision list starts here.</h2><p>Save tricky questions during practice and revisit them here. There are no saved items in this preview session yet.</p><a class="primary-action" routerLink="/practice">Start practicing →</a></section>}
-@else if (screen()==='analytics') {<div class="analytics-grid"><article class="metric-panel"><span>Questions practiced</span><strong>128</strong><small>Illustrative sample activity</small><div class="metric-bar"><i style="width:64%"></i></div></article><article class="metric-panel"><span>Topics touched</span><strong>14</strong><small>Across 3 sample subjects</small><div class="metric-bar teal-bar"><i style="width:42%"></i></div></article><article class="metric-panel"><span>Focus time</span><strong>6.5 hrs</strong><small>This week's sample total</small><div class="metric-bar gold-bar"><i style="width:55%"></i></div></article></div><section class="content-panel"><h2>What this page will help you see</h2><ul class="feature-list"><li>Practice activity by subject and topic</li><li>Topics you have revisited and still want to strengthen</li><li>Study time and session completion over time</li></ul><p class="fine-print">All visible numbers are illustrative. Real analytics require persisted practice and study data.</p></section>}
-@else if (screen()==='notifications') {<section class="empty-panel"><span class="empty-icon">♧</span><h2>You're all caught up.</h2><p>When reminders and account updates are connected, they'll appear here. No notifications are available in this preview.</p></section>}
-@else if (screen()==='profile') {<section class="content-panel"><p class="panel-kicker">DEMO SESSION</p><div class="profile-row"><div class="profile-avatar">R</div><div><h2>RankForge Student</h2><p>Profile data is illustrative until the account API is connected.</p></div></div><div class="setting-row"><div><strong>Account email</strong><small>Not loaded in this preview screen</small></div><span class="setting-badge">Demo</span></div><div class="setting-row"><div><strong>Preparation target</strong><small>EAMCET 2027 · AP & Telangana</small></div><span class="setting-badge">Preview</span></div><a class="outline-action inline-action" routerLink="/settings">Open settings →</a></section>}
-@else if (screen()==='settings') {<section class="content-panel"><h2>Workspace preferences</h2><div class="setting-row"><div><strong>Language</strong><small>Language selection UI; translations are not wired on this screen yet.</small></div><span class="setting-badge">English</span></div><div class="setting-row"><div><strong>Notifications</strong><small>Reminder preferences need a saved account setting.</small></div><button type="button" class="outline-action" (click)="action('Notification preferences will be saved when the settings API is connected.')">Configure</button></div><div class="setting-row"><div><strong>Account security</strong><small>Password, sessions and verification</small></div><a class="outline-action" routerLink="/auth/forgot-password">Reset password</a></div></section>}
-@else if (screen()==='help') {<div class="help-grid"><article class="help-card"><span>01</span><h2>Getting started</h2><p>Use the study plan to pick a small next step, then open practice when you're ready.</p><a routerLink="/study-plan">Open study plan →</a></article><article class="help-card"><span>02</span><h2>Sign-in help</h2><p>Google sign-in, email delivery and OTP are not connected in this preview build.</p><a routerLink="/auth/login">Open sign in →</a></article><article class="help-card"><span>03</span><h2>Something missing?</h2><p>Share a suggestion so the workspace can be improved around student needs.</p><a routerLink="/feedback">Share feedback →</a></article></div>}
-@else if (screen()==='achievements') {<section class="empty-panel"><span class="empty-icon">★</span><h2>Achievements are coming.</h2><p>Badges and milestones will appear here once practice and mock tests are connected. Nothing has been earned yet.</p><a class="primary-action" routerLink="/learn/study-plan">Open study plan →</a></section>}
-@else if (screen()==='subscription') {<section class="empty-panel"><span class="empty-icon">◈</span><h2>You are on the free plan.</h2><p>Premium plans are not available yet. When they launch, your plan and billing will be shown here and managed securely by RankForge.</p></section>}
-@else {<section class="content-panel"><h2>Tell us what would help.</h2><p class="panel-description">Feedback submission is a preview only until a backend endpoint is available.</p><label class="feedback-label" for="feedback">Your feedback</label><textarea id="feedback" rows="5" placeholder="What worked well? What should we improve?"></textarea><button type="button" class="primary-action" (click)="action('Thanks for drafting feedback. It has not been sent because feedback submission is not connected yet.')">Submit feedback →</button></section>}
-@if (notice()) {<p class="workspace-notice" role="status">{{notice()}}</p>}<footer class="workspace-footer"><span>RankForge · EAMCET 2027</span><span>Sample UI · Not official exam content</span><span>A Learn2Compile Product</span></footer></div></div></div>
+<div class="page">
+  <app-page-header [eyebrow]="info().eyebrow" [title]="info().title" [description]="info().description" />
+
+  @if (info().pending; as pending) {
+    <app-notice variant="pending" [title]="pending.title">{{ pending.text }}</app-notice>
+  }
+
+  @if (info().upcoming; as upcoming) {
+    <section class="panel" aria-labelledby="upcoming-title">
+      <h2 id="upcoming-title">What this page will show</h2>
+      <ul>@for (item of upcoming; track item) { <li>{{ item }}</li> }</ul>
+    </section>
+  }
+
+  @if (screen() === 'profile') {
+    <section class="panel" aria-labelledby="account-title">
+      <h2 id="account-title">Your account</h2>
+      @if (auth.user(); as user) {
+        <dl class="facts">
+          <div><dt>Name</dt><dd>{{ user.name }}</dd></div>
+          <div><dt>Email</dt><dd>{{ user.email ?? 'Not added' }}@if (user.email) { <span class="tag">{{ user.emailVerified ? 'Verified' : 'Not verified' }}</span> }</dd></div>
+          <div><dt>Phone</dt><dd>{{ user.phone ?? 'Not added' }}@if (user.phone) { <span class="tag">{{ user.phoneVerified ? 'Verified' : 'Not verified' }}</span> }</dd></div>
+          <div><dt>Exam</dt><dd>{{ exam.label() || 'Loading…' }}</dd></div>
+        </dl>
+      }
+      <p class="fine-print">Editing your name, email or phone is not available yet.</p>
+    </section>
+  }
+
+  @if (screen() === 'settings') {
+    <section class="panel" aria-labelledby="exam-title">
+      <h2 id="exam-title">Your exam</h2>
+      <p class="fine-print">Your study plan and syllabus follow this choice.</p>
+      <label class="field"><span>Exam</span>
+        <select [value]="exam.exam() ?? ''" [disabled]="!exam.exam()" (change)="changeExam($any($event.target).value)">
+          @for (option of exam.options; track option.code) { <option [value]="option.code" [selected]="option.code === exam.exam()">{{ option.label }}</option> }
+        </select>
+      </label>
+      @if (exam.error()) { <app-notice variant="error">{{ exam.error() }}</app-notice> }
+      <p class="fine-print">Language and reminder preferences are not available yet.</p>
+    </section>
+  }
+
+  @if (screen() === 'help') {
+    <section class="panel" aria-labelledby="help-title">
+      <h2 id="help-title">Getting started</h2>
+      <ol>
+        <li>Open your <a routerLink="/learn/study-plan">study plan</a> and pick today's first mission.</li>
+        <li>Work through topics in <a routerLink="/learn/subjects">Subjects</a> and mark them as you go.</li>
+        <li>Practice and mock tests will open once their question content is published.</li>
+      </ol>
+    </section>
+  }
+
+  @if (info().links.length) {
+    <nav class="links" aria-label="Related pages">
+      @for (link of info().links; track link.route) { <a [routerLink]="link.route">{{ link.label }}</a> }
+    </nav>
+  }
+</div>

@@ -7,8 +7,6 @@ const workspace = () => import('./workspace-page').then((m) => m.WorkspacePage);
  * inside the shared shell. Replace an entry with its feature's routes as each phase is implemented.
  */
 export const WORKSPACE_ROUTES: Routes = [
-  { path: 'practice', data: { screen: 'practice' }, title: 'Practice questions | RankForge', loadComponent: workspace },
-  { path: 'mock-tests', data: { screen: 'mock-tests' }, title: 'Mock tests | RankForge', loadComponent: workspace },
   { path: 'revision', data: { screen: 'revision' }, title: 'Revision list | RankForge', loadComponent: workspace },
   { path: 'analytics', data: { screen: 'analytics' }, title: 'Analytics | RankForge', loadComponent: workspace },
   { path: 'achievements', data: { screen: 'achievements' }, title: 'Achievements | RankForge', loadComponent: workspace },

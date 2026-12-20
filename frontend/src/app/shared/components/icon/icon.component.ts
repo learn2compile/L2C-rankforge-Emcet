@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, input } from '@angular/co
 
 export type IconName =
   | 'home' | 'learn' | 'practice' | 'mock' | 'revision' | 'analytics' | 'bell' | 'trophy' | 'user' | 'card' | 'settings'
-  | 'help' | 'message' | 'logout' | 'menu' | 'close' | 'chevron-left' | 'chevron-right' | 'check' | 'clock' | 'plan' | 'book';
+  | 'help' | 'message' | 'logout' | 'menu' | 'close' | 'chevron-left' | 'chevron-right' | 'check' | 'clock' | 'plan' | 'book' | 'alert' | 'info';
 
 const ICONS: Record<IconName, string[]> = {
   home: ['M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z'],
@@ -27,6 +27,8 @@ const ICONS: Record<IconName, string[]> = {
   clock: ['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z', 'M12 7v5l3 2'],
   plan: ['M4 5h16v15H4z', 'M4 10h16', 'M9 3v4', 'M15 3v4'],
   book: ['M6 4h12v16H6z', 'M9 8h6', 'M9 12h6'],
+  alert: ['M12 3.5 2.5 20h19z', 'M12 10v4', 'M12 17h.01'],
+  info: ['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z', 'M12 11v5', 'M12 8h.01'],
 };
 
 /** Decorative inline SVG icon. Put an accessible label on the surrounding control, not on the icon. */

@@ -1,12 +1,7 @@
 <div class="page">
-  <header class="heading">
-    <div>
-      <p class="eyebrow">Your syllabus</p>
-      <h1>Subjects &amp; syllabus</h1>
-      <p class="lede">Open a subject to see its chapters and topics, and keep track of what you have covered.</p>
-    </div>
+  <app-page-header eyebrow="Your syllabus" title="Subjects & syllabus" description="Open a subject to see its chapters and topics, and keep track of what you have covered.">
     <app-learn-tabs />
-  </header>
+  </app-page-header>
 
   @if (syllabus.overview(); as data) {
     <section class="overall" aria-label="Overall syllabus progress">
@@ -24,7 +19,7 @@
           <li>
             <article class="card" [class]="theme(subject.code).cssClass">
               <div class="card-top">
-                <span class="badge" aria-hidden="true">{{ theme(subject.code).letter }}</span>
+                <app-subject-badge [code]="subject.code" />
                 <div>
                   <h2>{{ subject.name }}</h2>
                   <p class="counts">{{ subject.chaptersTotal }} chapters · {{ subject.topicsTotal }} topics</p>

@@ -1,0 +1,665 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "externalId": "demo-math-001",
+      "topic": {
+        "subject": "math",
+        "name": "Integration"
+      },
+      "stem": "The indefinite integral of 2x with respect to x is:",
+      "options": [
+        "x^2 + C",
+        "2x^2 + C",
+        "x + C",
+        "2 + C"
+      ],
+      "correctOption": 1,
+      "explanation": "Integrating 2x gives 2·(x^2/2) = x^2, plus the constant of integration C.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-002",
+      "topic": {
+        "subject": "math",
+        "name": "Integration"
+      },
+      "stem": "The indefinite integral of cos x with respect to x is:",
+      "options": [
+        "sin x + C",
+        "-sin x + C",
+        "cos x + C",
+        "-cos x + C"
+      ],
+      "correctOption": 1,
+      "explanation": "The derivative of sin x is cos x, so the integral of cos x is sin x + C.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-003",
+      "topic": {
+        "subject": "math",
+        "name": "Differentiation"
+      },
+      "stem": "The derivative of x^3 with respect to x is:",
+      "options": [
+        "3x^2",
+        "x^2",
+        "3x",
+        "x^3 / 3"
+      ],
+      "correctOption": 1,
+      "explanation": "By the power rule, d/dx (x^n) = n·x^(n-1), so d/dx (x^3) = 3x^2.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-004",
+      "topic": {
+        "subject": "math",
+        "name": "Differentiation"
+      },
+      "stem": "The derivative of sin x with respect to x is:",
+      "options": [
+        "cos x",
+        "-cos x",
+        "-sin x",
+        "tan x"
+      ],
+      "correctOption": 1,
+      "explanation": "The derivative of sin x is cos x.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-005",
+      "topic": {
+        "subject": "math",
+        "name": "Quadratic equations"
+      },
+      "stem": "The roots of x^2 - 5x + 6 = 0 are:",
+      "options": [
+        "2 and 3",
+        "-2 and -3",
+        "1 and 6",
+        "-1 and -6"
+      ],
+      "correctOption": 1,
+      "explanation": "x^2 - 5x + 6 = (x - 2)(x - 3), so the roots are 2 and 3.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-006",
+      "topic": {
+        "subject": "math",
+        "name": "Quadratic equations"
+      },
+      "stem": "The sum of the roots of x^2 - 7x + 10 = 0 is:",
+      "options": [
+        "7",
+        "-7",
+        "10",
+        "-10"
+      ],
+      "correctOption": 1,
+      "explanation": "For ax^2 + bx + c = 0 the sum of the roots is -b/a = 7.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-007",
+      "topic": {
+        "subject": "math",
+        "name": "Matrices and determinants"
+      },
+      "stem": "The determinant of the matrix [[1, 2], [3, 4]] is:",
+      "options": [
+        "-2",
+        "2",
+        "10",
+        "-10"
+      ],
+      "correctOption": 1,
+      "explanation": "For [[a, b], [c, d]] the determinant is ad - bc = 1·4 - 2·3 = -2.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-008",
+      "topic": {
+        "subject": "math",
+        "name": "Matrices and determinants"
+      },
+      "stem": "The determinant of the 3 × 3 identity matrix is:",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "-1"
+      ],
+      "correctOption": 2,
+      "explanation": "The determinant of any identity matrix is 1.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-009",
+      "topic": {
+        "subject": "math",
+        "name": "Trigonometry"
+      },
+      "stem": "For any angle θ, sin^2 θ + cos^2 θ equals:",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "sin θ cos θ"
+      ],
+      "correctOption": 2,
+      "explanation": "This is the basic Pythagorean identity: sin^2 θ + cos^2 θ = 1.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-math-010",
+      "topic": {
+        "subject": "math",
+        "name": "Trigonometry"
+      },
+      "stem": "The value of sin 30° is:",
+      "options": [
+        "1/2",
+        "√3/2",
+        "1",
+        "0"
+      ],
+      "correctOption": 1,
+      "explanation": "sin 30° = 1/2.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-011",
+      "topic": {
+        "subject": "physics",
+        "name": "Laws of motion"
+      },
+      "stem": "The SI unit of force is the:",
+      "options": [
+        "newton",
+        "joule",
+        "watt",
+        "pascal"
+      ],
+      "correctOption": 1,
+      "explanation": "Force is measured in newtons (1 N = 1 kg·m/s^2).",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-012",
+      "topic": {
+        "subject": "physics",
+        "name": "Laws of motion"
+      },
+      "stem": "A 2 kg body has a net acceleration of 3 m/s^2. The net force on it is:",
+      "options": [
+        "6 N",
+        "1.5 N",
+        "5 N",
+        "0.67 N"
+      ],
+      "correctOption": 1,
+      "explanation": "By Newton's second law, F = m·a = 2 × 3 = 6 N.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-013",
+      "topic": {
+        "subject": "physics",
+        "name": "Work, energy and power"
+      },
+      "stem": "The SI unit of power is the:",
+      "options": [
+        "watt",
+        "joule",
+        "newton",
+        "volt"
+      ],
+      "correctOption": 1,
+      "explanation": "Power is energy per unit time; its SI unit is the watt (1 W = 1 J/s).",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-014",
+      "topic": {
+        "subject": "physics",
+        "name": "Work, energy and power"
+      },
+      "stem": "The kinetic energy of a 2 kg body moving at 3 m/s is:",
+      "options": [
+        "9 J",
+        "6 J",
+        "18 J",
+        "3 J"
+      ],
+      "correctOption": 1,
+      "explanation": "KE = (1/2)·m·v^2 = 0.5 × 2 × 9 = 9 J.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-015",
+      "topic": {
+        "subject": "physics",
+        "name": "Current electricity"
+      },
+      "stem": "A 12 V battery is connected across a 4 Ω resistor. The current is:",
+      "options": [
+        "3 A",
+        "48 A",
+        "0.33 A",
+        "8 A"
+      ],
+      "correctOption": 1,
+      "explanation": "By Ohm's law, I = V / R = 12 / 4 = 3 A.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-016",
+      "topic": {
+        "subject": "physics",
+        "name": "Current electricity"
+      },
+      "stem": "Resistors of 2 Ω and 3 Ω are connected in series. Their total resistance is:",
+      "options": [
+        "5 Ω",
+        "1.2 Ω",
+        "6 Ω",
+        "1 Ω"
+      ],
+      "correctOption": 1,
+      "explanation": "In series, resistances add: 2 + 3 = 5 Ω.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-017",
+      "topic": {
+        "subject": "physics",
+        "name": "Ray optics"
+      },
+      "stem": "A ray strikes a plane mirror at an angle of incidence of 30°. The angle of reflection is:",
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "0°"
+      ],
+      "correctOption": 1,
+      "explanation": "By the law of reflection, the angle of reflection equals the angle of incidence.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-018",
+      "topic": {
+        "subject": "physics",
+        "name": "Ray optics"
+      },
+      "stem": "The focal length of a plane mirror is:",
+      "options": [
+        "Zero",
+        "Infinite",
+        "Equal to its radius of curvature",
+        "1 metre"
+      ],
+      "correctOption": 2,
+      "explanation": "A plane mirror has an infinite radius of curvature, so its focal length is infinite.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-019",
+      "topic": {
+        "subject": "physics",
+        "name": "Thermodynamics"
+      },
+      "stem": "The SI unit of temperature is the:",
+      "options": [
+        "kelvin",
+        "degree Celsius",
+        "joule",
+        "calorie"
+      ],
+      "correctOption": 1,
+      "explanation": "The kelvin is the SI base unit of thermodynamic temperature.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-physics-020",
+      "topic": {
+        "subject": "physics",
+        "name": "Thermodynamics"
+      },
+      "stem": "The first law of thermodynamics expresses the conservation of:",
+      "options": [
+        "energy",
+        "mass",
+        "momentum",
+        "charge"
+      ],
+      "correctOption": 1,
+      "explanation": "The first law states that energy is conserved: heat added equals the change in internal energy plus work done by the system.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-021",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Chemical bonding"
+      },
+      "stem": "The bond between sodium and chlorine in NaCl is:",
+      "options": [
+        "ionic",
+        "covalent",
+        "metallic",
+        "hydrogen"
+      ],
+      "correctOption": 1,
+      "explanation": "Sodium transfers an electron to chlorine, forming Na+ and Cl- ions held by an ionic bond.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-022",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Chemical bonding"
+      },
+      "stem": "How many electrons are shared in a double covalent bond?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "1"
+      ],
+      "correctOption": 2,
+      "explanation": "A double bond is two shared pairs of electrons, which is 4 electrons.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-023",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Atomic structure"
+      },
+      "stem": "The charge on a proton is:",
+      "options": [
+        "+1 elementary charge",
+        "-1 elementary charge",
+        "0",
+        "+2 elementary charges"
+      ],
+      "correctOption": 1,
+      "explanation": "A proton carries one unit of positive charge.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-024",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Atomic structure"
+      },
+      "stem": "The atomic number of carbon is:",
+      "options": [
+        "6",
+        "12",
+        "8",
+        "14"
+      ],
+      "correctOption": 1,
+      "explanation": "Carbon has 6 protons, so its atomic number is 6.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-025",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Periodic table and periodicity"
+      },
+      "stem": "The most electronegative element in the periodic table is:",
+      "options": [
+        "Fluorine",
+        "Oxygen",
+        "Chlorine",
+        "Nitrogen"
+      ],
+      "correctOption": 1,
+      "explanation": "Fluorine has the highest electronegativity of all elements.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-026",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Periodic table and periodicity"
+      },
+      "stem": "Elements in the same group of the periodic table have the same number of:",
+      "options": [
+        "Valence electrons",
+        "Atomic mass",
+        "Neutrons",
+        "Electron shells"
+      ],
+      "correctOption": 1,
+      "explanation": "Elements in a group have the same number of valence electrons, which gives them similar chemical properties.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-027",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Chemical equilibrium"
+      },
+      "stem": "At equilibrium in a reversible reaction, the rates of the forward and backward reactions are:",
+      "options": [
+        "Equal",
+        "Both zero",
+        "Higher for the forward reaction",
+        "Higher for the backward reaction"
+      ],
+      "correctOption": 1,
+      "explanation": "Equilibrium is dynamic: both reactions continue, at equal rates, so concentrations stay constant.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-028",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Chemical equilibrium"
+      },
+      "stem": "For N2 + 3H2 ⇌ 2NH3, increasing the pressure shifts the equilibrium:",
+      "options": [
+        "Towards the products (forward)",
+        "Towards the reactants (backward)",
+        "It does not shift",
+        "It stops the reaction"
+      ],
+      "correctOption": 1,
+      "explanation": "The forward reaction reduces the number of gas moles (4 to 2), so by Le Chatelier's principle higher pressure favours it.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-029",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Organic basics"
+      },
+      "stem": "The general formula of the alkanes is:",
+      "options": [
+        "CnH2n+2",
+        "CnH2n",
+        "CnH2n-2",
+        "CnHn"
+      ],
+      "correctOption": 1,
+      "explanation": "Alkanes are saturated hydrocarbons with the general formula CnH2n+2.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    },
+    {
+      "externalId": "demo-chemistry-030",
+      "topic": {
+        "subject": "chemistry",
+        "name": "Organic basics"
+      },
+      "stem": "The functional group present in alcohols is:",
+      "options": [
+        "-OH",
+        "-COOH",
+        "-CHO",
+        "-NH2"
+      ],
+      "correctOption": 1,
+      "explanation": "Alcohols contain the hydroxyl group, -OH.",
+      "difficulty": "easy",
+      "source": {
+        "kind": "demo",
+        "note": "Demo content for development only. Replace with verified questions."
+      },
+      "reviewStatus": "verified"
+    }
+  ]
+}

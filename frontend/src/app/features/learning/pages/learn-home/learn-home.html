@@ -1,18 +1,13 @@
 <div class="page">
-  <header class="heading">
-    <div>
-      <p class="eyebrow">Learn</p>
-      <h1>Learning home</h1>
-      <p class="lede">Pick up where you left off, check today's plan and see how each subject is going.</p>
-    </div>
+  <app-page-header eyebrow="Learn" title="Learning home" description="Pick up where you left off, check today's plan and see how each subject is going.">
     <app-learn-tabs />
-  </header>
+  </app-page-header>
 
   <!-- Continue learning -->
   @if (syllabus.overview()) {
     @if (resume(); as r) {
       <section class="resume" [class]="theme(r.subject.code).cssClass" aria-labelledby="resume-title">
-        <span class="badge" aria-hidden="true">{{ theme(r.subject.code).letter }}</span>
+        <app-subject-badge [code]="r.subject.code" />
         <div class="resume-text">
           <p class="label">{{ r.started ? 'Continue learning' : 'Start learning' }} · {{ r.subject.name }}</p>
           <h2 id="resume-title">{{ r.subject.nextTopic?.name }}</h2>
@@ -71,7 +66,7 @@
           @for (s of data.subjects; track s.code) {
             <li [class]="theme(s.code).cssClass">
               <a [routerLink]="['/learn/subjects', s.code]">
-                <span class="badge small" aria-hidden="true">{{ theme(s.code).letter }}</span>
+                <app-subject-badge [code]="s.code" size="sm" />
                 <span class="name">{{ s.name }}<small>{{ s.topicsCompleted }} of {{ s.topicsTotal }} topics</small></span>
                 <strong>{{ s.progressPercent }}%</strong>
                 <app-progress-bar class="bar" [value]="s.progressPercent" [label]="s.name + ' progress'" />

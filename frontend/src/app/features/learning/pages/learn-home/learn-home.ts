@@ -2,9 +2,11 @@ import { ChangeDetectionStrategy, Component, OnInit, computed, inject } from '@a
 import { RouterLink } from '@angular/router';
 import { EmptyStateComponent, ErrorStateComponent, LoadingStateComponent } from '../../../../shared/components/feedback/feedback-states.component';
 import { IconComponent } from '../../../../shared/components/icon/icon.component';
+import { PageHeaderComponent } from '../../../../shared/components/page-header/page-header.component';
 import { ProgressBarComponent } from '../../../../shared/components/progress/progress-bar.component';
+import { SubjectBadgeComponent } from '../../../../shared/components/subject-badge/subject-badge.component';
+import { subjectTheme } from '../../../../shared/utils/subject-theme';
 import { LearnTabsComponent } from '../../components/learn-tabs/learn-tabs.component';
-import { subjectTheme } from '../../models/subject-theme';
 import { SubjectSummary } from '../../models/syllabus.model';
 import { StudyPlanService } from '../../services/study-plan.service';
 import { SyllabusService } from '../../services/syllabus.service';
@@ -16,7 +18,7 @@ import { SyllabusService } from '../../services/syllabus.service';
 @Component({
   selector: 'app-learn-home-page',
   standalone: true,
-  imports: [RouterLink, IconComponent, ProgressBarComponent, LearnTabsComponent, LoadingStateComponent, ErrorStateComponent, EmptyStateComponent],
+  imports: [RouterLink, IconComponent, PageHeaderComponent, SubjectBadgeComponent, ProgressBarComponent, LearnTabsComponent, LoadingStateComponent, ErrorStateComponent, EmptyStateComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './learn-home.html',
   styleUrl: './learn-home.scss',

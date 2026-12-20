@@ -2,7 +2,7 @@
   <main class="main-area">
     <div class="dashboard-content">
       @if (isPreview) {
-        <p class="preview-banner" role="note"><strong>Preview data.</strong> The numbers on this dashboard are samples until the dashboard API is connected. Your real progress is on <a routerLink="/learn/study-plan">Study plan</a> and <a routerLink="/learn/subjects">Subjects</a>.</p>
+        <app-notice class="preview-banner" variant="info" title="Preview data">The numbers on this dashboard are samples until the dashboard API is connected. Your real progress is on <a routerLink="/learn/study-plan">Study plan</a> and <a routerLink="/learn/subjects">Subjects</a>.</app-notice>
       }
       <section class="welcome-row">
         <div>

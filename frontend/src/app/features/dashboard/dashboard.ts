@@ -1,6 +1,7 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { AuthService } from '../../core/services/auth.service';
+import { NoticeComponent } from '../../shared/components/notice/notice.component';
 
 type SubjectTone = 'math' | 'physics' | 'chemistry';
 type MissionStatus = 'available' | 'completed';
@@ -20,7 +21,7 @@ interface Mission {
 @Component({
   selector: 'app-dashboard',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, NoticeComponent],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss'
 })

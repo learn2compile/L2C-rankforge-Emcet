@@ -1,11 +1,11 @@
 <div class="page">
-  @if (topic(); as t) {
+  @if (topic.data(); as t) {
     <nav class="crumbs" aria-label="Breadcrumb">
       <a [routerLink]="['/learn/subjects', t.subject.code]"><app-icon name="chevron-left" />{{ t.subject.name }}</a>
     </nav>
 
-    <header class="hero" [class]="theme().cssClass">
-      <span class="badge" aria-hidden="true">{{ theme().letter }}</span>
+    <header class="hero" [class]="themeClass()">
+      <app-subject-badge [code]="t.subject.code" />
       <div>
         <p class="eyebrow">{{ t.subject.name }}@if (t.chapter) { · {{ t.chapter.name }} }</p>
         <h1>{{ t.name }}</h1>
@@ -16,18 +16,18 @@
     <section class="status" [attr.data-status]="t.status" aria-labelledby="status-title">
       <div>
         <h2 id="status-title">Your progress</h2>
-        <p class="pill">{{ statusLabel() }}</p>
+        <app-status-pill [variant]="t.status === 'completed' ? 'success' : 'neutral'">{{ statusLabel() }}</app-status-pill>
       </div>
       <div class="actions">
         @if (t.status === 'not_started') {
-          <button type="button" class="primary" [disabled]="saving()" (click)="setStatus('in_progress')">{{ saving() ? 'Saving…' : 'Start topic' }}</button>
+          <button type="button" class="primary" [disabled]="save.pending()" (click)="setStatus('in_progress')">{{ save.pending() ? 'Saving…' : 'Start topic' }}</button>
         } @else if (t.status === 'in_progress') {
-          <button type="button" class="primary" [disabled]="saving()" (click)="setStatus('completed')">{{ saving() ? 'Saving…' : 'Mark complete' }}</button>
+          <button type="button" class="primary" [disabled]="save.pending()" (click)="setStatus('completed')">{{ save.pending() ? 'Saving…' : 'Mark complete' }}</button>
         } @else {
-          <button type="button" class="secondary" [disabled]="saving()" (click)="setStatus('not_started')">{{ saving() ? 'Saving…' : 'Undo' }}</button>
+          <button type="button" class="secondary" [disabled]="save.pending()" (click)="setStatus('not_started')">{{ save.pending() ? 'Saving…' : 'Undo' }}</button>
         }
       </div>
-      @if (actionError()) { <p class="error" role="alert">{{ actionError() }}</p> }
+      @if (save.error()) { <app-notice variant="error">{{ save.error() }}</app-notice> }
       <p class="fine-print">You mark this yourself. Marking topics gives no XP; XP comes only from study-plan missions.</p>
     </section>
 
@@ -47,8 +47,8 @@
         <a class="next" [routerLink]="['/learn/topics', next.id]"><span>Next</span>{{ next.name }}</a>
       }
     </nav>
-  } @else if (error()) {
-    <app-error-state title="Could not load this topic" [message]="error()" (retry)="load()" />
+  } @else if (topic.error()) {
+    <app-error-state title="Could not load this topic" [message]="topic.error()" (retry)="reload()" />
     <p class="back"><a routerLink="/learn/subjects">Back to subjects</a></p>
   } @else {
     <app-loading-state label="Loading topic" [count]="2" />

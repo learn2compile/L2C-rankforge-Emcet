@@ -7,6 +7,8 @@ import { AuthService } from '../../../core/services/auth.service';
 import { ExamContextService } from '../../../core/services/exam-context.service';
 import { AppHeaderComponent } from '../../navigation/app-header/app-header.component';
 import { DesktopSidebarComponent } from '../../navigation/desktop-sidebar/desktop-sidebar.component';
+import { OfflineBannerComponent } from '../../components/offline-banner/offline-banner.component';
+import { ToastHostComponent } from '../../components/toast/toast-host.component';
 import { MobileBottomNavComponent } from '../../navigation/mobile-bottom-nav/mobile-bottom-nav.component';
 import { MobileMenuDrawerComponent } from '../../navigation/mobile-menu-drawer/mobile-menu-drawer.component';
 
@@ -17,7 +19,7 @@ import { MobileMenuDrawerComponent } from '../../navigation/mobile-menu-drawer/m
 @Component({
   selector: 'app-authenticated-layout',
   standalone: true,
-  imports: [RouterOutlet, AppHeaderComponent, DesktopSidebarComponent, MobileBottomNavComponent, MobileMenuDrawerComponent],
+  imports: [RouterOutlet, OfflineBannerComponent, ToastHostComponent, AppHeaderComponent, DesktopSidebarComponent, MobileBottomNavComponent, MobileMenuDrawerComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './authenticated-layout.component.html',
   styleUrl: './authenticated-layout.component.scss',

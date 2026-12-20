@@ -1,10 +1,14 @@
-import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { AsyncAction, AsyncResource } from '../../../../core/utils/async-resource';
 import { ErrorStateComponent, LoadingStateComponent } from '../../../../shared/components/feedback/feedback-states.component';
 import { IconComponent } from '../../../../shared/components/icon/icon.component';
-import { subjectTheme } from '../../models/subject-theme';
-import { TopicDetail, TopicStatus } from '../../models/syllabus.model';
+import { NoticeComponent } from '../../../../shared/components/notice/notice.component';
+import { StatusPillComponent } from '../../../../shared/components/status-pill/status-pill.component';
+import { SubjectBadgeComponent } from '../../../../shared/components/subject-badge/subject-badge.component';
+import { subjectTheme } from '../../../../shared/utils/subject-theme';
+import { TopicStatus } from '../../models/syllabus.model';
 import { SyllabusService } from '../../services/syllabus.service';
 
 const LABELS: Record<TopicStatus, string> = { not_started: 'Not started', in_progress: 'In progress', completed: 'Completed' };
@@ -16,7 +20,7 @@ const LABELS: Record<TopicStatus, string> = { not_started: 'Not started', in_pro
 @Component({
   selector: 'app-topic-details-page',
   standalone: true,
-  imports: [RouterLink, IconComponent, LoadingStateComponent, ErrorStateComponent],
+  imports: [RouterLink, IconComponent, NoticeComponent, StatusPillComponent, SubjectBadgeComponent, LoadingStateComponent, ErrorStateComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './topic-details.html',
   styleUrl: './topic-details.scss',
@@ -25,39 +29,27 @@ export class TopicDetailsPage {
   private readonly route = inject(ActivatedRoute);
   private readonly syllabus = inject(SyllabusService);
 
-  protected readonly topic = signal<TopicDetail | null>(null);
-  protected readonly loading = signal(true);
-  protected readonly error = signal('');
-  protected readonly saving = signal(false);
-  protected readonly actionError = signal('');
-  protected readonly theme = computed(() => subjectTheme(this.topic()?.subject.code ?? ''));
-  protected readonly statusLabel = computed(() => LABELS[this.topic()?.status ?? 'not_started']);
+  protected readonly topic = new AsyncResource((id: string) => this.syllabus.getTopic(id));
+  protected readonly save = new AsyncAction((id: number, status: TopicStatus) => this.syllabus.setTopicStatusFor(id, status));
+  protected readonly themeClass = computed(() => subjectTheme(this.topic.data()?.subject.code ?? '').cssClass);
+  protected readonly statusLabel = computed(() => LABELS[this.topic.data()?.status ?? 'not_started']);
   private id = '';
 
   constructor() {
     this.route.paramMap.pipe(takeUntilDestroyed(inject(DestroyRef))).subscribe((params) => {
       this.id = params.get('id') ?? '';
-      void this.load();
+      this.save.clearError();
+      void this.topic.load(this.id);
     });
   }
 
-  protected async load(): Promise<void> {
-    this.loading.set(true);
-    this.error.set('');
-    this.actionError.set('');
-    this.topic.set(null);
-    try { this.topic.set(await this.syllabus.getTopic(this.id)); }
-    catch (error) { this.error.set(this.syllabus.errorMessage(error)); }
-    finally { this.loading.set(false); }
-  }
+  protected reload(): void { void this.topic.reload(); }
 
   protected async setStatus(status: TopicStatus): Promise<void> {
-    const current = this.topic();
-    if (!current || this.saving()) return;
-    this.saving.set(true);
-    this.actionError.set('');
-    try { this.topic.set(await this.syllabus.setTopicStatusFor(current.id, status)); }
-    catch (error) { this.actionError.set(this.syllabus.errorMessage(error)); }
-    finally { this.saving.set(false); }
+    const current = this.topic.data();
+    if (!current) return;
+    const updated = await this.save.run(current.id, status);
+    // Ignore the answer if the student has already moved to another topic while it was saving.
+    if (updated && this.topic.data()?.id === updated.id) this.topic.data.set(updated);
   }
 }

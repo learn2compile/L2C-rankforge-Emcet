@@ -328,4 +328,5 @@ button, a, select { -webkit-tap-highlight-color: transparent; }
 :host { min-height: 0; background: transparent; }
 .rf-app { min-height: 0; }
 .main-area { margin-left: 0 !important; padding-bottom: 0 !important; min-height: 0; }
-.preview-banner { margin: 0 0 18px; padding: 12px 14px; border: 1px solid #ffe0c9; border-radius: 12px; background: #fff7f1; color: #7a4a2a; font-size: 13px; line-height: 1.6; a { color: #e95418; font-weight: 700; text-decoration: underline; } }
+.preview-banner { display: block; margin: 0 0 18px; }
+.preview-banner a { color: inherit; font-weight: 700; text-decoration: underline; }

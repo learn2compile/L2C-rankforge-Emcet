@@ -4,6 +4,7 @@ import { FormsModule } from '@angular/forms';
 import { ExamCode } from '../../../../core/models/exam.model';
 import { ExamContextService } from '../../../../core/services/exam-context.service';
 import { ErrorStateComponent, LoadingStateComponent } from '../../../../shared/components/feedback/feedback-states.component';
+import { NoticeComponent } from '../../../../shared/components/notice/notice.component';
 import { LearnTabsComponent } from '../../components/learn-tabs/learn-tabs.component';
 import { PlanMission, PlanStage, RhythmItem } from '../../models/study-plan.model';
 import { StudyPlanService } from '../../services/study-plan.service';
@@ -27,7 +28,7 @@ const VISUAL_FALLBACK = { icon: '📘', color: 'math' };
 @Component({
   selector: 'app-study-plan',
   standalone: true,
-  imports: [CommonModule, FormsModule, LearnTabsComponent, LoadingStateComponent, ErrorStateComponent],
+  imports: [CommonModule, FormsModule, LearnTabsComponent, NoticeComponent, LoadingStateComponent, ErrorStateComponent],
   templateUrl: './study-plan.html',
   styleUrl: './study-plan.scss',
 })

@@ -13,6 +13,8 @@ export const routes: Routes = [
     children: [
       { path: 'home', title: 'Your study dashboard | RankForge', loadComponent: () => import('./features/dashboard/dashboard').then((m) => m.Dashboard) },
       { path: 'learn', loadChildren: () => import('./features/learning/learning.routes').then((m) => m.LEARNING_ROUTES) },
+      { path: 'practice', loadChildren: () => import('./features/practice/practice.routes').then((m) => m.PRACTICE_ROUTES) },
+      { path: 'mock-tests', loadChildren: () => import('./features/mock-tests/mock-tests.routes').then((m) => m.MOCK_TESTS_ROUTES) },
       { path: '', loadChildren: () => import('./features/workspace/workspace.routes').then((m) => m.WORKSPACE_ROUTES) },
     ],
   },
@@ -20,5 +22,5 @@ export const routes: Routes = [
   // Legacy URLs from earlier builds keep working.
   { path: 'study-plan', pathMatch: 'full', redirectTo: 'learn/study-plan' },
   { path: 'subjects', pathMatch: 'full', redirectTo: 'learn/subjects' },
-  { path: '**', redirectTo: '' },
+  { path: '**', title: 'Page not found | RankForge', loadComponent: () => import('./features/not-found/not-found.page').then((m) => m.NotFoundPage) },
 ];

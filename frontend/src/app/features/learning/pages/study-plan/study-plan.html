@@ -5,7 +5,7 @@
     <div class="page-container">
       <ng-container *ngIf="plan() as p; else stateTpl">
       <app-learn-tabs class="learn-tabs" />
-      <p class="plan-notice" role="alert" *ngIf="service.actionError()">{{ service.actionError() }}</p>
+      <app-notice class="plan-notice" variant="error" *ngIf="service.actionError()">{{ service.actionError() }}</app-notice>
       <!-- Page heading -->
       <section class="page-heading">
         <div>

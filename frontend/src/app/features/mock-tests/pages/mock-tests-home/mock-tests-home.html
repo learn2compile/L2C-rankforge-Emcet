@@ -1,0 +1,36 @@
+<div class="page">
+  <app-page-header eyebrow="Mock tests" title="Mock tests" description="Timed tests help you build exam stamina and find the gaps that practice alone can hide." />
+
+  <app-notice variant="pending" title="Mock tests are not available yet">
+    No test papers have been published, so you cannot start an attempt today. RankForge will not show sample tests, scores or rank estimates. When tests open, each one will say whether it is an official past paper or a RankForge practice test.
+  </app-notice>
+
+  <section class="coverage" aria-labelledby="coverage-title">
+    <h2 id="coverage-title" class="section-title">Get ready with the syllabus</h2>
+    @if (syllabus.overview(); as data) {
+      <div class="coverage-card">
+        <p class="coverage-value"><strong>{{ data.overall.progressPercent }}%</strong>
+          <span>{{ data.overall.topicsCompleted }} of {{ data.overall.topicsTotal }} topics completed</span></p>
+        <app-progress-bar [value]="data.overall.progressPercent" label="Overall syllabus progress" />
+        <div class="links">
+          <a routerLink="/learn/subjects">Continue your syllabus<app-icon name="chevron-right" /></a>
+          <a routerLink="/learn/study-plan">Open your study plan<app-icon name="chevron-right" /></a>
+        </div>
+      </div>
+    } @else if (syllabus.overviewError()) {
+      <app-error-state title="Could not load your progress" [message]="syllabus.overviewError()" (retry)="reload()" />
+    } @else {
+      <app-loading-state label="Loading your progress" [count]="1" />
+    }
+  </section>
+
+  <section aria-labelledby="planned-title">
+    <h2 id="planned-title" class="section-title">What mock tests will include</h2>
+    <ul class="planned">
+      @for (item of planned; track item.title) {
+        <li><div><h3>{{ item.title }}</h3><p>{{ item.description }}</p></div><app-status-pill>Planned</app-status-pill></li>
+      }
+    </ul>
+    <p class="fine-print">The paper pattern and marking will follow the official format for your exam year, and will be confirmed before the first test is published.</p>
+  </section>
+</div>
