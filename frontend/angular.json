@@ -45,21 +45,28 @@
             }
           },
           "configurations": {
-            "production": {
-              "budgets": [
-                {
-                  "type": "initial",
-                  "maximumWarning": "500kB",
-                  "maximumError": "1MB"
-                },
-                {
-                  "type": "anyComponentStyle",
-                  "maximumWarning": "24kB",
-                  "maximumError": "30kB"
-                }
-              ],
-              "outputHashing": "all"
+          "production": {
+            "optimization": {
+              "scripts": true,
+              "styles": true,
+              "fonts": {
+                "inline": false
+              }
             },
+            "budgets": [
+              {
+                "type": "initial",
+                "maximumWarning": "500kB",
+                "maximumError": "1MB"
+              },
+              {
+                "type": "anyComponentStyle",
+                "maximumWarning": "24kB",
+                "maximumError": "30kB"
+              }
+            ],
+            "outputHashing": "all"
+          },
             "development": {
               "optimization": false,
               "extractLicenses": false,
