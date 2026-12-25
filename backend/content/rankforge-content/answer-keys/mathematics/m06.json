@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "M06",
+  "answerKeys": [
+    {
+      "questionId": "rf-mathematics-m06-q001",
+      "correctIndex": 2,
+      "explanation": "\\(5!=5\\cdot4\\cdot3\\cdot2\\cdot1=120\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q002",
+      "correctIndex": 3,
+      "explanation": "\\({}^6P_2=6\\cdot5=30\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q003",
+      "correctIndex": 2,
+      "explanation": "\\({}^7C_3=\\dfrac{7\\cdot6\\cdot5}{3\\cdot2\\cdot1}=35\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q004",
+      "correctIndex": 0,
+      "explanation": "\\({}^{10}C_8={}^{10}C_2=\\dfrac{10\\cdot9}{2}=45\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q005",
+      "correctIndex": 1,
+      "explanation": "Three distinct letters can be arranged in \\(3!=6\\) ways."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q006",
+      "correctIndex": 1,
+      "explanation": "The letters L and E each occur twice: \\(\\dfrac{5!}{2!\\,2!}=30\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q007",
+      "correctIndex": 0,
+      "explanation": "Choose and arrange 4 of 5 digits: \\({}^5P_4=120\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q008",
+      "correctIndex": 0,
+      "explanation": "Total \\({}^9C_3=84\\). Committees with no woman: \\({}^5C_3=10\\). So \\(84-10=74\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q009",
+      "correctIndex": 3,
+      "explanation": "Circular arrangements of \\(n\\) distinct objects: \\((n-1)!=5!=120\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q010",
+      "correctIndex": 3,
+      "explanation": "Diagonals \\(={}^{10}C_2-10=45-10=35\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q011",
+      "correctIndex": 3,
+      "explanation": "\\(n(n-1)=56\\Rightarrow n^2-n-56=0\\Rightarrow n=8\\) (rejecting \\(-7\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q012",
+      "correctIndex": 1,
+      "explanation": "\\({}^nC_r={}^nC_s\\) with \\(r\\ne s\\) implies \\(r+s=n\\), so \\(n=7\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q013",
+      "correctIndex": 1,
+      "explanation": "There are 11 letters with M, A, T each repeated twice: \\(\\dfrac{11!}{2!\\,2!\\,2!}=\\dfrac{39916800}{8}=4989600\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q014",
+      "correctIndex": 0,
+      "explanation": "Any 3 points form a triangle: \\({}^{12}C_3=220\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q015",
+      "correctIndex": 2,
+      "explanation": "Treat the 5 vowels E, U, A, I, O as one block: \\(4!\\) arrangements of the block with Q, T, N, and \\(5!\\) inside the block. Total \\(4!\\cdot5!=2880\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q016",
+      "correctIndex": 2,
+      "explanation": "Ending in 0: \\(9\\cdot8\\cdot7\\cdot6=3024\\). Ending in 5: first digit has 8 choices (not 0, not 5), the next three have \\(8\\cdot7\\cdot6\\): \\(8\\cdot336=2688\\). Total \\(5712\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q017",
+      "correctIndex": 2,
+      "explanation": "By stars and bars: \\({}^{10+3-1}C_{3-1}={}^{12}C_2=66\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q018",
+      "correctIndex": 1,
+      "explanation": "Choose the 3 books for A; B gets the rest: \\({}^6C_3=20\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q019",
+      "correctIndex": 0,
+      "explanation": "Seat the boys first: \\(5!\\). The 6 gaps (including ends) take the girls in \\({}^6P_3=120\\) ways. Total \\(120\\cdot120=14400\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q020",
+      "correctIndex": 3,
+      "explanation": "Choose 2 of 9 horizontal lines and 2 of 9 vertical lines: \\({}^9C_2\\cdot{}^9C_2=36\\cdot36=1296\\)."
+    }
+  ]
+}

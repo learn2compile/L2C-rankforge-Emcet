@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20.11" },
+  "engines": {
+    "node": ">=20.11"
+  },
   "scripts": {
     "start": "node --env-file=.env src/server.mjs",
     "dev": "node --env-file=.env --watch src/server.mjs",
@@ -11,7 +13,13 @@
     "questions:validate": "node src/scripts/import-questions.mjs content/questions --validate-only",
     "questions:import": "node --env-file=.env src/scripts/import-questions.mjs content/questions",
     "questions:remove-demo": "node --env-file=.env src/scripts/import-questions.mjs --remove-demo",
-    "test": "node --test"
+    "mocks:validate": "node src/scripts/sync-mocks.mjs content/mocks/mocks.json --validate-only",
+    "mocks:sync": "node --env-file=.env src/scripts/sync-mocks.mjs content/mocks/mocks.json",
+    "plans:validate": "node src/scripts/sync-plans.mjs content/plans/plans.json --validate-only",
+    "plans:sync": "node --env-file=.env src/scripts/sync-plans.mjs content/plans/plans.json",
+    "test": "node --test --test-concurrency=1",
+    "content:validate": "node src/scripts/content-release.mjs validate",
+    "content:import": "node --env-file=.env src/scripts/content-release.mjs import"
   },
   "dependencies": {
     "express": "^5.1.0",

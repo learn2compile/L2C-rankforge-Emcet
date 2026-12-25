@@ -1,0 +1,23 @@
+{
+  "_note": "Full-length blueprints follow the published AP/TS EAPCET engineering pattern as reported by coaching sites (160 questions, 180 minutes, +1 correct, no negative marking). It has NOT been checked against the 2027 official notification, which has not been issued. They only become startable once the bank holds enough verified (non-demo) questions. The sample mini mock uses demo questions and is not exam material.",
+  "mocks": [
+    {
+      "code": "ap-eapcet-full-mpc", "title": "AP EAPCET full-length mock (MPC)", "exam": "AP", "durationMinutes": 180,
+      "marksCorrect": 1, "marksIncorrect": 0, "isOfficialPattern": true, "allowDemo": false, "isActive": true,
+      "sections": [{ "subject": "math", "questions": 80 }, { "subject": "physics", "questions": 40 }, { "subject": "chemistry", "questions": 40 }],
+      "description": "160 questions in 3 hours, 1 mark each, no negative marking."
+    },
+    {
+      "code": "ts-eapcet-full-mpc", "title": "TS EAPCET full-length mock (MPC)", "exam": "TS", "durationMinutes": 180,
+      "marksCorrect": 1, "marksIncorrect": 0, "isOfficialPattern": true, "allowDemo": false, "isActive": true,
+      "sections": [{ "subject": "math", "questions": 80 }, { "subject": "physics", "questions": 40 }, { "subject": "chemistry", "questions": 40 }],
+      "description": "160 questions in 3 hours, 1 mark each, no negative marking."
+    },
+    {
+      "code": "sample-mini-mock", "title": "Sample mini mock (demo questions)", "exam": "ANY", "durationMinutes": 20,
+      "marksCorrect": 1, "marksIncorrect": 0, "isOfficialPattern": false, "allowDemo": true, "isActive": true,
+      "sections": [{ "subject": "math", "questions": 6 }, { "subject": "physics", "questions": 4 }, { "subject": "chemistry", "questions": 4 }],
+      "description": "A short practice run of the mock-test screen using sample questions. Not exam material and not a rank predictor."
+    }
+  ]
+}

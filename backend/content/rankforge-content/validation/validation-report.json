@@ -1,0 +1,33 @@
+{
+  "releaseId": "rankforge-development-001",
+  "generatedAt": "2026-12-24T11:38:05.844Z",
+  "technicalValidation": {
+    "passed": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "errors": [],
+    "warnings": []
+  },
+  "statistics": {
+    "questions": 240,
+    "answerKeys": 240,
+    "activeChapters": 12,
+    "chapters": 76,
+    "mockTests": 3,
+    "bySubject": {
+      "MATHEMATICS": 80,
+      "PHYSICS": 80,
+      "CHEMISTRY": 80
+    },
+    "answerPositions": [
+      60,
+      60,
+      60,
+      60
+    ]
+  },
+  "academicValidation": {
+    "status": "NOT_REVIEWED",
+    "note": "Technical validation checks structure and consistency only. It cannot confirm that any question or answer is academically correct. Generated questions stay UNVERIFIED until a subject expert reviews them."
+  }
+}

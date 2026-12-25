@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "id": "rf-demo-mock-001",
+  "title": "RankForge Demo Mock Test 1",
+  "description": "A short development demo that mixes questions from several chapters. It does not follow the official exam pattern.",
+  "testType": "DEVELOPMENT_DEMO",
+  "status": "DEVELOPMENT",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "durationMinutes": 60,
+  "totalQuestions": 30,
+  "totalMarks": 30,
+  "markingScheme": {
+    "correct": 1,
+    "incorrect": 0,
+    "unanswered": 0
+  },
+  "instructions": [
+    "This is a development demo test with generated, unreviewed questions.",
+    "Each question has four options and exactly one correct answer.",
+    "There is no negative marking in this demo.",
+    "The timer runs on the server; the test is submitted automatically when time is up."
+  ],
+  "sections": [
+    {
+      "id": "MATHEMATICS",
+      "name": "Mathematics",
+      "questionCount": 10,
+      "questionIds": [
+        "rf-mathematics-m04-q002",
+        "rf-mathematics-m04-q008",
+        "rf-mathematics-m04-q018",
+        "rf-mathematics-m05-q003",
+        "rf-mathematics-m05-q010",
+        "rf-mathematics-m05-q019",
+        "rf-mathematics-m06-q004",
+        "rf-mathematics-m06-q013",
+        "rf-mathematics-m19-q005",
+        "rf-mathematics-m19-q014"
+      ]
+    },
+    {
+      "id": "PHYSICS",
+      "name": "Physics",
+      "questionCount": 10,
+      "questionIds": [
+        "rf-physics-p02-q002",
+        "rf-physics-p02-q008",
+        "rf-physics-p02-q018",
+        "rf-physics-p04-q003",
+        "rf-physics-p04-q010",
+        "rf-physics-p04-q019",
+        "rf-physics-p05-q004",
+        "rf-physics-p05-q013",
+        "rf-physics-p17-q005",
+        "rf-physics-p17-q014"
+      ]
+    },
+    {
+      "id": "CHEMISTRY",
+      "name": "Chemistry",
+      "questionCount": 10,
+      "questionIds": [
+        "rf-chemistry-c01-q002",
+        "rf-chemistry-c01-q008",
+        "rf-chemistry-c01-q018",
+        "rf-chemistry-c02-q003",
+        "rf-chemistry-c02-q010",
+        "rf-chemistry-c02-q019",
+        "rf-chemistry-c05-q004",
+        "rf-chemistry-c05-q013",
+        "rf-chemistry-c07-q005",
+        "rf-chemistry-c07-q014"
+      ]
+    }
+  ]
+}

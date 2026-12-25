@@ -27,10 +27,12 @@ export function setSessionCookie(res, token) {
 export function clearSessionCookie(res) { res.clearCookie('rf_session', cookieOptions()); }
 export function clearOauthCookie(res) { res.clearCookie('rf_oauth_state', cookieOptions({ httpOnly: true })); }
 
-export async function createSession(userId, res) {
+export async function createSession(userId, res, req = null) {
   const raw = (await import('node:crypto')).randomBytes(32).toString('base64url');
   const expiresAt = new Date(Date.now() + config.sessionTtlDays * 24 * 60 * 60 * 1000);
-  await pool.query('INSERT INTO sessions(user_id, token_hash, expires_at) VALUES ($1, $2, $3)', [userId, sha256(raw), expiresAt]);
+  const userAgent = String(req?.get?.('user-agent') || '').slice(0, 255) || null;
+  const ip = String(req?.ip || '').slice(0, 64) || null;
+  await pool.query('INSERT INTO sessions(user_id, token_hash, expires_at, user_agent, ip_address) VALUES ($1, $2, $3, $4, $5)', [userId, sha256(raw), expiresAt, userAgent, ip]);
   setSessionCookie(res, raw);
   return expiresAt;
 }
@@ -39,9 +41,11 @@ export async function optionalSession(req, res, next) {
   try {
     const raw = req.cookies?.rf_session;
     if (!raw) { req.user = null; return next(); }
-    const result = await pool.query(`SELECT u.*, s.id AS session_id FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = $1 AND s.expires_at > NOW() AND u.status = 'active' LIMIT 1`, [sha256(raw)]);
+    const result = await pool.query(`SELECT u.*, s.id AS session_id FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = $1 AND s.revoked_at IS NULL AND s.expires_at > NOW() AND u.status = 'active' LIMIT 1`, [sha256(raw)]);
     if (!result.rowCount) { req.user = null; return next(); }
     req.user = result.rows[0];
+    const roles = await pool.query('SELECT role FROM user_roles WHERE user_id = $1', [req.user.id]);
+    req.user.roles = ['student', ...roles.rows.map((row) => row.role)];
     await pool.query('UPDATE sessions SET last_seen_at = NOW() WHERE id = $1', [req.user.session_id]);
     next();
   } catch (error) { next(error); }

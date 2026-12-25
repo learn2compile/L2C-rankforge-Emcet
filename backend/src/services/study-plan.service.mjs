@@ -18,7 +18,7 @@ async function ensureDailyMissions(db, userId, planDate) {
     await db.query(
       `INSERT INTO study_missions(user_id, plan_date, kind, subject_id, topic_id, title, description, duration_min, question_target, xp)
        SELECT $1::uuid, $2::date, 'daily', t.subject_id, t.id, t.mission_title, t.mission_description, t.minutes, t.questions, t.xp
-       FROM topics t WHERE t.subject_id = $3
+       FROM topics t WHERE t.subject_id = $3 AND t.is_active
        ORDER BY (SELECT COUNT(*) FROM study_missions m WHERE m.user_id = $1::uuid AND m.topic_id = t.id AND m.status = 'completed') ASC, t.position ASC
        LIMIT 1
        ON CONFLICT (user_id, plan_date, subject_id) WHERE kind = 'daily' DO NOTHING`,

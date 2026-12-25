@@ -1,3 +1,4 @@
+import '../db/no-statement-timeout.mjs';
 // Usage: node --env-file=.env src/scripts/import-questions.mjs <file-or-folder>... [--validate-only] [--dry-run] [--allow-demo]
 //        node --env-file=.env src/scripts/import-questions.mjs --remove-demo
 // Reads every *.json file (a folder means all *.json files in it), validates ALL of them first, then imports in one
@@ -57,6 +58,7 @@ try {
   }
 } catch (error) {
   console.error(`Import failed: ${error.message}`);
+  if (error.code === '42P01') console.error('The database does not have the RankForge tables yet. Run "npm run db:migrate" first, then try again.');
   process.exitCode = 1;
 } finally {
   if (!flags.has('--validate-only')) { const { pool } = await import('../db/pool.mjs'); await pool.end(); }

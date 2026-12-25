@@ -12,7 +12,6 @@ export const WORKSPACE_ROUTES: Routes = [
   { path: 'achievements', data: { screen: 'achievements' }, title: 'Achievements | RankForge', loadComponent: workspace },
   { path: 'notifications', data: { screen: 'notifications' }, title: 'Notifications | RankForge', loadComponent: workspace },
   { path: 'profile', data: { screen: 'profile' }, title: 'Profile | RankForge', loadComponent: workspace },
-  { path: 'subscription', data: { screen: 'subscription' }, title: 'Subscription | RankForge', loadComponent: workspace },
   { path: 'settings', data: { screen: 'settings' }, title: 'Settings | RankForge', loadComponent: workspace },
   { path: 'help', data: { screen: 'help' }, title: 'Help | RankForge', loadComponent: workspace },
   { path: 'feedback', data: { screen: 'feedback' }, title: 'Feedback | RankForge', loadComponent: workspace },

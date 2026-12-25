@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "P02",
+  "answerKeys": [
+    {
+      "questionId": "rf-physics-p02-q001",
+      "correctIndex": 0,
+      "explanation": "\\(72\\ \\text{km/h}=72\\times\\dfrac{1000}{3600}\\ \\text{m/s}=20\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q002",
+      "correctIndex": 0,
+      "explanation": "Displacement is the net change in position: \\(6-2=4\\ \\text{m}\\). (The distance travelled is \\(8\\ \\text{m}\\).)"
+    },
+    {
+      "questionId": "rf-physics-p02-q003",
+      "correctIndex": 3,
+      "explanation": "\\(v=u+at=0+2\\times5=10\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q004",
+      "correctIndex": 3,
+      "explanation": "\\(h=\\tfrac12gt^2\\Rightarrow20=5t^2\\Rightarrow t=2\\ \\text{s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q005",
+      "correctIndex": 2,
+      "explanation": "Slope \\(=\\dfrac{dx}{dt}\\), which is the velocity of the particle."
+    },
+    {
+      "questionId": "rf-physics-p02-q006",
+      "correctIndex": 2,
+      "explanation": "\\(s=ut+\\tfrac12at^2=5(4)+\\tfrac12(2)(16)=20+16=36\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q007",
+      "correctIndex": 0,
+      "explanation": "\\(v^2=u^2+2as\\Rightarrow s=\\dfrac{400-100}{2\\times5}=30\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q008",
+      "correctIndex": 3,
+      "explanation": "At the top \\(v=0\\): \\(H=\\dfrac{u^2}{2g}=\\dfrac{400}{20}=20\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q009",
+      "correctIndex": 1,
+      "explanation": "Time to the top is \\(u/g=2\\ \\text{s}\\); the fall takes equally long, so the total is \\(4\\ \\text{s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q010",
+      "correctIndex": 1,
+      "explanation": "\\(0=u^2-2as\\Rightarrow s=\\dfrac{400}{10}=40\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q011",
+      "correctIndex": 3,
+      "explanation": "\\(s_n=u+\\tfrac a2(2n-1)=2+2\\times9=20\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q012",
+      "correctIndex": 3,
+      "explanation": "For equal distances \\(d\\): average speed \\(=\\dfrac{2d}{d/40+d/60}=\\dfrac{2\\cdot40\\cdot60}{100}=48\\ \\text{km/h}\\), not the arithmetic mean."
+    },
+    {
+      "questionId": "rf-physics-p02-q013",
+      "correctIndex": 0,
+      "explanation": "Area under the graph: triangle \\(\\tfrac12(5)(10)=25\\ \\text{m}\\) plus rectangle \\(10\\times5=50\\ \\text{m}\\), total \\(75\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q014",
+      "correctIndex": 2,
+      "explanation": "\\(v=\\dfrac{dx}{dt}=6t-2\\). At \\(t=2\\ \\text{s}\\): \\(v=10\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q015",
+      "correctIndex": 2,
+      "explanation": "Height \\(=\\tfrac12(10)(16)=80\\ \\text{m}\\). Distance in the first \\(3\\ \\text{s}\\) \\(=\\tfrac12(10)(9)=45\\ \\text{m}\\). Last second: \\(80-45=35\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q016",
+      "correctIndex": 0,
+      "explanation": "\\(v=u-gt=30-40=-10\\ \\text{m/s}\\): the stone is moving downward at \\(10\\ \\text{m/s}\\) (it reached the top at \\(3\\ \\text{s}\\))."
+    },
+    {
+      "questionId": "rf-physics-p02-q017",
+      "correctIndex": 2,
+      "explanation": "The relative speed is \\(30-20=10\\ \\text{m/s}\\), so closing \\(100\\ \\text{m}\\) takes \\(10\\ \\text{s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q018",
+      "correctIndex": 1,
+      "explanation": "Stage 1: \\(s_1=\\tfrac12(2)(100)=100\\ \\text{m}\\) and \\(v=20\\ \\text{m/s}\\). Stage 2: \\(20\\times5=100\\ \\text{m}\\). Total \\(200\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q019",
+      "correctIndex": 1,
+      "explanation": "\\(s_n=\\tfrac g2(2n-1)=5\\times9=45\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q020",
+      "correctIndex": 1,
+      "explanation": "\\(v=t(4-t)\\ge0\\) for \\(0\\le t\\le4\\), so distance equals displacement: \\(\\int_0^4(4t-t^2)\\,dt=\\left[2t^2-\\tfrac{t^3}{3}\\right]_0^4=32-\\tfrac{64}{3}=\\tfrac{32}{3}\\ \\text{m}\\)."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "P05",
+  "answerKeys": [
+    {
+      "questionId": "rf-physics-p05-q001",
+      "correctIndex": 2,
+      "explanation": "\\(W=Fd\\cos0^\\circ=10\\times5=50\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q002",
+      "correctIndex": 2,
+      "explanation": "\\(K=\\tfrac12mv^2=\\tfrac12(2)(9)=9\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q003",
+      "correctIndex": 2,
+      "explanation": "\\(U=mgh=5\\times10\\times10=500\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q004",
+      "correctIndex": 1,
+      "explanation": "\\(P=\\dfrac Wt=\\dfrac{600}{20}=30\\ \\text{W}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q005",
+      "correctIndex": 1,
+      "explanation": "\\(1\\ \\text{J}=1\\ \\text{N m}=1\\ \\text{kg m s}^{-2}\\cdot\\text{m}=1\\ \\text{kg m}^2\\text{s}^{-2}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q006",
+      "correctIndex": 2,
+      "explanation": "\\(W=Fd\\cos\\theta=10\\times4\\times\\cos60^\\circ=20\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q007",
+      "correctIndex": 3,
+      "explanation": "\\(K\\propto v^2\\), so doubling \\(v\\) multiplies \\(K\\) by \\(4\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q008",
+      "correctIndex": 1,
+      "explanation": "\\(mgh=\\tfrac12mv^2\\Rightarrow v=\\sqrt{2gh}=\\sqrt{400}=20\\ \\text{m/s}\\). The mass cancels."
+    },
+    {
+      "questionId": "rf-physics-p05-q009",
+      "correctIndex": 3,
+      "explanation": "\\(W=\\Delta K=\\tfrac12(1000)(400-100)=1.5\\times10^5\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q010",
+      "correctIndex": 0,
+      "explanation": "\\(U=\\tfrac12kx^2=\\tfrac12(200)(0.01)=1\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q011",
+      "correctIndex": 0,
+      "explanation": "At constant speed the lifting force equals the weight: \\(P=Fv=mgv=100\\times10\\times2=2000\\ \\text{W}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q012",
+      "correctIndex": 3,
+      "explanation": "In a head-on elastic collision between equal masses the velocities are exchanged, so the first body stops and the second moves at \\(2\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q013",
+      "correctIndex": 0,
+      "explanation": "Momentum conservation: \\(2\\times6=(2+4)v\\Rightarrow v=2\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q014",
+      "correctIndex": 0,
+      "explanation": "Gravity acts along the displacement: \\(W=mgh=2\\times10\\times5=100\\ \\text{J}\\) (positive)."
+    },
+    {
+      "questionId": "rf-physics-p05-q015",
+      "correctIndex": 1,
+      "explanation": "Raising slowly means no change in kinetic energy, so \\(W=\\Delta U=mgh=3\\times10\\times2=60\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q016",
+      "correctIndex": 1,
+      "explanation": "Initial \\(K=\\tfrac12(2)(36)=36\\ \\text{J}\\). Final \\(K=\\tfrac12(6)(2)^2=12\\ \\text{J}\\). Loss \\(=24\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q017",
+      "correctIndex": 3,
+      "explanation": "\\(v=\\sqrt{2gh}=\\sqrt{2\\times10\\times0.8}=\\sqrt{16}=4\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q018",
+      "correctIndex": 0,
+      "explanation": "\\(W=\\int_0^2 3x^2\\,dx=\\big[x^3\\big]_0^2=8\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q019",
+      "correctIndex": 2,
+      "explanation": "The drop in height is \\(10\\sin30^\\circ=5\\ \\text{m}\\). Then \\(v=\\sqrt{2gh}=\\sqrt{100}=10\\ \\text{m/s}\\). The mass is irrelevant."
+    },
+    {
+      "questionId": "rf-physics-p05-q020",
+      "correctIndex": 3,
+      "explanation": "\\(e=\\dfrac{v_\\text{after}}{v_\\text{before}}=\\sqrt{\\dfrac{h_2}{h_1}}=\\sqrt{0.64}=0.8\\)."
+    }
+  ]
+}

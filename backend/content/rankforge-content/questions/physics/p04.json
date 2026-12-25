@@ -1,0 +1,438 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "PHYSICS",
+  "chapter": {
+    "id": "P04",
+    "name": "Laws of Motion"
+  },
+  "questions": [
+    {
+      "id": "rf-physics-p04-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Second law numerical",
+      "text": "A force acts on a \\(5\\ \\text{kg}\\) body and produces an acceleration of \\(2\\ \\text{m/s}^2\\). The magnitude of the force is",
+      "options": [
+        "\\(2.5\\ \\text{N}\\)",
+        "\\(7\\ \\text{N}\\)",
+        "\\(3\\ \\text{N}\\)",
+        "\\(10\\ \\text{N}\\)"
+      ],
+      "topic": "Newton's Laws and Force",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Unit of momentum",
+      "text": "The SI unit of linear momentum is",
+      "options": [
+        "\\(\\text{kg m s}^{-2}\\)",
+        "\\(\\text{kg m}^2\\text{s}^{-1}\\)",
+        "\\(\\text{kg s m}^{-1}\\)",
+        "\\(\\text{kg m s}^{-1}\\)"
+      ],
+      "topic": "Momentum and Impulse",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "units"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Weight of a body",
+      "text": "The weight of a \\(10\\ \\text{kg}\\) body at a place where \\(g=10\\ \\text{m/s}^2\\) is",
+      "options": [
+        "\\(10\\ \\text{N}\\)",
+        "\\(1\\ \\text{N}\\)",
+        "\\(1000\\ \\text{N}\\)",
+        "\\(100\\ \\text{N}\\)"
+      ],
+      "topic": "Newton's Laws and Force",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Inertia in a bus",
+      "text": "A passenger standing in a moving bus falls forward when the bus brakes suddenly. This is explained by",
+      "options": [
+        "the law of action and reaction",
+        "the law of inertia",
+        "the law of conservation of energy",
+        "Newton's law of gravitation"
+      ],
+      "topic": "Newton's Laws and Force",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Impulse and momentum",
+      "text": "The impulse of a force acting on a body is equal to the",
+      "options": [
+        "change in kinetic energy",
+        "change in potential energy",
+        "change in momentum of the body",
+        "rate of change of momentum"
+      ],
+      "topic": "Momentum and Impulse",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Impulse on a rebounding ball",
+      "text": "A \\(0.5\\ \\text{kg}\\) ball moving at \\(10\\ \\text{m/s}\\) hits a wall normally and rebounds at \\(10\\ \\text{m/s}\\). The magnitude of the impulse is",
+      "options": [
+        "\\(5\\ \\text{N s}\\)",
+        "\\(0\\)",
+        "\\(10\\ \\text{N s}\\)",
+        "\\(20\\ \\text{N s}\\)"
+      ],
+      "topic": "Momentum and Impulse",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application",
+        "sign-convention"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Force of friction",
+      "text": "A \\(10\\ \\text{kg}\\) block slides on a rough horizontal surface with \\(\\mu_k=0.2\\) (\\(g=10\\ \\text{m/s}^2\\)). The kinetic friction force is",
+      "options": [
+        "\\(2\\ \\text{N}\\)",
+        "\\(100\\ \\text{N}\\)",
+        "\\(20\\ \\text{N}\\)",
+        "\\(0.2\\ \\text{N}\\)"
+      ],
+      "topic": "Friction",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Tension between two blocks",
+      "text": "Blocks of \\(2\\ \\text{kg}\\) and \\(3\\ \\text{kg}\\) are connected by a light string on a smooth horizontal surface. A horizontal force of \\(10\\ \\text{N}\\) pulls the \\(3\\ \\text{kg}\\) block, the string pulling the \\(2\\ \\text{kg}\\) block behind it. The tension in the string is",
+      "options": [
+        "\\(4\\ \\text{N}\\)",
+        "\\(6\\ \\text{N}\\)",
+        "\\(10\\ \\text{N}\\)",
+        "\\(2\\ \\text{N}\\)"
+      ],
+      "topic": "Connected Bodies and Lifts",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Apparent weight in a rising lift",
+      "text": "A \\(50\\ \\text{kg}\\) person stands in a lift accelerating upward at \\(2\\ \\text{m/s}^2\\) (\\(g=10\\ \\text{m/s}^2\\)). The normal reaction on the person is",
+      "options": [
+        "\\(500\\ \\text{N}\\)",
+        "\\(400\\ \\text{N}\\)",
+        "\\(600\\ \\text{N}\\)",
+        "\\(100\\ \\text{N}\\)"
+      ],
+      "topic": "Connected Bodies and Lifts",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Apparent weight in a descending lift",
+      "text": "The same \\(50\\ \\text{kg}\\) person is in a lift accelerating downward at \\(2\\ \\text{m/s}^2\\) (\\(g=10\\ \\text{m/s}^2\\)). The normal reaction is",
+      "options": [
+        "\\(500\\ \\text{N}\\)",
+        "\\(400\\ \\text{N}\\)",
+        "\\(600\\ \\text{N}\\)",
+        "\\(0\\)"
+      ],
+      "topic": "Connected Bodies and Lifts",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Recoil of a gun",
+      "text": "A \\(5\\ \\text{kg}\\) gun fires a \\(50\\ \\text{g}\\) bullet at \\(200\\ \\text{m/s}\\). The recoil speed of the gun is",
+      "options": [
+        "\\(2\\ \\text{m/s}\\)",
+        "\\(0.2\\ \\text{m/s}\\)",
+        "\\(20\\ \\text{m/s}\\)",
+        "\\(10\\ \\text{m/s}\\)"
+      ],
+      "topic": "Momentum and Impulse",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Atwood machine acceleration",
+      "text": "Masses of \\(3\\ \\text{kg}\\) and \\(1\\ \\text{kg}\\) hang from a light string passing over a smooth light pulley (\\(g=10\\ \\text{m/s}^2\\)). The acceleration of the masses is",
+      "options": [
+        "\\(5\\ \\text{m/s}^2\\)",
+        "\\(10\\ \\text{m/s}^2\\)",
+        "\\(2.5\\ \\text{m/s}^2\\)",
+        "\\(20\\ \\text{m/s}^2\\)"
+      ],
+      "topic": "Connected Bodies and Lifts",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Smooth incline",
+      "text": "A block slides down a smooth incline of angle \\(30^\\circ\\) (\\(g=10\\ \\text{m/s}^2\\)). Its acceleration is",
+      "options": [
+        "\\(10\\ \\text{m/s}^2\\)",
+        "\\(8.7\\ \\text{m/s}^2\\)",
+        "\\(2.5\\ \\text{m/s}^2\\)",
+        "\\(5\\ \\text{m/s}^2\\)"
+      ],
+      "topic": "Newton's Laws and Force",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Force to start motion",
+      "text": "A \\(20\\ \\text{kg}\\) block rests on a horizontal floor with \\(\\mu_s=0.5\\) (\\(g=10\\ \\text{m/s}^2\\)). The minimum horizontal force needed to start it moving is",
+      "options": [
+        "\\(100\\ \\text{N}\\)",
+        "\\(200\\ \\text{N}\\)",
+        "\\(10\\ \\text{N}\\)",
+        "\\(40\\ \\text{N}\\)"
+      ],
+      "topic": "Friction",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Speed from a constant net force",
+      "text": "A \\(1000\\ \\text{kg}\\) car starts from rest under a constant net force of \\(3000\\ \\text{N}\\). Its speed after \\(5\\ \\text{s}\\) is",
+      "options": [
+        "\\(30\\ \\text{m/s}\\)",
+        "\\(15\\ \\text{m/s}\\)",
+        "\\(5\\ \\text{m/s}\\)",
+        "\\(3\\ \\text{m/s}\\)"
+      ],
+      "topic": "Newton's Laws and Force",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "String tension in an Atwood machine",
+      "text": "For masses \\(3\\ \\text{kg}\\) and \\(1\\ \\text{kg}\\) hanging over a smooth light pulley (\\(g=10\\ \\text{m/s}^2\\)), the tension in the string is",
+      "options": [
+        "\\(30\\ \\text{N}\\)",
+        "\\(10\\ \\text{N}\\)",
+        "\\(15\\ \\text{N}\\)",
+        "\\(20\\ \\text{N}\\)"
+      ],
+      "topic": "Connected Bodies and Lifts",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Pushed block with friction",
+      "text": "A \\(5\\ \\text{kg}\\) block on a horizontal floor (\\(\\mu_k=0.2\\), \\(g=10\\ \\text{m/s}^2\\)) is pushed horizontally by a \\(30\\ \\text{N}\\) force. Its acceleration is",
+      "options": [
+        "\\(6\\ \\text{m/s}^2\\)",
+        "\\(2\\ \\text{m/s}^2\\)",
+        "\\(5\\ \\text{m/s}^2\\)",
+        "\\(4\\ \\text{m/s}^2\\)"
+      ],
+      "topic": "Friction",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Variable force and speed",
+      "text": "A \\(2\\ \\text{kg}\\) body at rest is acted on by a force \\(F=4t\\) (SI units). Its speed at \\(t=3\\ \\text{s}\\) is",
+      "options": [
+        "\\(18\\ \\text{m/s}\\)",
+        "\\(9\\ \\text{m/s}\\)",
+        "\\(6\\ \\text{m/s}\\)",
+        "\\(12\\ \\text{m/s}\\)"
+      ],
+      "topic": "Momentum and Impulse",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "calculus",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Reading of a weighing machine",
+      "text": "A \\(60\\ \\text{kg}\\) man in a lift reads \\(480\\ \\text{N}\\) on a spring balance (\\(g=10\\ \\text{m/s}^2\\)). The acceleration of the lift is",
+      "options": [
+        "\\(2\\ \\text{m/s}^2\\) downward",
+        "\\(2\\ \\text{m/s}^2\\) upward",
+        "\\(8\\ \\text{m/s}^2\\) downward",
+        "zero"
+      ],
+      "topic": "Connected Bodies and Lifts",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p04-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Safe turn on a flat road",
+      "text": "A car travels at \\(10\\ \\text{m/s}\\) on a flat circular road of radius \\(50\\ \\text{m}\\) (\\(g=10\\ \\text{m/s}^2\\)). The minimum coefficient of friction needed to avoid skidding is",
+      "options": [
+        "0.5",
+        "0.2",
+        "0.1",
+        "2"
+      ],
+      "topic": "Friction",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application",
+        "higher-order"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "mockId": "rf-demo-mock-001",
+  "answerKeys": [
+    {
+      "questionId": "rf-mathematics-m04-q002",
+      "correctIndex": 3,
+      "explanation": "The conjugate of \\(a+ib\\) is \\(a-ib\\), so the conjugate of \\(3-4i\\) is \\(3+4i\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q008",
+      "correctIndex": 0,
+      "explanation": "The point lies in the first quadrant with \\(\\tan\\theta=\\sqrt3\\), so \\(\\theta=\\pi/3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q018",
+      "correctIndex": 0,
+      "explanation": "Each block of four consecutive powers sums to \\(0\\). There are \\(506\\) complete blocks (\\(2024\\) terms); the remaining terms are \\(i^{2025}+i^{2026}=i-1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q003",
+      "correctIndex": 2,
+      "explanation": "For \\(ax^2+bx+c=0\\) the sum of roots is \\(-b/a=7/2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q010",
+      "correctIndex": 2,
+      "explanation": "\\(x^2-6x+11=(x-3)^2+2\\ge2\\), with equality at \\(x=3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q019",
+      "correctIndex": 0,
+      "explanation": "\\(5-4x-x^2=9-(x+2)^2\\le9\\), with maximum \\(9\\) at \\(x=-2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q004",
+      "correctIndex": 0,
+      "explanation": "\\({}^{10}C_8={}^{10}C_2=\\dfrac{10\\cdot9}{2}=45\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q013",
+      "correctIndex": 1,
+      "explanation": "There are 11 letters with M, A, T each repeated twice: \\(\\dfrac{11!}{2!\\,2!\\,2!}=\\dfrac{39916800}{8}=4989600\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q005",
+      "correctIndex": 3,
+      "explanation": "\\(f'(x)=6x+2\\), so \\(f'(1)=8\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q014",
+      "correctIndex": 3,
+      "explanation": "\\(f'(x)=\\dfrac{x}{\\sqrt{x^2+1}}\\). At \\(x=\\sqrt3\\): \\(\\dfrac{\\sqrt3}{2}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q002",
+      "correctIndex": 0,
+      "explanation": "Displacement is the net change in position: \\(6-2=4\\ \\text{m}\\). (The distance travelled is \\(8\\ \\text{m}\\).)"
+    },
+    {
+      "questionId": "rf-physics-p02-q008",
+      "correctIndex": 3,
+      "explanation": "At the top \\(v=0\\): \\(H=\\dfrac{u^2}{2g}=\\dfrac{400}{20}=20\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q018",
+      "correctIndex": 1,
+      "explanation": "Stage 1: \\(s_1=\\tfrac12(2)(100)=100\\ \\text{m}\\) and \\(v=20\\ \\text{m/s}\\). Stage 2: \\(20\\times5=100\\ \\text{m}\\). Total \\(200\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q003",
+      "correctIndex": 3,
+      "explanation": "\\(W=mg=10\\times10=100\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q010",
+      "correctIndex": 1,
+      "explanation": "\\(mg-N=ma\\Rightarrow N=m(g-a)=50\\times8=400\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q019",
+      "correctIndex": 0,
+      "explanation": "\\(mg-N=ma\\Rightarrow600-480=60a\\Rightarrow a=2\\ \\text{m/s}^2\\) directed downward."
+    },
+    {
+      "questionId": "rf-physics-p05-q004",
+      "correctIndex": 1,
+      "explanation": "\\(P=\\dfrac Wt=\\dfrac{600}{20}=30\\ \\text{W}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q013",
+      "correctIndex": 0,
+      "explanation": "Momentum conservation: \\(2\\times6=(2+4)v\\Rightarrow v=2\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q005",
+      "correctIndex": 3,
+      "explanation": "\\(P=VI\\Rightarrow I=\\dfrac{1100}{220}=5\\ \\text{A}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q014",
+      "correctIndex": 2,
+      "explanation": "In metals, more frequent collisions raise the resistance with temperature. In semiconductors, extra charge carriers are generated, so the resistance falls."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q002",
+      "correctIndex": 0,
+      "explanation": "James Chadwick discovered the neutron in 1932. Thomson discovered the electron and Rutherford the nucleus."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q008",
+      "correctIndex": 0,
+      "explanation": "\\(E_2=-\\dfrac{13.6}{4}=-3.4\\ \\text{eV}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q018",
+      "correctIndex": 3,
+      "explanation": "\\(\\lambda=\\dfrac{12.27}{\\sqrt{150}}=\\dfrac{12.27}{12.25}\\approx1.0\\ \\text{\\AA}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q003",
+      "correctIndex": 0,
+      "explanation": "Argon (\\(\\text{Ar}\\)) is in group \\(18\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q010",
+      "correctIndex": 3,
+      "explanation": "Li (period 2, group 1) resembles Mg (period 3, group 2) because of similar charge/size ratios."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q019",
+      "correctIndex": 3,
+      "explanation": "The sixth period fills \\(6s\\), \\(4f\\), \\(5d\\) and \\(6p\\): \\(2+14+10+6=32\\) elements, including the lanthanoids."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q004",
+      "correctIndex": 2,
+      "explanation": "At \\(273\\ \\text{K}\\) and \\(1\\ \\text{atm}\\), \\(V_m=22.4\\ \\text{L mol}^{-1}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q013",
+      "correctIndex": 3,
+      "explanation": "\\(M_1V_1=M_2V_2\\Rightarrow M_2=\\dfrac{2\\times100}{500}=0.4\\ \\text{M}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q005",
+      "correctIndex": 0,
+      "explanation": "HCl ionises almost completely in water. The others are weak acids."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q014",
+      "correctIndex": 3,
+      "explanation": "For a \\(1:1\\) salt \\(K_{sp}=s^2\\Rightarrow s=\\sqrt{1.8\\times10^{-10}}=1.34\\times10^{-5}\\ \\text{M}\\)."
+    }
+  ]
+}

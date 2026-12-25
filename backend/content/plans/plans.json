@@ -1,0 +1,14 @@
+{
+  "plans": [
+    {
+      "code": "PREMIUM_PASS",
+      "name": "Premium pass (placeholder, set the real name)",
+      "description": "Placeholder plan. Replace the name, price and duration with the approved values, then set isActive to true.",
+      "amountMinor": 0,
+      "durationDays": 120,
+      "isActive": false,
+      "sortOrder": 1,
+      "entitlements": ["PREMIUM_MOCK_TESTS", "PREMIUM_ANALYTICS", "PREMIUM_REVISION"]
+    }
+  ]
+}

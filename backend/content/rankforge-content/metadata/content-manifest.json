@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "releaseId": "rankforge-development-001",
+  "createdAt": "2026-12-24",
+  "contentStatus": "DEVELOPMENT",
+  "academicApprovalStatus": "NOT_REVIEWED",
+  "syllabusVersion": "provisional-2026-secondary-sources",
+  "syllabusStatus": "PROVISIONAL",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subjectCount": 3,
+  "chapterCount": 76,
+  "activeChapterCount": 12,
+  "plannedChapterCount": 64,
+  "questionCount": 240,
+  "questionsPerChapter": 20,
+  "mockTestCount": 1,
+  "generatedBy": "AI-generated development content; not reviewed by a subject expert",
+  "completeness": "PARTIAL: 12 of 76 planned chapters have questions."
+}

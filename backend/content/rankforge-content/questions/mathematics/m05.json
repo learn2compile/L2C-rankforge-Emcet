@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "MATHEMATICS",
+  "chapter": {
+    "id": "M05",
+    "name": "Quadratic Expressions and Theory of Equations"
+  },
+  "questions": [
+    {
+      "id": "rf-mathematics-m05-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Discriminant",
+      "text": "The discriminant of \\(x^2-5x+6=0\\) is",
+      "options": [
+        "\\(-1\\)",
+        "\\(49\\)",
+        "\\(11\\)",
+        "\\(1\\)"
+      ],
+      "topic": "Roots and Discriminant",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Roots of a quadratic",
+      "text": "The roots of \\(x^2-5x+6=0\\) are",
+      "options": [
+        "\\(-2\\) and \\(-3\\)",
+        "\\(2\\) and \\(3\\)",
+        "\\(1\\) and \\(6\\)",
+        "\\(-1\\) and \\(-6\\)"
+      ],
+      "topic": "Roots and Discriminant",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Sum of roots",
+      "text": "The sum of the roots of \\(2x^2-7x+3=0\\) is",
+      "options": [
+        "\\(-\\dfrac72\\)",
+        "\\(\\dfrac32\\)",
+        "\\(\\dfrac72\\)",
+        "\\(7\\)"
+      ],
+      "topic": "Sum and Product of Roots",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Product of roots",
+      "text": "The product of the roots of \\(2x^2-7x+3=0\\) is",
+      "options": [
+        "\\(-\\dfrac32\\)",
+        "\\(\\dfrac72\\)",
+        "\\(3\\)",
+        "\\(\\dfrac32\\)"
+      ],
+      "topic": "Sum and Product of Roots",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Equal roots",
+      "text": "The value of \\(k\\) for which \\(x^2-4x+k=0\\) has equal roots is",
+      "options": [
+        "\\(4\\)",
+        "\\(2\\)",
+        "\\(-4\\)",
+        "\\(16\\)"
+      ],
+      "topic": "Roots and Discriminant",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Sum of squares of roots",
+      "text": "If \\(\\alpha,\\beta\\) are the roots of \\(x^2-3x+1=0\\), then \\(\\alpha^2+\\beta^2\\) equals",
+      "options": [
+        "\\(9\\)",
+        "\\(7\\)",
+        "\\(11\\)",
+        "\\(5\\)"
+      ],
+      "topic": "Sum and Product of Roots",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Forming a quadratic",
+      "text": "The quadratic equation with roots \\(2\\) and \\(-3\\) is",
+      "options": [
+        "\\(x^2-x-6=0\\)",
+        "\\(x^2+x+6=0\\)",
+        "\\(x^2+x-6=0\\)",
+        "\\(x^2-5x-6=0\\)"
+      ],
+      "topic": "Sum and Product of Roots",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Condition for real roots",
+      "text": "The roots of \\(x^2+mx+4=0\\) are real for",
+      "options": [
+        "\\(-4\\le m\\le4\\)",
+        "\\(m\\le-4\\) or \\(m\\ge4\\)",
+        "\\(m\\ge4\\) only",
+        "\\(m\\le-2\\) or \\(m\\ge2\\)"
+      ],
+      "topic": "Roots and Discriminant",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Quadratic inequality",
+      "text": "The solution set of \\(x^2-5x+6<0\\) is",
+      "options": [
+        "\\((-\\infty,2)\\cup(3,\\infty)\\)",
+        "\\([2,3]\\)",
+        "\\((-3,-2)\\)",
+        "\\((2,3)\\)"
+      ],
+      "topic": "Quadratic Inequalities",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Minimum value of a quadratic",
+      "text": "The minimum value of \\(x^2-6x+11\\) is",
+      "options": [
+        "\\(11\\)",
+        "\\(-2\\)",
+        "\\(2\\)",
+        "\\(3\\)"
+      ],
+      "topic": "Quadratic Inequalities",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Sum of reciprocals",
+      "text": "If \\(\\alpha,\\beta\\) are the roots of \\(2x^2-5x+1=0\\), then \\(\\dfrac1\\alpha+\\dfrac1\\beta\\) equals",
+      "options": [
+        "\\(\\dfrac52\\)",
+        "\\(\\dfrac15\\)",
+        "\\(5\\)",
+        "\\(2\\)"
+      ],
+      "topic": "Sum and Product of Roots",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Sum of cubes of roots",
+      "text": "If \\(\\alpha,\\beta\\) are the roots of \\(x^2-3x+1=0\\), then \\(\\alpha^3+\\beta^3\\) equals",
+      "options": [
+        "\\(18\\)",
+        "\\(27\\)",
+        "\\(9\\)",
+        "\\(24\\)"
+      ],
+      "topic": "Sum and Product of Roots",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Linked quadratics",
+      "text": "One root of \\(x^2+px+12=0\\) is \\(4\\), and \\(x^2+px+q=0\\) has equal roots. Then \\(q\\) equals",
+      "options": [
+        "\\(\\dfrac{7}{4}\\)",
+        "\\(12\\)",
+        "\\(\\dfrac{49}{2}\\)",
+        "\\(\\dfrac{49}{4}\\)"
+      ],
+      "topic": "Roots and Discriminant",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Equation with modulus",
+      "text": "The number of real solutions of \\(|x|^2-3|x|+2=0\\) is",
+      "options": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(1\\)"
+      ],
+      "topic": "Quadratic Inequalities",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "misconception"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Sum of squares in a cubic",
+      "text": "If \\(\\alpha,\\beta,\\gamma\\) are the roots of \\(x^3-6x^2+11x-6=0\\), then \\(\\alpha^2+\\beta^2+\\gamma^2\\) equals",
+      "options": [
+        "\\(36\\)",
+        "\\(14\\)",
+        "\\(25\\)",
+        "\\(11\\)"
+      ],
+      "topic": "Theory of Equations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Relation among roots of a cubic",
+      "text": "If \\(\\alpha,\\beta,\\gamma\\) are the roots of \\(x^3-2x^2+x-3=0\\), then \\(\\alpha^2+\\beta^2+\\gamma^2\\) equals",
+      "options": [
+        "\\(4\\)",
+        "\\(2\\)",
+        "\\(6\\)",
+        "\\(-2\\)"
+      ],
+      "topic": "Theory of Equations",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Sign of a cubic polynomial",
+      "text": "The solution set of \\((x-1)(x-2)(x-3)>0\\) is",
+      "options": [
+        "\\((1,2)\\cup(3,\\infty)\\)",
+        "\\((-\\infty,1)\\cup(2,3)\\)",
+        "\\((1,3)\\)",
+        "\\((3,\\infty)\\) only"
+      ],
+      "topic": "Quadratic Inequalities",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Always-positive quadratic",
+      "text": "The quadratic \\(kx^2-4x+k\\) is positive for all real \\(x\\) when",
+      "options": [
+        "\\(k>0\\)",
+        "\\(0<k<2\\)",
+        "\\(k<-2\\)",
+        "\\(k>2\\)"
+      ],
+      "topic": "Quadratic Inequalities",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Maximum of a quadratic",
+      "text": "The maximum value of \\(5-4x-x^2\\) is",
+      "options": [
+        "\\(9\\)",
+        "\\(5\\)",
+        "\\(4\\)",
+        "\\(1\\)"
+      ],
+      "topic": "Quadratic Inequalities",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m05-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Difference of roots",
+      "text": "If the roots of \\(x^2-px+q=0\\) differ by \\(1\\), then",
+      "options": [
+        "\\(p^2-4q=1\\)",
+        "\\(p^2-4q=0\\)",
+        "\\(p^2+4q=1\\)",
+        "\\(p^2-q=1\\)"
+      ],
+      "topic": "Sum and Product of Roots",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    }
+  ]
+}

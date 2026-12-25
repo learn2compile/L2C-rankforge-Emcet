@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "MATHEMATICS",
+  "chapter": {
+    "id": "M19",
+    "name": "Differentiation"
+  },
+  "questions": [
+    {
+      "id": "rf-mathematics-m19-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Power rule",
+      "text": "\\(\\dfrac{d}{dx}\\left(x^5\\right)\\) equals",
+      "options": [
+        "\\(x^4\\)",
+        "\\(5x^4\\)",
+        "\\(5x^5\\)",
+        "\\(4x^5\\)"
+      ],
+      "topic": "Basic Derivatives",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative of sine",
+      "text": "\\(\\dfrac{d}{dx}(\\sin x)\\) equals",
+      "options": [
+        "\\(\\cos x\\)",
+        "\\(-\\cos x\\)",
+        "\\(-\\sin x\\)",
+        "\\(\\tan x\\)"
+      ],
+      "topic": "Basic Derivatives",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative of an exponential",
+      "text": "\\(\\dfrac{d}{dx}\\left(e^{2x}\\right)\\) equals",
+      "options": [
+        "\\(e^{2x}\\)",
+        "\\(2e^{2x}\\)",
+        "\\(2xe^{2x-1}\\)",
+        "\\(\\dfrac{e^{2x}}{2}\\)"
+      ],
+      "topic": "Basic Derivatives",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative of ln x",
+      "text": "\\(\\dfrac{d}{dx}(\\ln x)\\) equals",
+      "options": [
+        "\\(x\\)",
+        "\\(\\ln x\\)",
+        "\\(\\dfrac1x\\)",
+        "\\(-\\dfrac1{x^2}\\)"
+      ],
+      "topic": "Basic Derivatives",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative at a point",
+      "text": "If \\(f(x)=3x^2+2x\\), then \\(f'(1)\\) equals",
+      "options": [
+        "\\(5\\)",
+        "\\(6\\)",
+        "\\(2\\)",
+        "\\(8\\)"
+      ],
+      "topic": "Basic Derivatives",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Product rule",
+      "text": "\\(\\dfrac{d}{dx}(x\\sin x)\\) equals",
+      "options": [
+        "\\(\\cos x\\)",
+        "\\(\\sin x+x\\cos x\\)",
+        "\\(x\\cos x\\)",
+        "\\(\\sin x-x\\cos x\\)"
+      ],
+      "topic": "Product, Quotient and Chain Rules",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Chain rule",
+      "text": "\\(\\dfrac{d}{dx}\\sin(3x^2)\\) equals",
+      "options": [
+        "\\(\\cos(3x^2)\\)",
+        "\\(6x\\cos(3x^2)\\)",
+        "\\(3x^2\\cos(3x^2)\\)",
+        "\\(-6x\\cos(3x^2)\\)"
+      ],
+      "topic": "Product, Quotient and Chain Rules",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Quotient rule",
+      "text": "\\(\\dfrac{d}{dx}\\left(\\dfrac{x}{x+1}\\right)\\) equals",
+      "options": [
+        "\\(\\dfrac{1}{(x+1)^2}\\)",
+        "\\(\\dfrac{2x+1}{(x+1)^2}\\)",
+        "\\(\\dfrac{1}{x+1}\\)",
+        "\\(\\dfrac{-1}{(x+1)^2}\\)"
+      ],
+      "topic": "Product, Quotient and Chain Rules",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Logarithmic differentiation",
+      "text": "If \\(y=x^x\\) (\\(x>0\\)), then \\(\\dfrac{dy}{dx}\\) at \\(x=1\\) equals",
+      "options": [
+        "\\(0\\)",
+        "\\(e\\)",
+        "\\(2\\)",
+        "\\(1\\)"
+      ],
+      "topic": "Higher Order and Special Cases",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Inverse tangent",
+      "text": "If \\(f(x)=\\tan^{-1}x\\), then \\(f'(1)\\) equals",
+      "options": [
+        "\\(\\dfrac12\\)",
+        "\\(1\\)",
+        "\\(\\dfrac{\\pi}{4}\\)",
+        "\\(2\\)"
+      ],
+      "topic": "Basic Derivatives",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Implicit differentiation",
+      "text": "If \\(x^2+y^2=25\\), then \\(\\dfrac{dy}{dx}\\) at \\((3,4)\\) equals",
+      "options": [
+        "\\(-\\dfrac34\\)",
+        "\\(\\dfrac34\\)",
+        "\\(-\\dfrac43\\)",
+        "\\(\\dfrac43\\)"
+      ],
+      "topic": "Implicit and Parametric Differentiation",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Parametric differentiation",
+      "text": "If \\(x=t^2\\) and \\(y=t^3\\), then \\(\\dfrac{dy}{dx}\\) at \\(t=2\\) equals",
+      "options": [
+        "\\(6\\)",
+        "\\(\\dfrac32\\)",
+        "\\(3\\)",
+        "\\(12\\)"
+      ],
+      "topic": "Implicit and Parametric Differentiation",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Second derivative",
+      "text": "If \\(y=e^x\\sin x\\), then \\(y''\\) equals",
+      "options": [
+        "\\(2e^x\\sin x\\)",
+        "\\(e^x\\cos x\\)",
+        "\\(2e^x\\cos x\\)",
+        "\\(-2e^x\\cos x\\)"
+      ],
+      "topic": "Higher Order and Special Cases",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative of a square root",
+      "text": "If \\(f(x)=\\sqrt{x^2+1}\\), then \\(f'(\\sqrt3)\\) equals",
+      "options": [
+        "\\(\\dfrac12\\)",
+        "\\(\\sqrt3\\)",
+        "\\(\\dfrac{1}{2\\sqrt3}\\)",
+        "\\(\\dfrac{\\sqrt3}{2}\\)"
+      ],
+      "topic": "Product, Quotient and Chain Rules",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative of log of secant plus tangent",
+      "text": "If \\(y=\\ln(\\sec x+\\tan x)\\), then \\(\\dfrac{dy}{dx}\\) equals",
+      "options": [
+        "\\(\\tan x\\)",
+        "\\(\\sec x\\tan x\\)",
+        "\\(\\sec x\\)",
+        "\\(\\csc x\\)"
+      ],
+      "topic": "Product, Quotient and Chain Rules",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Simplifying before differentiating",
+      "text": "For \\(|x|<\\dfrac1{\\sqrt2}\\), if \\(y=\\sin^{-1}\\left(2x\\sqrt{1-x^2}\\right)\\), then \\(\\dfrac{dy}{dx}\\) equals",
+      "options": [
+        "\\(\\dfrac{1}{\\sqrt{1-x^2}}\\)",
+        "\\(\\dfrac{2x}{\\sqrt{1-x^2}}\\)",
+        "\\(2\\sqrt{1-x^2}\\)",
+        "\\(\\dfrac{2}{\\sqrt{1-x^2}}\\)"
+      ],
+      "topic": "Implicit and Parametric Differentiation",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Differential equation from a function",
+      "text": "If \\(y=a\\cos(\\ln x)+b\\sin(\\ln x)\\), then \\(x^2y''+xy'+y\\) equals",
+      "options": [
+        "\\(y\\)",
+        "\\(2y\\)",
+        "\\(x\\)",
+        "\\(0\\)"
+      ],
+      "topic": "Higher Order and Special Cases",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative with respect to another function",
+      "text": "The derivative of \\(\\sin x\\) with respect to \\(\\cos x\\) is",
+      "options": [
+        "\\(\\cot x\\)",
+        "\\(-\\cot x\\)",
+        "\\(-\\tan x\\)",
+        "\\(\\tan x\\)"
+      ],
+      "topic": "Implicit and Parametric Differentiation",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Points of non-differentiability",
+      "text": "The number of points at which \\(f(x)=|x-1|+|x-2|\\) is not differentiable is",
+      "options": [
+        "\\(2\\)",
+        "\\(1\\)",
+        "\\(0\\)",
+        "\\(3\\)"
+      ],
+      "topic": "Higher Order and Special Cases",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m19-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Derivative of x to the power x at e",
+      "text": "If \\(y=x^x\\), then \\(\\dfrac{dy}{dx}\\) at \\(x=e\\) equals",
+      "options": [
+        "\\(e^{e}\\)",
+        "\\(e^{e+1}\\)",
+        "\\(2e^{e}\\)",
+        "\\(2e\\)"
+      ],
+      "topic": "Higher Order and Special Cases",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    }
+  ]
+}

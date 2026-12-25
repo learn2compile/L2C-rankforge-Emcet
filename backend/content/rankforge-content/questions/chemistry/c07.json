@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "CHEMISTRY",
+  "chapter": {
+    "id": "C07",
+    "name": "Chemical Equilibrium and Acids-Bases"
+  },
+  "questions": [
+    {
+      "id": "rf-chemistry-c07-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Equilibrium constant expression",
+      "text": "For the reaction \\(\\text{N}_2(g)+3\\text{H}_2(g)\\rightleftharpoons2\\text{NH}_3(g)\\), the expression for \\(K_c\\) is",
+      "options": [
+        "\\(\\dfrac{[\\text{N}_2][\\text{H}_2]^3}{[\\text{NH}_3]^2}\\)",
+        "\\(\\dfrac{[\\text{NH}_3]^2}{[\\text{N}_2][\\text{H}_2]^3}\\)",
+        "\\(\\dfrac{[\\text{NH}_3]}{[\\text{N}_2][\\text{H}_2]}\\)",
+        "\\(\\dfrac{2[\\text{NH}_3]}{[\\text{N}_2]+3[\\text{H}_2]}\\)"
+      ],
+      "topic": "Law of Mass Action and Equilibrium Constants",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "pH of a strong acid",
+      "text": "The pH of \\(0.01\\ \\text{M}\\) HCl at \\(25^\\circ\\text{C}\\) is",
+      "options": [
+        "1",
+        "12",
+        "2",
+        "0.01"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Effect of a catalyst",
+      "text": "A catalyst added to a reaction at equilibrium",
+      "options": [
+        "shifts it to the products",
+        "shifts it to the reactants",
+        "does not change the position of equilibrium",
+        "changes the value of \\(K_c\\)"
+      ],
+      "topic": "Le Chatelier's Principle",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "pH of pure water",
+      "text": "The pH of pure water at \\(25^\\circ\\text{C}\\) is",
+      "options": [
+        "0",
+        "7",
+        "14",
+        "1"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Strong acid",
+      "text": "Which of the following is a strong acid?",
+      "options": [
+        "HCl",
+        "\\(\\text{CH}_3\\text{COOH}\\)",
+        "\\(\\text{H}_2\\text{CO}_3\\)",
+        "HCN"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "pH of a strong base",
+      "text": "The pH of \\(0.001\\ \\text{M}\\) NaOH at \\(25^\\circ\\text{C}\\) is",
+      "options": [
+        "11",
+        "3",
+        "10",
+        "13"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Relation between Kp and Kc",
+      "text": "For \\(\\text{N}_2+3\\text{H}_2\\rightleftharpoons2\\text{NH}_3\\), the relation between \\(K_p\\) and \\(K_c\\) is",
+      "options": [
+        "\\(K_p=K_c(RT)^{2}\\)",
+        "\\(K_p=K_c\\)",
+        "\\(K_p=K_c(RT)^{-1}\\)",
+        "\\(K_p=K_c(RT)^{-2}\\)"
+      ],
+      "topic": "Law of Mass Action and Equilibrium Constants",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Value of Kc from concentrations",
+      "text": "For \\(\\text{H}_2+\\text{I}_2\\rightleftharpoons2\\text{HI}\\), the equilibrium concentrations are \\([\\text{H}_2]=0.5\\ \\text{M}\\), \\([\\text{I}_2]=0.5\\ \\text{M}\\) and \\([\\text{HI}]=1.0\\ \\text{M}\\). \\(K_c\\) is",
+      "options": [
+        "2",
+        "0.25",
+        "4",
+        "1"
+      ],
+      "topic": "Law of Mass Action and Equilibrium Constants",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Effect of pressure",
+      "text": "Increasing the pressure on \\(\\text{N}_2(g)+3\\text{H}_2(g)\\rightleftharpoons2\\text{NH}_3(g)\\) at equilibrium",
+      "options": [
+        "favours the decomposition of \\(\\text{NH}_3\\)",
+        "favours the formation of \\(\\text{NH}_3\\)",
+        "has no effect",
+        "decreases \\(K_c\\)"
+      ],
+      "topic": "Le Chatelier's Principle",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Ionic product of water",
+      "text": "The ionic product of water, \\(K_w\\), at \\(25^\\circ\\text{C}\\) is",
+      "options": [
+        "\\(1\\times10^{-7}\\)",
+        "\\(1\\times10^{14}\\)",
+        "\\(1\\times10^{-12}\\)",
+        "\\(1\\times10^{-14}\\)"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "pH of a weak acid",
+      "text": "A weak monobasic acid has \\(K_a=1\\times10^{-5}\\) and concentration \\(0.1\\ \\text{M}\\). Its pH is (assume \\(\\alpha\\ll1\\))",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "4"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Conjugate base",
+      "text": "The conjugate base of \\(\\text{H}_2\\text{SO}_4\\) is",
+      "options": [
+        "\\(\\text{SO}_4^{2-}\\)",
+        "\\(\\text{H}_3\\text{SO}_4^+\\)",
+        "\\(\\text{H}_2\\text{SO}_3\\)",
+        "\\(\\text{HSO}_4^-\\)"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Buffer with equal concentrations",
+      "text": "A buffer contains equal concentrations of acetic acid and sodium acetate (\\(\\text{p}K_a=4.76\\)). Its pH is",
+      "options": [
+        "7",
+        "4.76",
+        "9.24",
+        "2.38"
+      ],
+      "topic": "Buffers and Solubility Equilibria",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Solubility from Ksp",
+      "text": "The solubility product of AgCl is \\(1.8\\times10^{-10}\\). Its molar solubility in pure water is approximately",
+      "options": [
+        "\\(1.8\\times10^{-10}\\ \\text{M}\\)",
+        "\\(9\\times10^{-11}\\ \\text{M}\\)",
+        "\\(1.8\\times10^{-5}\\ \\text{M}\\)",
+        "\\(1.3\\times10^{-5}\\ \\text{M}\\)"
+      ],
+      "topic": "Buffers and Solubility Equilibria",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "pH after mixing acid and base",
+      "text": "\\(100\\ \\text{mL}\\) of \\(0.1\\ \\text{M}\\) HCl is mixed with \\(100\\ \\text{mL}\\) of \\(0.2\\ \\text{M}\\) NaOH. The pH of the mixture is approximately",
+      "options": [
+        "1.3",
+        "7",
+        "12.7",
+        "13"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Kc from degree of dissociation",
+      "text": "\\(1\\) mol of \\(\\text{PCl}_5\\) in a \\(1\\ \\text{L}\\) vessel dissociates as \\(\\text{PCl}_5\\rightleftharpoons\\text{PCl}_3+\\text{Cl}_2\\) with a degree of dissociation \\(0.4\\). The value of \\(K_c\\) is approximately",
+      "options": [
+        "0.4",
+        "0.267",
+        "0.16",
+        "0.6"
+      ],
+      "topic": "Law of Mass Action and Equilibrium Constants",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Common ion effect",
+      "text": "The solubility of AgCl (\\(K_{sp}=1.8\\times10^{-10}\\)) in \\(0.1\\ \\text{M}\\) NaCl is",
+      "options": [
+        "\\(1.3\\times10^{-5}\\ \\text{M}\\)",
+        "\\(1.8\\times10^{-11}\\ \\text{M}\\)",
+        "\\(0.1\\ \\text{M}\\)",
+        "\\(1.8\\times10^{-9}\\ \\text{M}\\)"
+      ],
+      "topic": "Buffers and Solubility Equilibria",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Buffer action on adding a base",
+      "text": "A \\(1\\ \\text{L}\\) buffer has \\(0.10\\) mol acetic acid and \\(0.10\\) mol sodium acetate (\\(\\text{p}K_a=4.76\\)). After adding \\(0.01\\) mol of NaOH (no volume change), the pH is approximately",
+      "options": [
+        "4.85",
+        "4.76",
+        "5.76",
+        "4.67"
+      ],
+      "topic": "Buffers and Solubility Equilibria",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Direction of reaction from Q and K",
+      "text": "For a reaction \\(\\text{A}+\\text{B}\\rightleftharpoons\\text{C}+\\text{D}\\) the equilibrium constant is \\(K=10\\) and the reaction quotient is \\(Q=2\\). The reaction will",
+      "options": [
+        "proceed in the backward direction",
+        "remain at equilibrium",
+        "proceed in the forward direction",
+        "stop completely"
+      ],
+      "topic": "Law of Mass Action and Equilibrium Constants",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c07-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "pH of very dilute acid",
+      "text": "The pH of \\(10^{-8}\\ \\text{M}\\) HCl at \\(25^\\circ\\text{C}\\) is closest to",
+      "options": [
+        "6.98",
+        "8",
+        "7",
+        "6"
+      ],
+      "topic": "pH and Ionic Equilibrium",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "misconception",
+        "higher-order"
+      ]
+    }
+  ]
+}

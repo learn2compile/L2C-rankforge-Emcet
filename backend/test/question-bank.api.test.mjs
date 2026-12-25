@@ -56,7 +56,7 @@ test('only verified questions are counted, and nothing but counts is returned', 
   assert.equal(mathCount(o), before + 2);                       // the draft is not counted
   const raw = JSON.stringify(o);
   assert.ok(!/Test question|correct|explanation|options|stem/i.test(raw), 'overview must not expose question content or keys');
-  assert.deepEqual(Object.keys(o.subjects[0]).sort(), ['code', 'demoQuestionsAvailable', 'name', 'questionsAvailable', 'topicsWithQuestions']);
+  assert.deepEqual(Object.keys(o.subjects[0]).sort(), ['chapters', 'code', 'demoQuestionsAvailable', 'name', 'questionsAvailable', 'topicsWithQuestions']);
 });
 
 test('re-importing is idempotent; a change updates the row and bumps content_version', { skip }, async () => {

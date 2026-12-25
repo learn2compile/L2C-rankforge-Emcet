@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "C02",
+  "answerKeys": [
+    {
+      "questionId": "rf-chemistry-c02-q001",
+      "correctIndex": 1,
+      "explanation": "Electronegativity increases across a period and decreases down a group; fluorine has the highest value."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q002",
+      "correctIndex": 2,
+      "explanation": "Li, Na, K, Rb, Cs and Fr form group \\(1\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q003",
+      "correctIndex": 0,
+      "explanation": "Argon (\\(\\text{Ar}\\)) is in group \\(18\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q004",
+      "correctIndex": 2,
+      "explanation": "The nuclear charge increases while electrons are added to the same shell, pulling the electrons closer, so the radius decreases."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q005",
+      "correctIndex": 0,
+      "explanation": "Moseley showed that the atomic number, not the atomic mass, is the basis of periodicity."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q006",
+      "correctIndex": 1,
+      "explanation": "The noble gas Ne has a completely filled stable configuration and the highest effective nuclear charge in the period."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q007",
+      "correctIndex": 3,
+      "explanation": "These are in period 3. Radius decreases from left to right, so Na is the largest."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q008",
+      "correctIndex": 1,
+      "explanation": "All have \\(10\\) electrons. The ion with the smallest nuclear charge (\\(Z=8\\)) holds its electrons least tightly and is the largest."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q009",
+      "correctIndex": 1,
+      "explanation": "Fluorine\\'s small size causes strong inter-electronic repulsion in its compact 2p subshell, so chlorine has the most negative value."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q010",
+      "correctIndex": 3,
+      "explanation": "Li (period 2, group 1) resembles Mg (period 3, group 2) because of similar charge/size ratios."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q011",
+      "correctIndex": 0,
+      "explanation": "\\(Z=17\\): \\(1s^22s^22p^63s^23p^5\\). The outer shell is \\(n=3\\) (period 3) with \\(7\\) valence electrons (group \\(17\\))."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q012",
+      "correctIndex": 3,
+      "explanation": "B (\\(2p^1\\)) has a lower ionisation enthalpy than Be (\\(2s^2\\)) because a \\(2p\\) electron is easier to remove than a \\(2s\\) electron."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q013",
+      "correctIndex": 1,
+      "explanation": "\\(\\text{Al}_2\\text{O}_3\\) reacts with both acids and bases. \\(\\text{Na}_2\\text{O}\\) is basic; \\(\\text{SO}_3\\) and \\(\\text{CO}_2\\) are acidic."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q014",
+      "correctIndex": 2,
+      "explanation": "Ionic size increases down the group as more shells are added, so \\(\\text{Li}^+\\) is the smallest."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q015",
+      "correctIndex": 2,
+      "explanation": "The fourth period begins with K (\\(19\\)); the group \\(2\\) element of that period is Ca, \\(Z=20\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q016",
+      "correctIndex": 0,
+      "explanation": "After losing one electron, \\(\\text{Na}^+\\) has a stable neon configuration, so removing a second electron is extremely difficult."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q017",
+      "correctIndex": 2,
+      "explanation": "In a period the radius decreases left to right: N > O > F, i.e. increasing order is F < O < N."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q018",
+      "correctIndex": 3,
+      "explanation": "The fourth period (K to Kr) fills \\(4s\\), \\(3d\\) and \\(4p\\): \\(2+10+6=18\\) elements."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q019",
+      "correctIndex": 3,
+      "explanation": "The sixth period fills \\(6s\\), \\(4f\\), \\(5d\\) and \\(6p\\): \\(2+14+10+6=32\\) elements, including the lanthanoids."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q020",
+      "correctIndex": 0,
+      "explanation": "All have \\(18\\) electrons. The larger the nuclear charge, the smaller the radius: \\(\\text{Ca}^{2+}\\) (\\(Z=20\\)) is smallest."
+    }
+  ]
+}

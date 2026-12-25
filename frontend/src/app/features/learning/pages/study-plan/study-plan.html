@@ -4,15 +4,17 @@
   <div class="study-body">
     <div class="page-container">
       <ng-container *ngIf="plan() as p; else stateTpl">
-      <app-learn-tabs class="learn-tabs" />
       <app-notice class="plan-notice" variant="error" *ngIf="service.actionError()">{{ service.actionError() }}</app-notice>
       <!-- Page heading -->
       <section class="page-heading">
         <div>
-          <span class="eyebrow">YOUR PERSONAL LEARNING JOURNEY</span>
-          <h1>Your Study Plan <span class="heading-emoji">🗺️</span></h1>
+          <span class="eyebrow">STUDY PLAN</span>
+          <h1>Your study plan</h1>
           <p>One mission at a time. One step closer to your dream college.</p>
         </div>
+        <app-learn-tabs class="learn-tabs" />
+      </section>
+      <div class="plan-toolbar">
         <label class="exam-selector">
           <span aria-hidden="true">🎯</span>
           <select [ngModel]="exam.exam()" (ngModelChange)="changeExam($event)" aria-label="Select examination">
@@ -26,7 +28,7 @@
             <small>Let's make today count!</small>
           </div>
         </div>
-      </section>
+      </div>
 
       <!-- Hero progress card -->
       <section class="journey-hero">

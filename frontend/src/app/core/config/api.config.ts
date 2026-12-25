@@ -1,2 +1,4 @@
-/** Keep the API origin configurable per deployment. In production, prefer a same-origin reverse proxy. */
-export const API_BASE_URL = 'http://localhost:4000/api/v1';
+import { environment } from '../../../environments/environment';
+
+/** The API origin comes from src/environments. The production build swaps in environment.production.ts (see angular.json). */
+export const API_BASE_URL = environment.apiBaseUrl;

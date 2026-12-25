@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "P04",
+  "answerKeys": [
+    {
+      "questionId": "rf-physics-p04-q001",
+      "correctIndex": 3,
+      "explanation": "\\(F=ma=5\\times2=10\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q002",
+      "correctIndex": 3,
+      "explanation": "Momentum \\(p=mv\\), so its unit is \\(\\text{kg}\\times\\text{m/s}=\\text{kg m s}^{-1}\\), equivalent to \\(\\text{N s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q003",
+      "correctIndex": 3,
+      "explanation": "\\(W=mg=10\\times10=100\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q004",
+      "correctIndex": 1,
+      "explanation": "The passenger\\'s body tends to continue in its state of uniform motion (Newton\\'s first law, inertia) while the bus slows down."
+    },
+    {
+      "questionId": "rf-physics-p04-q005",
+      "correctIndex": 2,
+      "explanation": "By the impulse–momentum theorem, \\(J=\\int F\\,dt=\\Delta p\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q006",
+      "correctIndex": 2,
+      "explanation": "\\(\\Delta p=0.5\\,(10)-0.5\\,(-10)=10\\ \\text{kg m/s}\\), so the impulse has magnitude \\(10\\ \\text{N s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q007",
+      "correctIndex": 2,
+      "explanation": "\\(f_k=\\mu_kN=\\mu_kmg=0.2\\times10\\times10=20\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q008",
+      "correctIndex": 0,
+      "explanation": "Common acceleration \\(a=\\dfrac{10}{5}=2\\ \\text{m/s}^2\\). The string accelerates only the \\(2\\ \\text{kg}\\) block: \\(T=2\\times2=4\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q009",
+      "correctIndex": 2,
+      "explanation": "\\(N-mg=ma\\Rightarrow N=m(g+a)=50\\times12=600\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q010",
+      "correctIndex": 1,
+      "explanation": "\\(mg-N=ma\\Rightarrow N=m(g-a)=50\\times8=400\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q011",
+      "correctIndex": 0,
+      "explanation": "Momentum is conserved: \\(5v=0.05\\times200\\Rightarrow v=2\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q012",
+      "correctIndex": 0,
+      "explanation": "\\(a=\\dfrac{m_1-m_2}{m_1+m_2}g=\\dfrac{2}{4}\\times10=5\\ \\text{m/s}^2\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q013",
+      "correctIndex": 3,
+      "explanation": "\\(a=g\\sin\\theta=10\\sin30^\\circ=5\\ \\text{m/s}^2\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q014",
+      "correctIndex": 0,
+      "explanation": "The maximum static friction is \\(\\mu_smg=0.5\\times20\\times10=100\\ \\text{N}\\); any force slightly greater starts the motion."
+    },
+    {
+      "questionId": "rf-physics-p04-q015",
+      "correctIndex": 1,
+      "explanation": "\\(a=F/m=3\\ \\text{m/s}^2\\), so \\(v=at=3\\times5=15\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q016",
+      "correctIndex": 2,
+      "explanation": "For the \\(1\\ \\text{kg}\\) mass: \\(T-10=1\\times5\\Rightarrow T=15\\ \\text{N}\\) (using \\(a=5\\ \\text{m/s}^2\\)). Equivalently \\(T=\\dfrac{2m_1m_2g}{m_1+m_2}=15\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q017",
+      "correctIndex": 3,
+      "explanation": "Friction \\(=0.2\\times5\\times10=10\\ \\text{N}\\). Net force \\(=30-10=20\\ \\text{N}\\), so \\(a=20/5=4\\ \\text{m/s}^2\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q018",
+      "correctIndex": 1,
+      "explanation": "Impulse \\(=\\int_0^3 4t\\,dt=2t^2\\big|_0^3=18\\ \\text{N s}\\). Then \\(mv=18\\Rightarrow v=9\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q019",
+      "correctIndex": 0,
+      "explanation": "\\(mg-N=ma\\Rightarrow600-480=60a\\Rightarrow a=2\\ \\text{m/s}^2\\) directed downward."
+    },
+    {
+      "questionId": "rf-physics-p04-q020",
+      "correctIndex": 1,
+      "explanation": "Friction provides the centripetal force: \\(\\mu mg=\\dfrac{mv^2}{r}\\Rightarrow\\mu=\\dfrac{v^2}{rg}=\\dfrac{100}{500}=0.2\\)."
+    }
+  ]
+}

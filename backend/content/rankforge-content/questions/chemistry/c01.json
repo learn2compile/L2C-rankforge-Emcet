@@ -1,0 +1,439 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "CHEMISTRY",
+  "chapter": {
+    "id": "C01",
+    "name": "Atomic Structure"
+  },
+  "questions": [
+    {
+      "id": "rf-chemistry-c01-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Neutrons in an isotope",
+      "text": "The number of neutrons in \\({}^{23}_{11}\\text{Na}\\) is",
+      "options": [
+        "11",
+        "12",
+        "23",
+        "10"
+      ],
+      "topic": "Subatomic Particles and Atomic Models",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Discovery of the neutron",
+      "text": "The neutron was discovered by",
+      "options": [
+        "Chadwick",
+        "Thomson",
+        "Rutherford",
+        "Bohr"
+      ],
+      "topic": "Subatomic Particles and Atomic Models",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Electron capacity of a shell",
+      "text": "The maximum number of electrons that can be accommodated in the shell with \\(n=2\\) is",
+      "options": [
+        "2",
+        "18",
+        "4",
+        "8"
+      ],
+      "topic": "Quantum Numbers and Orbitals",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Shape of an s orbital",
+      "text": "The shape of an \\(s\\) orbital is",
+      "options": [
+        "dumb-bell",
+        "spherical",
+        "double dumb-bell",
+        "planar"
+      ],
+      "topic": "Quantum Numbers and Orbitals",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Orbitals in a subshell",
+      "text": "The number of orbitals in a \\(p\\) subshell is",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "topic": "Quantum Numbers and Orbitals",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Electrons in a cation",
+      "text": "The number of electrons in \\(\\text{Fe}^{2+}\\) (atomic number \\(26\\)) is",
+      "options": [
+        "26",
+        "28",
+        "22",
+        "24"
+      ],
+      "topic": "Electronic Configuration",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Bohr orbit radius",
+      "text": "According to Bohr\\'s model of hydrogen, the radius of the \\(n=3\\) orbit is how many times that of the \\(n=1\\) orbit?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "27"
+      ],
+      "topic": "Bohr Model and Atomic Spectra",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Energy of the n = 2 level",
+      "text": "The energy of the electron in the \\(n=2\\) level of hydrogen is (\\(E_n=-13.6/n^2\\ \\text{eV}\\))",
+      "options": [
+        "\\(-3.4\\ \\text{eV}\\)",
+        "\\(-6.8\\ \\text{eV}\\)",
+        "\\(-13.6\\ \\text{eV}\\)",
+        "\\(-1.51\\ \\text{eV}\\)"
+      ],
+      "topic": "Bohr Model and Atomic Spectra",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Magnetic quantum number values",
+      "text": "For an electron with \\(n=3\\) and \\(l=2\\), the number of allowed values of \\(m_l\\) is",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "2"
+      ],
+      "topic": "Quantum Numbers and Orbitals",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Configuration of chromium",
+      "text": "The ground-state electronic configuration of chromium (\\(Z=24\\)) is",
+      "options": [
+        "\\([\\text{Ar}]\\,3d^5\\,4s^1\\)",
+        "\\([\\text{Ar}]\\,3d^4\\,4s^2\\)",
+        "\\([\\text{Ar}]\\,3d^6\\)",
+        "\\([\\text{Ar}]\\,4s^2\\,4p^4\\)"
+      ],
+      "topic": "Electronic Configuration",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "exception"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "De Broglie wavelength",
+      "text": "If the speed of a particle is doubled (mass unchanged), its de Broglie wavelength",
+      "options": [
+        "becomes double",
+        "becomes half",
+        "remains the same",
+        "becomes four times"
+      ],
+      "topic": "Bohr Model and Atomic Spectra",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Radial nodes",
+      "text": "The number of radial nodes in a \\(3p\\) orbital is",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "3"
+      ],
+      "topic": "Quantum Numbers and Orbitals",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Uncertainty principle",
+      "text": "The Heisenberg uncertainty principle states that it is impossible to",
+      "options": [
+        "determine the charge of an electron",
+        "observe the spectrum of hydrogen",
+        "find the mass of an electron",
+        "determine simultaneously the exact position and momentum of an electron"
+      ],
+      "topic": "Subatomic Particles and Atomic Models",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Unpaired electrons in nitrogen",
+      "text": "The number of unpaired electrons in the ground state of nitrogen (\\(1s^22s^22p^3\\)) is",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "topic": "Electronic Configuration",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Wavelength of the first Balmer line",
+      "text": "The wavelength of the first line of the Balmer series of hydrogen (\\(n=3\\to n=2\\)) is closest to (\\(R=1.097\\times10^7\\ \\text{m}^{-1}\\))",
+      "options": [
+        "\\(486\\ \\text{nm}\\)",
+        "\\(434\\ \\text{nm}\\)",
+        "\\(410\\ \\text{nm}\\)",
+        "\\(656\\ \\text{nm}\\)"
+      ],
+      "topic": "Bohr Model and Atomic Spectra",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Orbitals in a shell",
+      "text": "The total number of orbitals in the \\(n=4\\) shell is",
+      "options": [
+        "8",
+        "32",
+        "16",
+        "4"
+      ],
+      "topic": "Quantum Numbers and Orbitals",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Unpaired electrons in Mn2+",
+      "text": "The number of unpaired electrons in \\(\\text{Mn}^{2+}\\) (\\(Z=25\\)) is",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "topic": "Electronic Configuration",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Wavelength of an accelerated electron",
+      "text": "An electron is accelerated through a potential difference of \\(150\\ \\text{V}\\). Using \\(\\lambda=\\dfrac{12.27}{\\sqrt V}\\ \\text{\\AA}\\), its de Broglie wavelength is approximately",
+      "options": [
+        "\\(0.1\\ \\text{\\AA}\\)",
+        "\\(10\\ \\text{\\AA}\\)",
+        "\\(12\\ \\text{\\AA}\\)",
+        "\\(1.0\\ \\text{\\AA}\\)"
+      ],
+      "topic": "Bohr Model and Atomic Spectra",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Energy level of a hydrogen-like ion",
+      "text": "The energy of the electron in the \\(n=2\\) level of \\(\\text{He}^+\\) (\\(Z=2\\)) is (\\(E_n=-13.6\\,Z^2/n^2\\ \\text{eV}\\))",
+      "options": [
+        "\\(-3.4\\ \\text{eV}\\)",
+        "\\(-27.2\\ \\text{eV}\\)",
+        "\\(-13.6\\ \\text{eV}\\)",
+        "\\(-6.8\\ \\text{eV}\\)"
+      ],
+      "topic": "Bohr Model and Atomic Spectra",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c01-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Invalid quantum number set",
+      "text": "Which set of quantum numbers is not permissible?",
+      "options": [
+        "\\(n=3,\\ l=3,\\ m_l=0\\)",
+        "\\(n=3,\\ l=2,\\ m_l=-2\\)",
+        "\\(n=2,\\ l=1,\\ m_l=0\\)",
+        "\\(n=4,\\ l=0,\\ m_l=0\\)"
+      ],
+      "topic": "Quantum Numbers and Orbitals",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual",
+        "higher-order"
+      ]
+    }
+  ]
+}

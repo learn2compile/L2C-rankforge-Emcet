@@ -1,9 +1,52 @@
 <div class="page">
   <app-page-header eyebrow="Practice" title="Practice" description="Practice is where you turn what you have studied into exam skill." />
 
-  <app-notice variant="pending" title="Practice sessions are not open yet">
-    You cannot start a practice session today. Exam questions will only appear here once they have been verified. Until sessions open, studying your topics is the best use of your time.
-  </app-notice>
+  @if (unfinished(); as open) {
+    <app-notice variant="info" title="You have an unfinished session">
+      {{ open.totalQuestions }} questions{{ open.topic ? ' · ' + open.topic : open.subject ? ' · ' + open.subject.name : '' }}. Your answers so far are saved.
+      <p class="inline"><a [routerLink]="['/practice/sessions', open.id]">Resume this session</a></p>
+    </app-notice>
+  }
+
+  <section aria-labelledby="start-title" class="start">
+    <h2 id="start-title" class="section-title">Start practice</h2>
+    @if (nothingToPractise()) {
+      <app-empty-state title="No practice questions yet" message="Questions appear here once they have been reviewed and imported. Until then, studying your topics is the best use of your time." />
+    } @else if (practice.overview.status() === 'error') {
+      <app-error-state title="Could not load the question bank" [message]="practice.overview.error()" (retry)="practice.overview.reload()" />
+    } @else {
+      <form (submit)="$event.preventDefault(); start()">
+        <label>Subject
+          <select [value]="subject()" (change)="pick($event, 'subject')">
+            <option value="">All subjects</option>
+            @for (s of startable(); track s.code) { <option [value]="s.code">{{ s.name }}</option> }
+          </select>
+        </label>
+        @if (subject() && chapterChoices().length) {
+          <label>Chapter
+            <select [value]="chapter()" (change)="pick($event, 'chapter')">
+              <option value="">All chapters</option>
+              @for (c of chapterChoices(); track c.id) { <option [value]="c.id">{{ c.label }} ({{ c.count }})</option> }
+            </select>
+          </label>
+        }
+        <label>Questions
+          <select [value]="count()" (change)="pick($event, 'count')">@for (n of counts_options; track n) { <option [value]="n">{{ n }}</option> }</select>
+        </label>
+        <label>Difficulty
+          <select [value]="difficulty()" (change)="pick($event, 'difficulty')">
+            <option value="">Any</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option>
+          </select>
+        </label>
+        @if (demoAvailable()) {
+          <label class="check"><input type="checkbox" [checked]="includeDemo()" (change)="setDemo($any($event.target).checked)" /> Include demo questions (sample content, not exam material)</label>
+        }
+        <button type="submit" class="go" [disabled]="starting.pending() || practice.overview.status() !== 'ready'">{{ starting.pending() ? 'Preparing your questions…' : 'Start practice' }}</button>
+      </form>
+      @if (starting.error()) { <app-notice variant="error" title="Could not start practice">{{ starting.error() }}</app-notice> }
+    }
+    <p class="more"><a routerLink="/practice/history">Practice history</a> · <a routerLink="/practice/bookmarks">Saved questions</a></p>
+  </section>
 
   @if (demoOnly()) {
     <app-notice variant="info" title="Only demo questions are loaded">
@@ -36,15 +79,6 @@
     } @else {
       <app-loading-state label="Loading your subjects" [count]="3" />
     }
-  </section>
-
-  <section aria-labelledby="modes-title">
-    <h2 id="modes-title" class="section-title">Planned practice modes</h2>
-    <ul class="modes">
-      @for (mode of modes; track mode.title) {
-        <li><div><h3>{{ mode.title }}</h3><p>{{ mode.description }}</p></div><app-status-pill>Planned</app-status-pill></li>
-      }
-    </ul>
   </section>
 
   <p class="next-step"><a routerLink="/learn/study-plan">Open your study plan<app-icon name="chevron-right" /></a></p>

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "P17",
+  "answerKeys": [
+    {
+      "questionId": "rf-physics-p17-q001",
+      "correctIndex": 0,
+      "explanation": "\\(V=IR=2\\times5=10\\ \\text{V}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q002",
+      "correctIndex": 1,
+      "explanation": "Resistance \\(R=V/I\\) is measured in ohm (\\(\\Omega\\)). The siemens is the unit of conductance."
+    },
+    {
+      "questionId": "rf-physics-p17-q003",
+      "correctIndex": 0,
+      "explanation": "In series, \\(R_\\text{eq}=R_1+R_2=8\\ \\Omega\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q004",
+      "correctIndex": 3,
+      "explanation": "\\(\\dfrac1{R_\\text{eq}}=\\dfrac14+\\dfrac14=\\dfrac12\\Rightarrow R_\\text{eq}=2\\ \\Omega\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q005",
+      "correctIndex": 3,
+      "explanation": "\\(P=VI\\Rightarrow I=\\dfrac{1100}{220}=5\\ \\text{A}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q006",
+      "correctIndex": 1,
+      "explanation": "\\(R=\\rho\\dfrac{L}{A}\\). With \\(A\\) unchanged and \\(L\\) doubled, \\(R\\) doubles."
+    },
+    {
+      "questionId": "rf-physics-p17-q007",
+      "correctIndex": 2,
+      "explanation": "Length doubles so area halves. \\(R=\\rho\\dfrac LA\\) becomes \\(\\rho\\dfrac{2L}{A/2}=4R\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q008",
+      "correctIndex": 0,
+      "explanation": "\\(\\dfrac1R=\\dfrac12+\\dfrac13+\\dfrac16=1\\Rightarrow R=1\\ \\Omega\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q009",
+      "correctIndex": 0,
+      "explanation": "\\(I=\\dfrac{E}{R+r}=\\dfrac{12}{5+1}=2\\ \\text{A}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q010",
+      "correctIndex": 3,
+      "explanation": "\\(V=E-Ir=12-2(1)=10\\ \\text{V}\\), which equals \\(IR=2\\times5\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q011",
+      "correctIndex": 3,
+      "explanation": "\\(H=I^2Rt=16\\times5\\times10=800\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q012",
+      "correctIndex": 1,
+      "explanation": "\\(E=Pt=2\\ \\text{kW}\\times3\\ \\text{h}=6\\ \\text{kWh}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q013",
+      "correctIndex": 2,
+      "explanation": "Balance: \\(\\dfrac PQ=\\dfrac RS\\Rightarrow S=\\dfrac{QR}{P}=\\dfrac{20\\times30}{10}=60\\ \\Omega\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q014",
+      "correctIndex": 2,
+      "explanation": "In metals, more frequent collisions raise the resistance with temperature. In semiconductors, extra charge carriers are generated, so the resistance falls."
+    },
+    {
+      "questionId": "rf-physics-p17-q015",
+      "correctIndex": 2,
+      "explanation": "\\(6\\ \\Omega\\parallel3\\ \\Omega=2\\ \\Omega\\). Total \\(R=2+4=6\\ \\Omega\\). \\(I=12/6=2\\ \\text{A}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q016",
+      "correctIndex": 1,
+      "explanation": "For a potentiometer wire of uniform cross-section, \\(E\\propto l\\), so \\(\\dfrac{E_1}{E_2}=\\dfrac{60}{40}=\\dfrac32\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q017",
+      "correctIndex": 3,
+      "explanation": "\\(E=1(2+r)\\) and \\(E=0.5(5+r)\\). Equating: \\(2+r=2.5+0.5r\\Rightarrow r=1\\ \\Omega\\) (and \\(E=3\\ \\text{V}\\))."
+    },
+    {
+      "questionId": "rf-physics-p17-q018",
+      "correctIndex": 2,
+      "explanation": "Maximum power is delivered when \\(R=r=2\\ \\Omega\\): \\(I=\\dfrac{10}{4}=2.5\\ \\text{A}\\), \\(P=I^2R=6.25\\times2=12.5\\ \\text{W}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q019",
+      "correctIndex": 1,
+      "explanation": "Kirchhoff\\'s voltage rule: \\(10-4=I\\times3\\Rightarrow I=2\\ \\text{A}\\), in the direction set by the larger emf."
+    },
+    {
+      "questionId": "rf-physics-p17-q020",
+      "correctIndex": 0,
+      "explanation": "Resistance \\(R=V^2/P\\) is larger for the \\(60\\ \\text{W}\\) bulb. In series the current is common, so power \\(I^2R\\) is larger in the higher-resistance \\(60\\ \\text{W}\\) bulb."
+    }
+  ]
+}

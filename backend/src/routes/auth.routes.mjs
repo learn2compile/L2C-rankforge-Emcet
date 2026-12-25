@@ -5,8 +5,12 @@ import { withTransaction } from '../db/transaction.mjs';
 import { config } from '../config.mjs';
 import { createRateLimiter } from '../middleware/security.mjs';
 import { clearOauthCookie, clearSessionCookie, createSession, optionalSession, publicUser, requireSession, setCsrfCookie, cookieOptions } from '../middleware/session.mjs';
+import { recordAudit } from '../services/audit.service.mjs';
+import { listActiveSessions, revokeAllSessions, revokeSession } from '../services/session.service.mjs';
 import { deliveryStatus, sendEmail, sendSms } from '../services/delivery.mjs';
-import { hashPassword, normalizeEmail, normalizePhone, randomToken, safeEqual, secretHash, sha256, verifyPassword } from '../utils/security.mjs';
+import { resolveGoogleUser } from '../services/google-link.service.mjs';
+import { recordLoginEvent } from '../services/login-events.service.mjs';
+import { hashPassword, normalizeEmail, passwordNeedsRehash, normalizePhone, randomToken, safeEqual, secretHash, sha256, verifyPassword } from '../utils/security.mjs';
 
 export const authRouter = Router();
 const standardLimiter = createRateLimiter({ max: 20, keyPrefix: 'auth' });
@@ -33,11 +37,11 @@ async function deliverOrReturnDev({ to, subject, text, html, token, purpose }) {
   try {
     const result = await sendEmail({ to, subject, text, html });
     if (!result.delivered && config.isProduction) throw new Error('Email provider is not configured.');
-    return { delivered: result.delivered, ...(config.exposeDevCodes && !result.delivered ? { [`dev${purpose}Token`]: token } : {}) };
+    return { delivered: result.delivered, ...(!config.isProduction && config.exposeDevCodes && !result.delivered ? { [`dev${purpose}Token`]: token } : {}) };
   } catch (error) {
     if (config.isProduction) throw requestError(503, 'DELIVERY_UNAVAILABLE', 'Message delivery is temporarily unavailable. Please try again later.');
     console.error(JSON.stringify({ level: 'warn', event: 'email_delivery_failed', message: error.message }));
-    return { delivered: false, ...(config.exposeDevCodes ? { [`dev${purpose}Token`]: token } : {}) };
+    return { delivered: false, ...(!config.isProduction && config.exposeDevCodes ? { [`dev${purpose}Token`]: token } : {}) };
   }
 }
 
@@ -78,9 +82,21 @@ authRouter.post('/login', standardLimiter, async (req, res, next) => {
     const user = result.rows[0];
     // A dummy scrypt comparison reduces the obvious timing difference for unknown accounts.
     const passwordOk = user?.password_hash ? await verifyPassword(password, user.password_hash) : (await hashPassword(`unknown-account:${randomToken(16)}`), false);
-    if (!user || !passwordOk || user.status !== 'active') throw requestError(401, 'INVALID_CREDENTIALS', 'Email or password is incorrect.');
-    if (!user.email_verified_at) throw requestError(403, 'EMAIL_NOT_VERIFIED', 'Verify your email address before signing in. You can request a new verification link.');
-    await createSession(user.id, res);
+    if (!user || !passwordOk || user.status !== 'active') {
+      await recordLoginEvent({ userId: user?.id ?? null, identifier: email, method: 'password', outcome: user && passwordOk ? 'account_disabled' : 'invalid_credentials', req });
+      throw requestError(401, 'INVALID_CREDENTIALS', 'Email or password is incorrect.');
+    }
+    if (!user.email_verified_at) {
+      await recordLoginEvent({ userId: user.id, identifier: email, method: 'password', outcome: 'email_not_verified', req });
+      throw requestError(403, 'EMAIL_NOT_VERIFIED', 'Verify your email address before signing in. You can request a new verification link.');
+    }
+    // The password was just proven correct, so this is the one moment an older, weaker hash can be upgraded.
+    if (passwordNeedsRehash(user.password_hash)) {
+      try { await pool.query('UPDATE users SET password_hash = $1, updated_at = NOW() WHERE id = $2', [await hashPassword(password), user.id]); }
+      catch (error) { console.error(JSON.stringify({ level: 'warn', event: 'password_rehash_failed', message: error.message })); }
+    }
+    await recordLoginEvent({ userId: user.id, identifier: email, method: 'password', outcome: 'success', req });
+    await createSession(user.id, res, req);
     return res.json({ user: publicUser(user) });
   } catch (error) { next(error); }
 });
@@ -88,7 +104,7 @@ authRouter.post('/login', standardLimiter, async (req, res, next) => {
 authRouter.post('/logout', optionalSession, async (req, res, next) => {
   try {
     const raw = req.cookies?.rf_session;
-    if (raw) await pool.query('DELETE FROM sessions WHERE token_hash = $1', [sha256(raw)]);
+    if (raw) await pool.query('UPDATE sessions SET revoked_at = NOW() WHERE token_hash = $1 AND revoked_at IS NULL', [sha256(raw)]);
     clearSessionCookie(res);
     return res.status(204).end();
   } catch (error) { next(error); }
@@ -106,7 +122,7 @@ authRouter.post('/verify-email', sensitiveLimiter, async (req, res, next) => {
       const updated = await client.query('UPDATE users SET email_verified_at = COALESCE(email_verified_at, NOW()), updated_at = NOW() WHERE id = $1 RETURNING id,name,email,phone,email_verified_at,phone_verified_at,created_at,status', [matched.id]);
       return updated.rows[0];
     });
-    await createSession(user.id, res);
+    await createSession(user.id, res, req);
     return res.json({ message: 'Email verified successfully.', user: publicUser(user) });
   } catch (error) { next(error); }
 });
@@ -153,7 +169,7 @@ authRouter.post('/reset-password', sensitiveLimiter, async (req, res, next) => {
       if (!row) throw requestError(400, 'INVALID_TOKEN', 'This password-reset link is invalid or expired. Request another one.');
       await client.query('UPDATE users SET password_hash = $1, updated_at = NOW() WHERE id = $2', [passwordHash, row.user_id]);
       await client.query('UPDATE auth_tokens SET consumed_at = NOW() WHERE id = $1', [row.token_id]);
-      await client.query('DELETE FROM sessions WHERE user_id = $1', [row.user_id]);
+      await revokeAllSessions(row.user_id, client);
     });
     clearSessionCookie(res);
     return res.json({ message: 'Password updated. Sign in with your new password.' });
@@ -164,6 +180,10 @@ authRouter.post('/otp/start', otpLimiter, async (req, res, next) => {
   try {
     const phone = normalizePhone(req.body?.phone);
     if (!phone) throw requestError(422, 'VALIDATION_FAILED', 'Enter a valid Indian mobile number.', { phone: 'Enter a valid Indian mobile number.' });
+    // Limits are per phone number, so one number cannot be spammed with codes from many addresses (SMS costs money and annoys the owner).
+    const recent = await pool.query(`SELECT COUNT(*) FILTER (WHERE created_at > NOW() - INTERVAL '1 hour')::int AS last_hour, COUNT(*) FILTER (WHERE created_at > NOW() - INTERVAL '30 seconds')::int AS last_30s FROM phone_otps WHERE phone = $1`, [phone]);
+    if (recent.rows[0].last_30s > 0) throw requestError(429, 'OTP_TOO_SOON', 'A code was just sent. Wait 30 seconds before asking for another.');
+    if (recent.rows[0].last_hour >= 5) throw requestError(429, 'OTP_LIMIT_REACHED', 'Too many codes were requested for this number. Try again in an hour.');
     const code = String(randomInt(0, 1_000_000)).padStart(6, '0');
     await pool.query('UPDATE phone_otps SET consumed_at = NOW() WHERE phone = $1 AND consumed_at IS NULL', [phone]);
     await pool.query('INSERT INTO phone_otps(phone,code_hash,expires_at) VALUES ($1,$2,NOW() + INTERVAL \'5 minutes\')', [phone, secretHash(`${phone}:${code}`)]);
@@ -189,6 +209,7 @@ authRouter.post('/otp/verify', otpLimiter, async (req, res, next) => {
     const otp = result.rows[0];
     if (!otp || otp.attempts >= 5 || !safeEqual(otp.code_hash, secretHash(`${phone}:${code}`))) {
       if (otp) await pool.query('UPDATE phone_otps SET attempts = attempts + 1 WHERE id = $1', [otp.id]);
+      await recordLoginEvent({ identifier: phone, method: 'phone_otp', outcome: 'invalid_otp', req });
       throw requestError(401, 'INVALID_OTP', 'That code is incorrect or expired. Request a new one.');
     }
     await pool.query('UPDATE phone_otps SET consumed_at = NOW() WHERE id = $1', [otp.id]);
@@ -200,8 +221,9 @@ authRouter.post('/otp/verify', otpLimiter, async (req, res, next) => {
       userResult = await pool.query('SELECT * FROM users WHERE id = $1 LIMIT 1', [userResult.rows[0].id]);
     }
     const user = userResult.rows[0];
-    if (user.status !== 'active') throw requestError(403, 'ACCOUNT_DISABLED', 'This account is unavailable. Contact support.');
-    await createSession(user.id, res);
+    if (user.status !== 'active') { await recordLoginEvent({ userId: user.id, identifier: phone, method: 'phone_otp', outcome: 'account_disabled', req }); throw requestError(403, 'ACCOUNT_DISABLED', 'This account is unavailable. Contact support.'); }
+    await recordLoginEvent({ userId: user.id, identifier: phone, method: 'phone_otp', outcome: 'success', req });
+    await createSession(user.id, res, req);
     return res.json({ user: publicUser(user), message: 'Phone verified. You are signed in.' });
   } catch (error) { next(error); }
 });
@@ -244,20 +266,40 @@ authRouter.get('/google/callback', async (req, res, next) => {
     const info = await infoResponse.json();
     if (info.aud !== config.googleClientId || !['accounts.google.com', 'https://accounts.google.com'].includes(info.iss) || info.email_verified !== 'true' || !info.email) return res.redirect(failUrl);
     const email = normalizeEmail(info.email);
-    let userResult = await pool.query('SELECT * FROM users WHERE google_sub = $1 OR email = $2 LIMIT 1', [info.sub, email]);
-    let user;
-    if (userResult.rowCount) {
-      user = userResult.rows[0];
-      if (user.status !== 'active') return res.redirect(failUrl);
-      const updated = await pool.query('UPDATE users SET google_sub = COALESCE(google_sub,$1), email_verified_at = COALESCE(email_verified_at,NOW()), updated_at = NOW() WHERE id = $2 RETURNING *', [info.sub, user.id]);
-      user = updated.rows[0];
-    } else {
-      const inserted = await pool.query('INSERT INTO users(name,email,email_verified_at,google_sub) VALUES ($1,$2,NOW(),$3) RETURNING *', [cleanName(info.name) || email.split('@')[0], email, info.sub]);
-      user = inserted.rows[0];
+    const user = await resolveGoogleUser({ sub: info.sub, email, name: cleanName(info.name) || email.split('@')[0] });
+    if (!user) {
+      await recordLoginEvent({ identifier: email, method: 'google', outcome: 'oauth_refused', req });
+      return res.redirect(failUrl);
     }
-    await createSession(user.id, res);
+    await recordLoginEvent({ userId: user.id, identifier: email, method: 'google', outcome: 'success', req });
+    await createSession(user.id, res, req);
     return res.redirect(`${config.frontendUrl.replace(/\/$/, '')}/home?oauth=success`);
   } catch (error) { next(error); }
 });
 
 authRouter.get('/me', optionalSession, requireSession, (req, res) => res.json({ user: publicUser(req.user) }));
+
+// Device and session management. Every query is scoped to the signed-in user.
+authRouter.get('/sessions', optionalSession, requireSession, async (req, res, next) => {
+  try { res.json({ sessions: await listActiveSessions(req.user.id, req.user.session_id) }); } catch (error) { next(error); }
+});
+
+authRouter.delete('/sessions/:sessionId', optionalSession, requireSession, async (req, res, next) => {
+  try {
+    const id = String(req.params.sessionId);
+    if (!/^[0-9a-f-]{36}$/i.test(id)) throw requestError(404, 'NOT_FOUND', 'Session not found.');
+    if (!(await revokeSession(req.user.id, id))) throw requestError(404, 'NOT_FOUND', 'Session not found.');
+    await recordAudit({ actorId: req.user.id, action: 'auth.session_revoked', targetType: 'session', targetId: id, requestId: req.requestId });
+    if (id === req.user.session_id) clearSessionCookie(res);
+    return res.status(204).end();
+  } catch (error) { next(error); }
+});
+
+authRouter.post('/logout-all', optionalSession, requireSession, async (req, res, next) => {
+  try {
+    const revoked = await revokeAllSessions(req.user.id);
+    await recordAudit({ actorId: req.user.id, action: 'auth.logout_all', targetType: 'user', targetId: req.user.id, requestId: req.requestId, metadata: { revoked } });
+    clearSessionCookie(res);
+    return res.json({ revoked });
+  } catch (error) { next(error); }
+});

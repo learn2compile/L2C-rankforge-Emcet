@@ -7,7 +7,7 @@ import { ExamContextService } from '../../core/services/exam-context.service';
 import { NoticeComponent } from '../../shared/components/notice/notice.component';
 import { PageHeaderComponent } from '../../shared/components/page-header/page-header.component';
 
-export type WorkspaceKey = 'revision' | 'analytics' | 'achievements' | 'notifications' | 'profile' | 'subscription' | 'settings' | 'help' | 'feedback';
+export type WorkspaceKey = 'revision' | 'analytics' | 'achievements' | 'notifications' | 'profile' | 'settings' | 'help' | 'feedback';
 
 interface ScreenInfo {
   eyebrow: string; title: string; description: string;
@@ -39,11 +39,6 @@ const SCREENS: Record<WorkspaceKey, ScreenInfo> = {
   notifications: {
     eyebrow: 'Updates', title: 'Notifications', description: 'Reminders and account updates in one place.',
     pending: { title: 'You have no notifications', text: 'Reminders and account updates will appear here once notifications are connected.' },
-    links: [],
-  },
-  subscription: {
-    eyebrow: 'Your plan', title: 'Subscription', description: 'Your current plan and what it includes.',
-    pending: { title: 'You are on the free plan', text: 'Premium plans are not available yet. When they launch, your plan and billing will be shown here and managed securely by RankForge.' },
     links: [],
   },
   profile: { eyebrow: 'Your account', title: 'Profile', description: 'The account details RankForge holds for you.', links: [{ label: 'Settings', route: '/settings' }] },

@@ -1,5 +1,5 @@
 :host { display: block; }
-.page { max-width: 900px; margin: 0 auto; padding: 14px clamp(14px, 4vw, 40px) 32px; }
+.page { max-width: var(--page-max); margin: 0 auto; padding: 14px clamp(14px, 4vw, 40px) 32px; }
 .crumbs a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: #74786e; font-size: 13px; font-weight: 700; text-decoration: none; &:hover { color: #e95418; } &:focus-visible { outline: 3px solid #ffb18b; border-radius: 8px; } }
 .hero { display: flex; align-items: center; gap: 16px; padding: 20px; border: 1px solid var(--color-border, #e8e9e2); border-left: 6px solid var(--subject); border-radius: 16px; background: #fff; }
 .hero-main { min-width: 0; flex: 1; }

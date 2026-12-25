@@ -1,0 +1,807 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "mockId": "rf-demo-full-mock-002",
+  "answerKeys": [
+    {
+      "questionId": "rf-mathematics-m04-q008",
+      "correctIndex": 0,
+      "explanation": "The point lies in the first quadrant with \\(\\tan\\theta=\\sqrt3\\), so \\(\\theta=\\pi/3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q016",
+      "correctIndex": 3,
+      "explanation": "Put \\(x=\\sin\\theta\\): \\(2x\\sqrt{1-x^2}=\\sin2\\theta\\), so \\(y=2\\theta=2\\sin^{-1}x\\) in this range and \\(y'=\\dfrac2{\\sqrt{1-x^2}}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q015",
+      "correctIndex": 0,
+      "explanation": "With \\(a=z+1/z=1\\): \\(z^3+1/z^3=a^3-3a=1-3=-2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q008",
+      "correctIndex": 0,
+      "explanation": "Total \\({}^9C_3=84\\). Committees with no woman: \\({}^5C_3=10\\). So \\(84-10=74\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q004",
+      "correctIndex": 2,
+      "explanation": "The derivative of \\(\\ln x\\) is \\(1/x\\) for \\(x>0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q007",
+      "correctIndex": 1,
+      "explanation": "The outer derivative is \\(\\cos(3x^2)\\) and the inner derivative is \\(6x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q018",
+      "correctIndex": 1,
+      "explanation": "Choose the 3 books for A; B gets the rest: \\({}^6C_3=20\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q013",
+      "correctIndex": 1,
+      "explanation": "There are 11 letters with M, A, T each repeated twice: \\(\\dfrac{11!}{2!\\,2!\\,2!}=\\dfrac{39916800}{8}=4989600\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q018",
+      "correctIndex": 0,
+      "explanation": "Each block of four consecutive powers sums to \\(0\\). There are \\(506\\) complete blocks (\\(2024\\) terms); the remaining terms are \\(i^{2025}+i^{2026}=i-1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q010",
+      "correctIndex": 2,
+      "explanation": "\\(x^2-6x+11=(x-3)^2+2\\ge2\\), with equality at \\(x=3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q012",
+      "correctIndex": 0,
+      "explanation": "\\(\\omega^{100}=\\omega\\), \\(\\omega^{200}=\\omega^2\\), \\(\\omega^{300}=1\\), so the sum is \\(1+\\omega+\\omega^2=0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q010",
+      "correctIndex": 3,
+      "explanation": "Diagonals \\(={}^{10}C_2-10=45-10=35\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q001",
+      "correctIndex": 2,
+      "explanation": "\\(5!=5\\cdot4\\cdot3\\cdot2\\cdot1=120\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q006",
+      "correctIndex": 1,
+      "explanation": "The letters L and E each occur twice: \\(\\dfrac{5!}{2!\\,2!}=30\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q018",
+      "correctIndex": 3,
+      "explanation": "We need \\(k>0\\) and \\(D=16-4k^2<0\\Rightarrow k^2>4\\). Together these give \\(k>2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q004",
+      "correctIndex": 3,
+      "explanation": "The product of roots is \\(c/a=3/2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q003",
+      "correctIndex": 2,
+      "explanation": "For \\(ax^2+bx+c=0\\) the sum of roots is \\(-b/a=7/2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q009",
+      "correctIndex": 1,
+      "explanation": "\\(\\dfrac{4+i}{2-3i}=\\dfrac{(4+i)(2+3i)}{13}=\\dfrac{5+14i}{13}\\). Hence \\(x=\\tfrac5{13},y=\\tfrac{14}{13}\\) and \\(13(x+y)=19\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q014",
+      "correctIndex": 3,
+      "explanation": "\\(f'(x)=\\dfrac{x}{\\sqrt{x^2+1}}\\). At \\(x=\\sqrt3\\): \\(\\dfrac{\\sqrt3}{2}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q012",
+      "correctIndex": 2,
+      "explanation": "\\(\\dfrac{dy}{dx}=\\dfrac{3t^2}{2t}=\\dfrac{3t}{2}\\); at \\(t=2\\) this is \\(3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q017",
+      "correctIndex": 0,
+      "explanation": "The sign changes at \\(1,2,3\\). For \\(x>3\\) the product is positive; it is negative on \\((2,3)\\), positive on \\((1,2)\\) and negative for \\(x<1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q001",
+      "correctIndex": 1,
+      "explanation": "Since \\(i^4=1\\), \\(i^{25}=(i^4)^6\\cdot i=i\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q006",
+      "correctIndex": 2,
+      "explanation": "\\((1+i)^2=2i\\), so \\((1+i)^8=(2i)^4=16i^4=16\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q013",
+      "correctIndex": 3,
+      "explanation": "Putting \\(x=4\\): \\(16+4p+12=0\\Rightarrow p=-7\\). Equal roots need \\(p^2=4q\\Rightarrow q=\\dfrac{49}{4}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q019",
+      "correctIndex": 0,
+      "explanation": "\\(5-4x-x^2=9-(x+2)^2\\le9\\), with maximum \\(9\\) at \\(x=-2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q002",
+      "correctIndex": 1,
+      "explanation": "\\(x^2-5x+6=(x-2)(x-3)\\), so the roots are \\(2\\) and \\(3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q008",
+      "correctIndex": 1,
+      "explanation": "Real roots need \\(m^2-16\\ge0\\), i.e. \\(m\\le-4\\) or \\(m\\ge4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q005",
+      "correctIndex": 3,
+      "explanation": "\\(f'(x)=6x+2\\), so \\(f'(1)=8\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q017",
+      "correctIndex": 2,
+      "explanation": "\\(\\sqrt3+i=2e^{i\\pi/6}\\), so \\((\\sqrt3+i)^n=2^ne^{in\\pi/6}\\) is real when \\(n\\pi/6\\) is a multiple of \\(\\pi\\); the least positive \\(n\\) is \\(6\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q002",
+      "correctIndex": 3,
+      "explanation": "\\({}^6P_2=6\\cdot5=30\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q009",
+      "correctIndex": 3,
+      "explanation": "\\(\\ln y=x\\ln x\\Rightarrow y'=y(1+\\ln x)\\). At \\(x=1\\): \\(1\\cdot(1+0)=1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q013",
+      "correctIndex": 3,
+      "explanation": "Using \\(1+\\omega+\\omega^2=0\\): \\(1+\\omega=-\\omega^2\\) and \\(1+\\omega^2=-\\omega\\). Each cube equals \\(-1\\), so the sum is \\(-2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q003",
+      "correctIndex": 2,
+      "explanation": "\\({}^7C_3=\\dfrac{7\\cdot6\\cdot5}{3\\cdot2\\cdot1}=35\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q005",
+      "correctIndex": 1,
+      "explanation": "Three distinct letters can be arranged in \\(3!=6\\) ways."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q010",
+      "correctIndex": 0,
+      "explanation": "\\(f'(x)=\\dfrac1{1+x^2}\\), so \\(f'(1)=\\dfrac12\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q007",
+      "correctIndex": 1,
+      "explanation": "Multiply numerator and denominator by \\(1+i\\): \\(\\dfrac{(1+i)^2}{1-i^2}=\\dfrac{2i}{2}=i\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q020",
+      "correctIndex": 1,
+      "explanation": "The region is a disc with centre \\(4i\\) and radius \\(3\\). The farthest point from the origin is \\(4+3=7\\) away along the imaginary axis."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q020",
+      "correctIndex": 3,
+      "explanation": "Choose 2 of 9 horizontal lines and 2 of 9 vertical lines: \\({}^9C_2\\cdot{}^9C_2=36\\cdot36=1296\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q003",
+      "correctIndex": 1,
+      "explanation": "By the chain rule, \\(\\dfrac{d}{dx}e^{2x}=e^{2x}\\cdot2=2e^{2x}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q004",
+      "correctIndex": 0,
+      "explanation": "\\((2+3i)(1-i)=2-2i+3i-3i^2=2+i+3=5+i\\), so the real part is \\(5\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q009",
+      "correctIndex": 3,
+      "explanation": "Circular arrangements of \\(n\\) distinct objects: \\((n-1)!=5!=120\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q019",
+      "correctIndex": 2,
+      "explanation": "The roots of \\(z^6-1=0\\) have product \\((-1)^6\\cdot(-1)=-1\\) (constant term \\(-1\\) divided by leading coefficient \\(1\\), times \\((-1)^6\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q020",
+      "correctIndex": 0,
+      "explanation": "\\((\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta=p^2-4q\\). If the roots differ by 1, then \\(p^2-4q=1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q003",
+      "correctIndex": 2,
+      "explanation": "\\(|a+ib|=\\sqrt{a^2+b^2}=\\sqrt{9+16}=5\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q016",
+      "correctIndex": 2,
+      "explanation": "Ending in 0: \\(9\\cdot8\\cdot7\\cdot6=3024\\). Ending in 5: first digit has 8 choices (not 0, not 5), the next three have \\(8\\cdot7\\cdot6\\): \\(8\\cdot336=2688\\). Total \\(5712\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q019",
+      "correctIndex": 0,
+      "explanation": "Each modulus term has a corner at its zero, \\(x=1\\) and \\(x=2\\). At each of these the one-sided derivatives differ, so \\(f\\) is not differentiable at exactly \\(2\\) points."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q012",
+      "correctIndex": 1,
+      "explanation": "\\({}^nC_r={}^nC_s\\) with \\(r\\ne s\\) implies \\(r+s=n\\), so \\(n=7\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q014",
+      "correctIndex": 2,
+      "explanation": "The point \\((-1,-1)\\) lies in the third quadrant, at angle \\(-\\pi+\\pi/4=-3\\pi/4\\), which lies in \\((-\\pi,\\pi]\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q004",
+      "correctIndex": 0,
+      "explanation": "\\({}^{10}C_8={}^{10}C_2=\\dfrac{10\\cdot9}{2}=45\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q001",
+      "correctIndex": 1,
+      "explanation": "By the power rule \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\), so the derivative is \\(5x^4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q015",
+      "correctIndex": 2,
+      "explanation": "Treat the 5 vowels E, U, A, I, O as one block: \\(4!\\) arrangements of the block with Q, T, N, and \\(5!\\) inside the block. Total \\(4!\\cdot5!=2880\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q015",
+      "correctIndex": 1,
+      "explanation": "\\(\\sum\\alpha=6,\\ \\sum\\alpha\\beta=11\\), so \\(\\sum\\alpha^2=36-2(11)=14\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q020",
+      "correctIndex": 2,
+      "explanation": "\\(y'=x^x(1+\\ln x)\\). At \\(x=e\\): \\(e^e(1+1)=2e^e\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q006",
+      "correctIndex": 1,
+      "explanation": "\\(\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=9-2=7\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q011",
+      "correctIndex": 2,
+      "explanation": "\\(\\dfrac1\\alpha+\\dfrac1\\beta=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=\\dfrac{5/2}{1/2}=5\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q014",
+      "correctIndex": 2,
+      "explanation": "Let \\(t=|x|\\): \\(t^2-3t+2=0\\Rightarrow t=1,2\\). Each positive value gives two solutions \\(x=\\pm t\\), so there are \\(4\\) solutions."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q011",
+      "correctIndex": 0,
+      "explanation": "Differentiating: \\(2x+2y\\,y'=0\\Rightarrow y'=-x/y=-3/4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q016",
+      "correctIndex": 1,
+      "explanation": "\\(\\sum\\alpha=2,\\ \\sum\\alpha\\beta=1\\), so \\(\\sum\\alpha^2=4-2(1)=2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q011",
+      "correctIndex": 3,
+      "explanation": "The points equidistant from \\(1\\) and \\(-1\\) lie on the perpendicular bisector of the segment joining them, which is the imaginary axis (\\(x=0\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q005",
+      "correctIndex": 0,
+      "explanation": "Equal roots need \\(D=0\\): \\(16-4k=0\\Rightarrow k=4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q002",
+      "correctIndex": 3,
+      "explanation": "The conjugate of \\(a+ib\\) is \\(a-ib\\), so the conjugate of \\(3-4i\\) is \\(3+4i\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q012",
+      "correctIndex": 0,
+      "explanation": "\\(\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)=27-9=18\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q001",
+      "correctIndex": 3,
+      "explanation": "\\(D=b^2-4ac=25-24=1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q015",
+      "correctIndex": 2,
+      "explanation": "\\(y'=\\dfrac{\\sec x\\tan x+\\sec^2x}{\\sec x+\\tan x}=\\sec x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q017",
+      "correctIndex": 2,
+      "explanation": "By stars and bars: \\({}^{10+3-1}C_{3-1}={}^{12}C_2=66\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q011",
+      "correctIndex": 3,
+      "explanation": "\\(n(n-1)=56\\Rightarrow n^2-n-56=0\\Rightarrow n=8\\) (rejecting \\(-7\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q007",
+      "correctIndex": 2,
+      "explanation": "Sum of roots \\(=-1\\), product \\(=-6\\), so the equation is \\(x^2-(-1)x+(-6)=x^2+x-6=0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q010",
+      "correctIndex": 3,
+      "explanation": "\\((2+3i)^2=4+12i-9=-5+12i\\), so \\(2+3i\\) is a square root (the other is \\(-2-3i\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q016",
+      "correctIndex": 1,
+      "explanation": "For \\(|z|=1\\), \\(\\bar z=1/z\\). Then \\(\\overline{w}=\\dfrac{1/z-1}{1/z+1}=\\dfrac{1-z}{1+z}=-w\\) for \\(w=\\dfrac{z-1}{z+1}\\), so \\(w\\) is purely imaginary."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q007",
+      "correctIndex": 0,
+      "explanation": "Choose and arrange 4 of 5 digits: \\({}^5P_4=120\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q019",
+      "correctIndex": 0,
+      "explanation": "Seat the boys first: \\(5!\\). The 6 gaps (including ends) take the girls in \\({}^6P_3=120\\) ways. Total \\(120\\cdot120=14400\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q002",
+      "correctIndex": 0,
+      "explanation": "The derivative of \\(\\sin x\\) is \\(\\cos x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q013",
+      "correctIndex": 2,
+      "explanation": "\\(y'=e^x(\\sin x+\\cos x)\\) and \\(y''=e^x(\\sin x+\\cos x)+e^x(\\cos x-\\sin x)=2e^x\\cos x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q006",
+      "correctIndex": 1,
+      "explanation": "By the product rule: \\(1\\cdot\\sin x+x\\cdot\\cos x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q017",
+      "correctIndex": 3,
+      "explanation": "With \\(t=\\ln x\\), \\(xy'=\\dfrac{dy}{dt}\\) and \\(x^2y''+xy'=\\dfrac{d^2y}{dt^2}=-y\\). Hence the expression equals \\(0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m06-q014",
+      "correctIndex": 0,
+      "explanation": "Any 3 points form a triangle: \\({}^{12}C_3=220\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q008",
+      "correctIndex": 0,
+      "explanation": "\\(\\dfrac{(x+1)\\cdot1-x\\cdot1}{(x+1)^2}=\\dfrac1{(x+1)^2}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q018",
+      "correctIndex": 1,
+      "explanation": "\\(\\dfrac{d(\\sin x)}{d(\\cos x)}=\\dfrac{\\cos x}{-\\sin x}=-\\cot x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q005",
+      "correctIndex": 3,
+      "explanation": "\\(i+(-1)+(-i)+1=0\\). Four consecutive powers of \\(i\\) always add to zero."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q009",
+      "correctIndex": 3,
+      "explanation": "\\((x-2)(x-3)<0\\) holds strictly between the roots, so \\(x\\in(2,3)\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q011",
+      "correctIndex": 3,
+      "explanation": "\\(H=I^2Rt=16\\times5\\times10=800\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q012",
+      "correctIndex": 0,
+      "explanation": "\\(a=\\dfrac{m_1-m_2}{m_1+m_2}g=\\dfrac{2}{4}\\times10=5\\ \\text{m/s}^2\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q019",
+      "correctIndex": 1,
+      "explanation": "Kirchhoff\\'s voltage rule: \\(10-4=I\\times3\\Rightarrow I=2\\ \\text{A}\\), in the direction set by the larger emf."
+    },
+    {
+      "questionId": "rf-physics-p04-q017",
+      "correctIndex": 3,
+      "explanation": "Friction \\(=0.2\\times5\\times10=10\\ \\text{N}\\). Net force \\(=30-10=20\\ \\text{N}\\), so \\(a=20/5=4\\ \\text{m/s}^2\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q013",
+      "correctIndex": 3,
+      "explanation": "\\(a=g\\sin\\theta=10\\sin30^\\circ=5\\ \\text{m/s}^2\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q017",
+      "correctIndex": 2,
+      "explanation": "The relative speed is \\(30-20=10\\ \\text{m/s}\\), so closing \\(100\\ \\text{m}\\) takes \\(10\\ \\text{s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q016",
+      "correctIndex": 1,
+      "explanation": "Initial \\(K=\\tfrac12(2)(36)=36\\ \\text{J}\\). Final \\(K=\\tfrac12(6)(2)^2=12\\ \\text{J}\\). Loss \\(=24\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q017",
+      "correctIndex": 3,
+      "explanation": "\\(v=\\sqrt{2gh}=\\sqrt{2\\times10\\times0.8}=\\sqrt{16}=4\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q014",
+      "correctIndex": 2,
+      "explanation": "In metals, more frequent collisions raise the resistance with temperature. In semiconductors, extra charge carriers are generated, so the resistance falls."
+    },
+    {
+      "questionId": "rf-physics-p04-q016",
+      "correctIndex": 2,
+      "explanation": "For the \\(1\\ \\text{kg}\\) mass: \\(T-10=1\\times5\\Rightarrow T=15\\ \\text{N}\\) (using \\(a=5\\ \\text{m/s}^2\\)). Equivalently \\(T=\\dfrac{2m_1m_2g}{m_1+m_2}=15\\ \\text{N}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q018",
+      "correctIndex": 1,
+      "explanation": "Stage 1: \\(s_1=\\tfrac12(2)(100)=100\\ \\text{m}\\) and \\(v=20\\ \\text{m/s}\\). Stage 2: \\(20\\times5=100\\ \\text{m}\\). Total \\(200\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q012",
+      "correctIndex": 1,
+      "explanation": "\\(E=Pt=2\\ \\text{kW}\\times3\\ \\text{h}=6\\ \\text{kWh}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q020",
+      "correctIndex": 1,
+      "explanation": "\\(v=t(4-t)\\ge0\\) for \\(0\\le t\\le4\\), so distance equals displacement: \\(\\int_0^4(4t-t^2)\\,dt=\\left[2t^2-\\tfrac{t^3}{3}\\right]_0^4=32-\\tfrac{64}{3}=\\tfrac{32}{3}\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q014",
+      "correctIndex": 0,
+      "explanation": "The maximum static friction is \\(\\mu_smg=0.5\\times20\\times10=100\\ \\text{N}\\); any force slightly greater starts the motion."
+    },
+    {
+      "questionId": "rf-physics-p02-q012",
+      "correctIndex": 3,
+      "explanation": "For equal distances \\(d\\): average speed \\(=\\dfrac{2d}{d/40+d/60}=\\dfrac{2\\cdot40\\cdot60}{100}=48\\ \\text{km/h}\\), not the arithmetic mean."
+    },
+    {
+      "questionId": "rf-physics-p05-q011",
+      "correctIndex": 0,
+      "explanation": "At constant speed the lifting force equals the weight: \\(P=Fv=mgv=100\\times10\\times2=2000\\ \\text{W}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q016",
+      "correctIndex": 0,
+      "explanation": "\\(v=u-gt=30-40=-10\\ \\text{m/s}\\): the stone is moving downward at \\(10\\ \\text{m/s}\\) (it reached the top at \\(3\\ \\text{s}\\))."
+    },
+    {
+      "questionId": "rf-physics-p05-q012",
+      "correctIndex": 3,
+      "explanation": "In a head-on elastic collision between equal masses the velocities are exchanged, so the first body stops and the second moves at \\(2\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q018",
+      "correctIndex": 1,
+      "explanation": "Impulse \\(=\\int_0^3 4t\\,dt=2t^2\\big|_0^3=18\\ \\text{N s}\\). Then \\(mv=18\\Rightarrow v=9\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q014",
+      "correctIndex": 0,
+      "explanation": "Gravity acts along the displacement: \\(W=mgh=2\\times10\\times5=100\\ \\text{J}\\) (positive)."
+    },
+    {
+      "questionId": "rf-physics-p17-q016",
+      "correctIndex": 1,
+      "explanation": "For a potentiometer wire of uniform cross-section, \\(E\\propto l\\), so \\(\\dfrac{E_1}{E_2}=\\dfrac{60}{40}=\\dfrac32\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q015",
+      "correctIndex": 1,
+      "explanation": "Raising slowly means no change in kinetic energy, so \\(W=\\Delta U=mgh=3\\times10\\times2=60\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q019",
+      "correctIndex": 2,
+      "explanation": "The drop in height is \\(10\\sin30^\\circ=5\\ \\text{m}\\). Then \\(v=\\sqrt{2gh}=\\sqrt{100}=10\\ \\text{m/s}\\). The mass is irrelevant."
+    },
+    {
+      "questionId": "rf-physics-p17-q015",
+      "correctIndex": 2,
+      "explanation": "\\(6\\ \\Omega\\parallel3\\ \\Omega=2\\ \\Omega\\). Total \\(R=2+4=6\\ \\Omega\\). \\(I=12/6=2\\ \\text{A}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q020",
+      "correctIndex": 3,
+      "explanation": "\\(e=\\dfrac{v_\\text{after}}{v_\\text{before}}=\\sqrt{\\dfrac{h_2}{h_1}}=\\sqrt{0.64}=0.8\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q011",
+      "correctIndex": 0,
+      "explanation": "Momentum is conserved: \\(5v=0.05\\times200\\Rightarrow v=2\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q013",
+      "correctIndex": 0,
+      "explanation": "Momentum conservation: \\(2\\times6=(2+4)v\\Rightarrow v=2\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q019",
+      "correctIndex": 1,
+      "explanation": "\\(s_n=\\tfrac g2(2n-1)=5\\times9=45\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p05-q018",
+      "correctIndex": 0,
+      "explanation": "\\(W=\\int_0^2 3x^2\\,dx=\\big[x^3\\big]_0^2=8\\ \\text{J}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q013",
+      "correctIndex": 2,
+      "explanation": "Balance: \\(\\dfrac PQ=\\dfrac RS\\Rightarrow S=\\dfrac{QR}{P}=\\dfrac{20\\times30}{10}=60\\ \\Omega\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q011",
+      "correctIndex": 3,
+      "explanation": "\\(s_n=u+\\tfrac a2(2n-1)=2+2\\times9=20\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q015",
+      "correctIndex": 1,
+      "explanation": "\\(a=F/m=3\\ \\text{m/s}^2\\), so \\(v=at=3\\times5=15\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p17-q020",
+      "correctIndex": 0,
+      "explanation": "Resistance \\(R=V^2/P\\) is larger for the \\(60\\ \\text{W}\\) bulb. In series the current is common, so power \\(I^2R\\) is larger in the higher-resistance \\(60\\ \\text{W}\\) bulb."
+    },
+    {
+      "questionId": "rf-physics-p02-q015",
+      "correctIndex": 2,
+      "explanation": "Height \\(=\\tfrac12(10)(16)=80\\ \\text{m}\\). Distance in the first \\(3\\ \\text{s}\\) \\(=\\tfrac12(10)(9)=45\\ \\text{m}\\). Last second: \\(80-45=35\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q020",
+      "correctIndex": 1,
+      "explanation": "Friction provides the centripetal force: \\(\\mu mg=\\dfrac{mv^2}{r}\\Rightarrow\\mu=\\dfrac{v^2}{rg}=\\dfrac{100}{500}=0.2\\)."
+    },
+    {
+      "questionId": "rf-physics-p04-q019",
+      "correctIndex": 0,
+      "explanation": "\\(mg-N=ma\\Rightarrow600-480=60a\\Rightarrow a=2\\ \\text{m/s}^2\\) directed downward."
+    },
+    {
+      "questionId": "rf-physics-p17-q017",
+      "correctIndex": 3,
+      "explanation": "\\(E=1(2+r)\\) and \\(E=0.5(5+r)\\). Equating: \\(2+r=2.5+0.5r\\Rightarrow r=1\\ \\Omega\\) (and \\(E=3\\ \\text{V}\\))."
+    },
+    {
+      "questionId": "rf-physics-p17-q018",
+      "correctIndex": 2,
+      "explanation": "Maximum power is delivered when \\(R=r=2\\ \\Omega\\): \\(I=\\dfrac{10}{4}=2.5\\ \\text{A}\\), \\(P=I^2R=6.25\\times2=12.5\\ \\text{W}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q014",
+      "correctIndex": 2,
+      "explanation": "\\(v=\\dfrac{dx}{dt}=6t-2\\). At \\(t=2\\ \\text{s}\\): \\(v=10\\ \\text{m/s}\\)."
+    },
+    {
+      "questionId": "rf-physics-p02-q013",
+      "correctIndex": 0,
+      "explanation": "Area under the graph: triangle \\(\\tfrac12(5)(10)=25\\ \\text{m}\\) plus rectangle \\(10\\times5=50\\ \\text{m}\\), total \\(75\\ \\text{m}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q014",
+      "correctIndex": 1,
+      "explanation": "\\(\\dfrac{16}{18}\\times100=88.9\\%\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q015",
+      "correctIndex": 3,
+      "explanation": "\\(n=18/180=0.1\\) mol; mass of solvent \\(=0.5\\ \\text{kg}\\); molality \\(=0.1/0.5=0.2\\ \\text{mol kg}^{-1}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q011",
+      "correctIndex": 0,
+      "explanation": "\\(Z=17\\): \\(1s^22s^22p^63s^23p^5\\). The outer shell is \\(n=3\\) (period 3) with \\(7\\) valence electrons (group \\(17\\))."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q012",
+      "correctIndex": 2,
+      "explanation": "\\(n(\\text{Mg})=2.4/24=0.1\\) mol gives \\(0.1\\) mol \\(\\text{H}_2\\), i.e. \\(0.1\\times22.4=2.24\\ \\text{L}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q012",
+      "correctIndex": 2,
+      "explanation": "Radial nodes \\(=n-l-1=3-1-1=1\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q016",
+      "correctIndex": 0,
+      "explanation": "After losing one electron, \\(\\text{Na}^+\\) has a stable neon configuration, so removing a second electron is extremely difficult."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q013",
+      "correctIndex": 3,
+      "explanation": "\\(M_1V_1=M_2V_2\\Rightarrow M_2=\\dfrac{2\\times100}{500}=0.4\\ \\text{M}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q017",
+      "correctIndex": 3,
+      "explanation": "\\([\\text{Cl}^-]\\approx0.1\\ \\text{M}\\), so \\(s=\\dfrac{K_{sp}}{[\\text{Cl}^-]}=\\dfrac{1.8\\times10^{-10}}{0.1}=1.8\\times10^{-9}\\ \\text{M}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q014",
+      "correctIndex": 0,
+      "explanation": "By Hund\\'s rule the three \\(2p\\) electrons occupy separate orbitals with parallel spins, giving \\(3\\) unpaired electrons."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q019",
+      "correctIndex": 3,
+      "explanation": "The sixth period fills \\(6s\\), \\(4f\\), \\(5d\\) and \\(6p\\): \\(2+14+10+6=32\\) elements, including the lanthanoids."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q018",
+      "correctIndex": 0,
+      "explanation": "NaOH converts \\(0.01\\) mol acid into acetate: acid \\(=0.09\\), salt \\(=0.11\\). \\(\\text{pH}=4.76+\\log\\dfrac{0.11}{0.09}=4.76+0.09=4.85\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q020",
+      "correctIndex": 0,
+      "explanation": "\\(n(\\text{KClO}_3)=0.1\\) mol gives \\(\\tfrac32\\times0.1=0.15\\) mol \\(\\text{O}_2=0.15\\times32=4.8\\ \\text{g}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q011",
+      "correctIndex": 0,
+      "explanation": "\\([\\text{H}^+]=\\sqrt{K_aC}=\\sqrt{10^{-5}\\times0.1}=10^{-3}\\ \\text{M}\\), so \\(\\text{pH}=3\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q015",
+      "correctIndex": 2,
+      "explanation": "The fourth period begins with K (\\(19\\)); the group \\(2\\) element of that period is Ca, \\(Z=20\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q020",
+      "correctIndex": 0,
+      "explanation": "All have \\(18\\) electrons. The larger the nuclear charge, the smaller the radius: \\(\\text{Ca}^{2+}\\) (\\(Z=20\\)) is smallest."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q014",
+      "correctIndex": 3,
+      "explanation": "For a \\(1:1\\) salt \\(K_{sp}=s^2\\Rightarrow s=\\sqrt{1.8\\times10^{-10}}=1.34\\times10^{-5}\\ \\text{M}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q012",
+      "correctIndex": 3,
+      "explanation": "B (\\(2p^1\\)) has a lower ionisation enthalpy than Be (\\(2s^2\\)) because a \\(2p\\) electron is easier to remove than a \\(2s\\) electron."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q018",
+      "correctIndex": 3,
+      "explanation": "\\(\\lambda=\\dfrac{12.27}{\\sqrt{150}}=\\dfrac{12.27}{12.25}\\approx1.0\\ \\text{\\AA}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q019",
+      "correctIndex": 2,
+      "explanation": "\\(40\\ \\text{g}\\) \\(\\text{NaOH}=1\\) mol, which needs \\(0.5\\) mol \\(\\text{H}_2\\text{SO}_4=0.5\\times98=49\\ \\text{g}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q019",
+      "correctIndex": 2,
+      "explanation": "If \\(Q<K\\), products must increase until \\(Q=K\\), so the net reaction goes forward."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q011",
+      "correctIndex": 1,
+      "explanation": "\\(\\lambda=\\dfrac h{mv}\\), so \\(\\lambda\\propto1/v\\); doubling \\(v\\) halves \\(\\lambda\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q017",
+      "correctIndex": 0,
+      "explanation": "Empirical mass \\(=14\\). \\(84/14=6\\), so the molecular formula is \\(6\\times\\text{CH}_2=\\text{C}_6\\text{H}_{12}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q016",
+      "correctIndex": 1,
+      "explanation": "\\(2\\) mol \\(\\text{H}_2\\) needs only \\(1\\) mol \\(\\text{O}_2\\), so \\(\\text{H}_2\\) is limiting and gives \\(2\\) mol \\(\\text{H}_2\\text{O}=36\\ \\text{g}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q014",
+      "correctIndex": 2,
+      "explanation": "Ionic size increases down the group as more shells are added, so \\(\\text{Li}^+\\) is the smallest."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q011",
+      "correctIndex": 0,
+      "explanation": "\\(\\text{C}+\\text{O}_2\\rightarrow\\text{CO}_2\\): \\(1\\) mol C (\\(12\\ \\text{g}\\)) gives \\(1\\) mol \\(\\text{CO}_2\\) (\\(44\\ \\text{g}\\))."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q016",
+      "correctIndex": 2,
+      "explanation": "The number of orbitals in shell \\(n\\) is \\(n^2=16\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q012",
+      "correctIndex": 3,
+      "explanation": "The conjugate base is formed by loss of one proton: \\(\\text{H}_2\\text{SO}_4\\rightarrow\\text{HSO}_4^-+\\text{H}^+\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q015",
+      "correctIndex": 2,
+      "explanation": "Moles: \\(\\text{H}^+=0.01\\), \\(\\text{OH}^-=0.02\\). Excess \\(\\text{OH}^-=0.01\\) mol in \\(0.2\\ \\text{L}\\) \\(=0.05\\ \\text{M}\\). \\(\\text{pOH}=1.30\\), \\(\\text{pH}=12.70\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q019",
+      "correctIndex": 2,
+      "explanation": "\\(E_2=-13.6\\times\\dfrac{4}{4}=-13.6\\ \\text{eV}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q013",
+      "correctIndex": 1,
+      "explanation": "Henderson–Hasselbalch: \\(\\text{pH}=\\text{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}=4.76+\\log1=4.76\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q020",
+      "correctIndex": 0,
+      "explanation": "For a given \\(n\\), \\(l\\) can only be \\(0,1,\\dots,n-1\\). For \\(n=3\\), \\(l=3\\) is not allowed."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q018",
+      "correctIndex": 3,
+      "explanation": "The fourth period (K to Kr) fills \\(4s\\), \\(3d\\) and \\(4p\\): \\(2+10+6=18\\) elements."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q017",
+      "correctIndex": 2,
+      "explanation": "Mn is \\([\\text{Ar}]3d^54s^2\\). \\(\\text{Mn}^{2+}\\) loses the \\(4s^2\\) electrons, leaving \\(3d^5\\), with \\(5\\) unpaired electrons."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q013",
+      "correctIndex": 3,
+      "explanation": "Heisenberg\\'s principle: \\(\\Delta x\\cdot\\Delta p\\ge\\dfrac{h}{4\\pi}\\); position and momentum cannot both be known exactly at the same time."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q016",
+      "correctIndex": 1,
+      "explanation": "At equilibrium \\([\\text{PCl}_5]=0.6\\), \\([\\text{PCl}_3]=[\\text{Cl}_2]=0.4\\). \\(K_c=\\dfrac{0.4\\times0.4}{0.6}=0.267\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c07-q020",
+      "correctIndex": 0,
+      "explanation": "At such dilution the water ionisation (\\(10^{-7}\\ \\text{M}\\)) cannot be ignored. Solving \\([\\text{H}^+]=10^{-8}+\\dfrac{K_w}{[\\text{H}^+]}\\) gives \\([\\text{H}^+]\\approx1.05\\times10^{-7}\\ \\text{M}\\), so \\(\\text{pH}\\approx6.98\\); an acid can never give a pH above 7."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q018",
+      "correctIndex": 3,
+      "explanation": "Mass of C \\(=1.76\\times\\dfrac{12}{44}=0.48\\ \\text{g}\\). Percentage \\(=\\dfrac{0.48}{0.56}\\times100=85.7\\%\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q015",
+      "correctIndex": 3,
+      "explanation": "\\(\\dfrac1\\lambda=R\\left(\\dfrac1{2^2}-\\dfrac1{3^2}\\right)=1.097\\times10^7\\times\\dfrac5{36}\\Rightarrow\\lambda\\approx656\\ \\text{nm}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q017",
+      "correctIndex": 2,
+      "explanation": "In a period the radius decreases left to right: N > O > F, i.e. increasing order is F < O < N."
+    },
+    {
+      "questionId": "rf-chemistry-c02-q013",
+      "correctIndex": 1,
+      "explanation": "\\(\\text{Al}_2\\text{O}_3\\) reacts with both acids and bases. \\(\\text{Na}_2\\text{O}\\) is basic; \\(\\text{SO}_3\\) and \\(\\text{CO}_2\\) are acidic."
+    }
+  ]
+}

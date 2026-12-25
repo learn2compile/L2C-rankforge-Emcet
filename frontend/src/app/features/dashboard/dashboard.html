@@ -1,104 +1,72 @@
 <div class="rf-app">
   <main class="main-area">
     <div class="dashboard-content">
-      @if (isPreview) {
-        <app-notice class="preview-banner" variant="info" title="Preview data">The numbers on this dashboard are samples until the dashboard API is connected. Your real progress is on <a routerLink="/learn/study-plan">Study plan</a> and <a routerLink="/learn/subjects">Subjects</a>.</app-notice>
-      }
+      @switch (status()) {
+        @case ('error') {
+          <app-error-state title="We couldn't load your dashboard" [message]="error()" (retry)="reload()" />
+        }
+        @case ('ready') {
+          @if (data(); as d) {
       <section class="welcome-row">
         <div>
           <div class="eyebrow">{{ today.toUpperCase() }} <span class="eyebrow-dot"></span> YOUR LEARNING JOURNEY</div>
-          <h1>{{ greeting }}, {{ firstName }} <span class="wave">✦</span></h1>
-          <p class="welcome-subtitle">Every question you solve takes you one step closer to your goal.</p>
+          <h1>{{ greeting }}, {{ firstName }}</h1>
+          <p class="welcome-subtitle">{{ d.stats.questionsAnswered === 0 ? 'Start with one short session today. Your progress will build up here.' : 'Every question you solve takes you one step closer to your goal.' }}</p>
         </div>
         <div class="welcome-level">
           <div class="level-medal">✦</div>
-          <div><small>YOUR CURRENT RANK</small><strong>Level {{ level() }} Explorer</strong></div>
+          <div><small>YOUR LEVEL</small><strong>Level {{ d.xp.level }}</strong></div>
         </div>
       </section>
 
       <section class="hero-card">
         <div class="hero-orbit orbit-one"></div>
         <div class="hero-orbit orbit-two"></div>
-        <div class="hero-spark spark-one">✦</div>
-        <div class="hero-spark spark-two">✧</div>
         <div class="hero-copy">
-          <div class="hero-kicker"><span class="pulse-dot"></span> YOUR NEXT BIG MILESTONE</div>
-          <h2>Small steps.<br><span>Big rank energy.</span></h2>
-          <p>Build your streak, finish today's missions and keep moving through your EAPCET learning path.</p>
-          <a class="primary-button" routerLink="/learn/study-plan">Explore today's plan <span>→</span></a>
-        </div>
-        <div class="hero-game-art" aria-hidden="true">
-          <div class="planet planet-back"></div>
-          <div class="game-tile tile-one">✦</div>
-          <div class="game-tile tile-two">✓</div>
-          <div class="game-tile tile-three">⚡</div>
-          <div class="hero-trophy">🏆</div>
-          <div class="floating-xp">+XP</div>
-          <div class="hero-art-label"><span>MISSION MODE</span><strong>ON</strong></div>
+          <div class="hero-kicker"><span class="pulse-dot"></span> YOUR NEXT STEP</div>
+          <h2>{{ d.nextAction.label }}</h2>
+          <p>{{ d.missions.pending > 0 ? d.missions.pending + ' of ' + d.missions.items.length + ' missions are still open today.' : 'Today\'s missions are done. Keep your streak going.' }}</p>
+          <a class="primary-button" [routerLink]="d.nextAction.route">Go <span>→</span></a>
         </div>
       </section>
 
       <section class="countdown-strip">
         <div class="countdown-icon">🚀</div>
         <div class="countdown-copy">
-          <strong>{{ examName() }} {{ targetYear }} preparation</strong>
-          <small>{{ examDateAvailable ? 'Your exam countdown is active.' : 'Your preparation journey is underway. Exam date will appear when officially confirmed.' }}</small>
+          <strong>{{ examName() }} {{ d.targetYear }} preparation</strong>
+          <small>The exam countdown will appear when the official date is confirmed.</small>
         </div>
-        <div class="countdown-status">
-          @if (examDateAvailable && daysRemaining !== null) {
-            <strong>{{ daysRemaining }}</strong><small>days left</small>
-          } @else {
-            <strong>2027</strong><small>target year</small>
-          }
-        </div>
+        <div class="countdown-status"><strong>{{ d.targetYear }}</strong><small>target year</small></div>
       </section>
 
       <section class="player-grid" aria-label="Your learning stats">
         <article class="player-card xp-card">
-          <div class="player-card-top">
-            <div class="stat-icon xp-icon">⚡</div>
-            <span class="stat-label">TOTAL EXPERIENCE</span>
-            <span class="card-decoration">✦</span>
-          </div>
-          <div class="stat-number">{{ xp() }} <small>XP</small></div>
-          <div class="xp-progress-copy"><span>Level {{ level() }}</span><span>{{ xpInCurrentLevel() }} / {{ xpPerLevel }} XP</span></div>
+          <div class="player-card-top"><div class="stat-icon xp-icon">⚡</div><span class="stat-label">TOTAL EXPERIENCE</span></div>
+          <div class="stat-number">{{ d.xp.total }} <small>XP</small></div>
+          <div class="xp-progress-copy"><span>Level {{ d.xp.level }}</span><span>{{ d.xp.xpIntoLevel }} / {{ d.xp.xpPerLevel }} XP</span></div>
           <div class="xp-track"><i [style.width.%]="levelProgress()"></i></div>
-          <small class="stat-footnote">{{ xpPerLevel - xpInCurrentLevel() }} XP to your next level</small>
+          <small class="stat-footnote">{{ d.xp.xpToNextLevel }} XP to your next level</small>
         </article>
 
         <article class="player-card streak-card">
-          <div class="player-card-top">
-            <div class="stat-icon streak-icon">🔥</div>
-            <span class="stat-label">CURRENT STREAK</span>
-            <span class="card-decoration">✧</span>
+          <div class="player-card-top"><div class="stat-icon streak-icon">🔥</div><span class="stat-label">CURRENT STREAK</span></div>
+          <div class="stat-number">{{ d.streak }} <small>{{ d.streak === 1 ? 'day' : 'days' }}</small></div>
+          <div class="streak-dots" [attr.aria-label]="'Days studied this week'">
+            @for (day of d.week; track day.iso) { <i [class.done]="day.completed">{{ day.name.charAt(0) }}</i> }
           </div>
-          <div class="stat-number">{{ streak() }} <small>days</small></div>
-          <div class="streak-dots" aria-label="Five day streak">
-            <i class="done">M</i><i class="done">T</i><i class="done">W</i><i class="done">T</i><i class="done">F</i><i>S</i><i>S</i>
-          </div>
-          <small class="stat-footnote">A little learning every day adds up.</small>
+          <small class="stat-footnote">{{ d.streak === 0 ? 'Study today to start a streak.' : 'A little learning every day adds up.' }}</small>
         </article>
 
         <article class="player-card questions-card">
-          <div class="player-card-top">
-            <div class="stat-icon question-icon">◎</div>
-            <span class="stat-label">QUESTIONS PRACTICED</span>
-            <span class="card-decoration">↗</span>
-          </div>
-          <div class="stat-number">{{ totalQuestions }} <small>solved</small></div>
-          <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <small class="stat-footnote">Across Mathematics, Physics & Chemistry</small>
+          <div class="player-card-top"><div class="stat-icon question-icon">◎</div><span class="stat-label">QUESTIONS PRACTICED</span></div>
+          <div class="stat-number">{{ d.stats.questionsAnswered }} <small>answered</small></div>
+          <small class="stat-footnote">{{ d.stats.accuracyPercent === null ? 'Accuracy shows after ' + d.stats.accuracyNeedsAnswers + ' answers.' : d.stats.accuracyPercent + '% accuracy overall' }}</small>
         </article>
 
         <article class="player-card focus-card">
-          <div class="player-card-top">
-            <div class="stat-icon focus-icon">◷</div>
-            <span class="stat-label">FOCUS THIS WEEK</span>
-            <span class="card-decoration">✦</span>
-          </div>
-          <div class="stat-number">{{ (focusMinutes / 60).toFixed(1) }} <small>hrs</small></div>
-          <div class="focus-caption"><span class="focus-dot"></span> You're investing in your future</div>
-          <small class="stat-footnote">{{ topicsCompleted }} topics explored so far</small>
+          <div class="player-card-top"><div class="stat-icon focus-icon">◷</div><span class="stat-label">FOCUS THIS WEEK</span></div>
+          <div class="stat-number">{{ focusHours() }} <small>hrs</small></div>
+          <small class="stat-footnote">{{ d.stats.topicsCompleted }} of {{ d.stats.topicsTotal }} topics completed</small>
         </article>
       </section>
 
@@ -107,39 +75,27 @@
           <div class="section-heading">
             <div>
               <div class="eyebrow">YOUR DAILY QUESTS</div>
-              <h2>Today's missions <span class="heading-spark">✦</span></h2>
-              <p>Complete missions to collect XP and level up.</p>
+              <h2>Today's missions</h2>
+              <p>Complete missions in your study plan to collect XP.</p>
             </div>
-            <div class="mission-count">{{ completedMissions() }}<span>/{{ missions().length }}</span></div>
+            <div class="mission-count">{{ d.missions.completed }}<span>/{{ d.missions.items.length }}</span></div>
           </div>
-
           <div class="mission-progress-line">
-            <div><strong>Daily progress</strong><span>{{ completedMissions() }} of {{ missions().length }} completed</span></div>
+            <div><strong>Daily progress</strong><span>{{ d.missions.completed }} of {{ d.missions.items.length }} completed</span></div>
             <div class="mission-track"><i [style.width.%]="missionProgress()"></i></div>
           </div>
-
           <div class="mission-list">
-            @for (mission of missions(); track mission.id) {
-              <article class="mission-item" [class.mission-done]="mission.status === 'completed'">
-                <div class="mission-symbol" [class.math-symbol]="mission.subject === 'Mathematics'" [class.physics-symbol]="mission.subject === 'Physics'" [class.chem-symbol]="mission.subject === 'Chemistry'">{{ mission.icon }}</div>
+            @for (mission of d.missions.items; track mission.id) {
+              <article class="mission-item" [class.mission-done]="mission.completed">
+                <div class="mission-symbol" [class.math-symbol]="mission.subjectCode === 'math'" [class.physics-symbol]="mission.subjectCode === 'physics'" [class.chem-symbol]="mission.subjectCode === 'chemistry'">{{ icon(mission.subjectCode) }}</div>
                 <div class="mission-details">
-                  <div class="mission-title-row">
-                    <strong>{{ mission.title }}</strong>
-                    @if (mission.status === 'completed') {
-                      <span class="done-tag">DONE ✓</span>
-                    }
-                  </div>
+                  <div class="mission-title-row"><strong>{{ mission.title }}</strong>@if (mission.completed) { <span class="done-tag">DONE ✓</span> }</div>
                   <p>{{ mission.description }}</p>
-                  <div class="mission-meta"><span>{{ mission.subject }}</span><i></i><span>{{ mission.duration }}</span></div>
+                  <div class="mission-meta"><span>{{ mission.subject }}</span><i></i><span>{{ mission.duration }} min</span></div>
                 </div>
                 <div class="mission-action">
-                  @if (mission.status === 'completed') {
-                    <span class="earned-xp">+{{ mission.xp }} XP</span>
-                    <span class="completed-check">✓</span>
-                  } @else {
-                    <span class="mission-reward">⚡ {{ mission.xp }} XP</span>
-                    <button type="button" class="mission-button" (click)="completeMission(mission.id)">Claim mission</button>
-                  }
+                  @if (mission.completed) { <span class="earned-xp">+{{ mission.xp }} XP</span><span class="completed-check">✓</span> }
+                  @else { <span class="mission-reward">⚡ {{ mission.xp }} XP</span><a class="mission-button" routerLink="/learn/study-plan">Open</a> }
                 </div>
               </article>
             }
@@ -149,39 +105,29 @@
 
         <section class="panel level-panel">
           <div class="section-heading compact-heading">
-            <div><div class="eyebrow">PLAYER PROGRESS</div><h2>Your level journey</h2></div>
-            <span class="level-chip">LV {{ level() }}</span>
+            <div><div class="eyebrow">PLAYER PROGRESS</div><h2>Your level</h2></div>
+            <span class="level-chip">LV {{ d.xp.level }}</span>
           </div>
-          <div class="level-art">
-            <div class="level-glow"></div>
-            <div class="level-star">✦</div>
-            <div class="level-number">{{ level() }}</div>
-            <div class="level-ribbon">EXPLORER</div>
-          </div>
-          <div class="level-progress-copy"><strong>You're getting stronger!</strong><span>{{ xpInCurrentLevel() }} / {{ xpPerLevel }} XP</span></div>
+          <div class="level-progress-copy"><strong>{{ d.xp.xpToNextLevel }} XP to level {{ d.xp.level + 1 }}</strong><span>{{ d.xp.xpIntoLevel }} / {{ d.xp.xpPerLevel }} XP</span></div>
           <div class="xp-track level-track"><i [style.width.%]="levelProgress()"></i></div>
-          <p class="level-description">Earn XP by practising, revising and completing your daily missions. Your next level is waiting.</p>
-          <div class="next-level-row"><span>Next reward</span><strong>🌟 Rising Scholar</strong></div>
+          <p class="level-description">XP is awarded by the server when you finish missions and practice sessions.</p>
         </section>
       </div>
 
       <section class="panel subjects-panel">
         <div class="section-heading">
-          <div><div class="eyebrow">CHOOSE YOUR LEARNING WORLD</div><h2>Explore your subjects</h2><p>Every topic mastered is another step forward.</p></div>
+          <div><div class="eyebrow">YOUR SUBJECTS</div><h2>Explore your subjects</h2><p>Every topic completed moves your progress forward.</p></div>
           <a class="text-link desktop-link" routerLink="/learn/subjects">All subjects <span>→</span></a>
         </div>
         <div class="subject-worlds">
-          @for (subject of subjects; track subject.name) {
-            <a class="subject-world" [class.world-math]="subject.tone === 'math'" [class.world-physics]="subject.tone === 'physics'" [class.world-chemistry]="subject.tone === 'chemistry'" [routerLink]="subject.route">
-              <div class="world-top">
-                <div class="world-icon">{{ subject.short }}</div>
-                <span class="world-arrow">↗</span>
-              </div>
+          @for (subject of d.subjects; track subject.code) {
+            <a class="subject-world" [class.world-math]="subject.code === 'math'" [class.world-physics]="subject.code === 'physics'" [class.world-chemistry]="subject.code === 'chemistry'" [routerLink]="['/learn/subjects', subject.code]">
+              <div class="world-top"><div class="world-icon">{{ subject.name.charAt(0) }}</div><span class="world-arrow">↗</span></div>
               <h3>{{ subject.name }}</h3>
-              <p>{{ subject.topicsDone }} of {{ subject.topicsTotal }} topics completed</p>
-              <div class="world-progress"><i [style.width.%]="subject.progress"></i></div>
-              <div class="world-bottom"><strong>{{ subject.progress }}% explored</strong><span>{{ subject.accuracy }}% accuracy</span></div>
-              <div class="world-next"><small>NEXT UP</small><strong>{{ subject.next }}</strong></div>
+              <p>{{ subject.topicsCompleted }} of {{ subject.topicsTotal }} topics completed</p>
+              <div class="world-progress"><i [style.width.%]="subject.progressPercent"></i></div>
+              <div class="world-bottom"><strong>{{ subject.progressPercent }}% completed</strong><span>{{ subject.accuracyPercent === null ? 'Accuracy: not enough practice yet' : subject.accuracyPercent + '% accuracy' }}</span></div>
+              @if (subject.nextTopic) { <div class="world-next"><small>NEXT UP</small><strong>{{ subject.nextTopic.name }}</strong></div> }
             </a>
           }
         </div>
@@ -189,95 +135,85 @@
 
       <div class="main-grid lower-grid">
         <section class="panel continue-panel">
-          <div class="section-heading">
-            <div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Continue your journey</h2></div>
-            <span class="continue-badge">READY</span>
-          </div>
-          <div class="continue-card">
-            <div class="continue-art">📘<span>✦</span></div>
-            <div class="continue-info">
-              <small>MATHEMATICS · ALGEBRA</small>
-              <strong>Quadratic equations</strong>
-              <p>Continue strengthening your fundamentals.</p>
-              <a routerLink="/practice" class="small-primary-button">Continue learning <span>→</span></a>
+          <div class="section-heading"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Continue your journey</h2></div></div>
+          @if (d.continueLearning; as c) {
+            <div class="continue-card">
+              <div class="continue-art">📘</div>
+              <div class="continue-info">
+                <small>{{ c.subjectName.toUpperCase() }}@if (c.chapter) { · {{ c.chapter.toUpperCase() }} }</small>
+                <strong>{{ c.name }}</strong>
+                <p>You started this topic. Pick it up again.</p>
+                <a [routerLink]="['/learn/topics', c.id]" class="small-primary-button">Continue learning <span>→</span></a>
+              </div>
             </div>
-          </div>
+          } @else {
+            <div class="performance-empty">
+              <strong>Nothing in progress yet.</strong>
+              <p>Open a topic and mark it as started. It will show up here.</p>
+              <a routerLink="/learn/subjects" class="small-primary-button">Browse subjects <span>→</span></a>
+            </div>
+          }
         </section>
 
         <section class="panel recommendation-panel">
-          <div class="section-heading">
-            <div><div class="eyebrow">YOUR NEXT POWER MOVE</div><h2>Recommended practice</h2></div>
-            <span class="recommendation-flare">✧</span>
-          </div>
-          <div class="recommendation-content">
-            <div class="recommendation-icon">🎯</div>
-            <div class="recommendation-copy">
-              <span class="recommendation-tag">SUGGESTED FOR YOU</span>
-              <strong>Strengthen Laws of Motion</strong>
-              <p>Practise core Physics concepts with a focused question set.</p>
-              <div class="recommendation-meta"><span>10 questions</span><i></i><span>~15 minutes</span></div>
+          <div class="section-heading"><div><div class="eyebrow">YOUR NEXT POWER MOVE</div><h2>Recommended practice</h2></div></div>
+          @if (d.recommendation; as r) {
+            <div class="recommendation-content">
+              <div class="recommendation-icon">🎯</div>
+              <div class="recommendation-copy">
+                <span class="recommendation-tag">BASED ON YOUR PRACTICE</span>
+                <strong>Strengthen {{ r.subjectName }}</strong>
+                <p>{{ r.reason }}</p>
+                <div class="recommendation-meta"><span>{{ r.questions }} questions</span></div>
+              </div>
             </div>
-          </div>
-          <a routerLink="/practice" class="recommendation-button">Start practice <span>→</span></a>
+            <a routerLink="/practice" class="recommendation-button">Start practice <span>→</span></a>
+          } @else {
+            <div class="performance-empty">
+              <strong>No recommendation yet.</strong>
+              <p>Answer at least {{ d.stats.accuracyNeedsAnswers }} practice questions in a subject and we will point you to where to improve.</p>
+              <a routerLink="/practice" class="small-primary-button">Start practice <span>→</span></a>
+            </div>
+          }
         </section>
       </div>
 
       <div class="main-grid lower-grid">
         <section class="panel performance-panel">
-          <div class="section-heading">
-            <div><div class="eyebrow">YOUR TEST JOURNEY</div><h2>Mock test performance</h2><p>Your latest assessment snapshot.</p></div>
-            <a routerLink="/analytics" class="text-link desktop-link">Analytics <span>→</span></a>
-          </div>
-          <div class="performance-empty">
-            <div class="empty-trophy">🏆</div>
-            <strong>Your next personal best starts here.</strong>
-            <p>Take a mock test to see your score, accuracy and subject-wise performance here.</p>
-            <a routerLink="/mock-tests" class="small-primary-button">Explore mock tests <span>→</span></a>
-          </div>
+          <div class="section-heading"><div><div class="eyebrow">YOUR TEST JOURNEY</div><h2>Practice and mock tests</h2></div></div>
+          @if (d.lastPractice; as p) {
+            <div class="performance-empty">
+              <strong>Last practice: {{ p.correct }} of {{ p.total }} correct ({{ p.scorePercent }}%)</strong>
+              <a [routerLink]="['/practice/sessions', p.attemptId]" class="small-primary-button">Review answers <span>→</span></a>
+            </div>
+          } @else {
+            <div class="performance-empty"><strong>No practice yet.</strong><p>Finish a practice set to see your result here.</p></div>
+          }
+          <p class="level-description">Mock tests are not open yet. Your mock scores will appear here once they are.</p>
         </section>
 
         <section class="panel achievements-panel">
-          <div class="section-heading">
-            <div><div class="eyebrow">MILESTONES</div><h2>Achievement shelf</h2></div>
-            <a routerLink="/analytics" class="text-link desktop-link">View all <span>→</span></a>
-          </div>
-          <div class="achievement-row">
-            <div class="achievement-medal medal-orange">🔥</div>
-            <div><strong>On a roll</strong><small>Build a 5-day study streak</small></div>
-            <span class="achievement-state">UNLOCKED</span>
-          </div>
-          <div class="achievement-row locked-achievement">
-            <div class="achievement-medal medal-purple">🎯</div>
-            <div><strong>Sharpshooter</strong><small>Reach 80% practice accuracy</small></div>
-            <span class="lock-state">🔒</span>
-          </div>
-          <div class="achievement-row locked-achievement">
-            <div class="achievement-medal medal-blue">📚</div>
-            <div><strong>Knowledge seeker</strong><small>Complete 20 syllabus topics</small></div>
-            <span class="lock-state">🔒</span>
-          </div>
+          <div class="section-heading"><div><div class="eyebrow">MILESTONES</div><h2>Your progress goals</h2></div></div>
+          @for (m of d.milestones; track m.code) {
+            <div class="achievement-row" [class.locked-achievement]="!m.reached">
+              <div><strong>{{ m.title }}</strong><small>{{ m.description }}</small>
+                <div class="xp-track"><i [style.width.%]="pct(m.current, m.target)"></i></div></div>
+              <span [class]="m.reached ? 'achievement-state' : 'lock-state'">{{ m.reached ? 'REACHED' : m.current + '/' + m.target }}</span>
+            </div>
+          }
         </section>
       </div>
 
-      <section class="bottom-cta">
-        <div class="bottom-cta-icon">⚡</div>
-        <div><strong>Ready for another round?</strong><p>Your future rank is built one focused session at a time.</p></div>
-        <a routerLink="/practice">Enter practice arena <span>→</span></a>
-      </section>
-
       <footer class="dashboard-footer">
-        <span>© RankForge {{ targetYear }}</span>
-        <span>Learn smart. Stay consistent. Forge your rank.</span>
+        <span>© RankForge {{ d.targetYear }}</span>
         <a routerLink="/help">Need help?</a>
       </footer>
+          }
+        }
+        @default {
+          <app-loading-state label="Loading your dashboard" [count]="4" />
+        }
+      }
     </div>
   </main>
-
-  @if (showReward()) {
-    <div class="reward-toast" role="status" aria-live="polite">
-      <span class="reward-toast-icon">🎉</span>
-      <div><strong>{{ rewardMessage() }}</strong><small>You're one step closer to your next level.</small></div>
-      <span class="reward-spark">✦</span>
-    </div>
-  }
 </div>

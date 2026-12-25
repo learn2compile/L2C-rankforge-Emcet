@@ -1,0 +1,439 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "PHYSICS",
+  "chapter": {
+    "id": "P17",
+    "name": "Current Electricity"
+  },
+  "questions": [
+    {
+      "id": "rf-physics-p17-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Ohm's law",
+      "text": "A current of \\(2\\ \\text{A}\\) flows through a \\(5\\ \\Omega\\) resistor. The potential difference across it is",
+      "options": [
+        "\\(10\\ \\text{V}\\)",
+        "\\(2.5\\ \\text{V}\\)",
+        "\\(7\\ \\text{V}\\)",
+        "\\(0.4\\ \\text{V}\\)"
+      ],
+      "topic": "Ohm's Law and Resistance",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Unit of resistance",
+      "text": "The SI unit of electrical resistance is",
+      "options": [
+        "ampere",
+        "ohm",
+        "volt",
+        "siemens"
+      ],
+      "topic": "Ohm's Law and Resistance",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "units"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Resistors in series",
+      "text": "Two resistors of \\(4\\ \\Omega\\) each are connected in series. Their equivalent resistance is",
+      "options": [
+        "\\(8\\ \\Omega\\)",
+        "\\(2\\ \\Omega\\)",
+        "\\(4\\ \\Omega\\)",
+        "\\(16\\ \\Omega\\)"
+      ],
+      "topic": "Series and Parallel Combinations",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Resistors in parallel",
+      "text": "Two resistors of \\(4\\ \\Omega\\) each are connected in parallel. Their equivalent resistance is",
+      "options": [
+        "\\(8\\ \\Omega\\)",
+        "\\(4\\ \\Omega\\)",
+        "\\(1\\ \\Omega\\)",
+        "\\(2\\ \\Omega\\)"
+      ],
+      "topic": "Series and Parallel Combinations",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Current from power rating",
+      "text": "A bulb is rated \\(1100\\ \\text{W}\\), \\(220\\ \\text{V}\\). The current it draws at its rated voltage is",
+      "options": [
+        "\\(0.2\\ \\text{A}\\)",
+        "\\(50\\ \\text{A}\\)",
+        "\\(2.5\\ \\text{A}\\)",
+        "\\(5\\ \\text{A}\\)"
+      ],
+      "topic": "Electrical Power and Heating",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Effect of length on resistance",
+      "text": "The length of a uniform wire is doubled by joining an identical wire end to end. Its resistance becomes",
+      "options": [
+        "half",
+        "twice",
+        "four times",
+        "unchanged"
+      ],
+      "topic": "Ohm's Law and Resistance",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Stretching a wire",
+      "text": "A wire is stretched uniformly to twice its original length (its volume stays constant). Its resistance becomes",
+      "options": [
+        "twice",
+        "half",
+        "four times",
+        "one-fourth"
+      ],
+      "topic": "Ohm's Law and Resistance",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order",
+        "misconception"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Three resistors in parallel",
+      "text": "Resistors of \\(2\\ \\Omega\\), \\(3\\ \\Omega\\) and \\(6\\ \\Omega\\) are connected in parallel. The equivalent resistance is",
+      "options": [
+        "\\(1\\ \\Omega\\)",
+        "\\(11\\ \\Omega\\)",
+        "\\(2\\ \\Omega\\)",
+        "\\(0.5\\ \\Omega\\)"
+      ],
+      "topic": "Series and Parallel Combinations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Current with internal resistance",
+      "text": "A cell of emf \\(12\\ \\text{V}\\) and internal resistance \\(1\\ \\Omega\\) is connected to a \\(5\\ \\Omega\\) resistor. The current is",
+      "options": [
+        "\\(2\\ \\text{A}\\)",
+        "\\(2.4\\ \\text{A}\\)",
+        "\\(12\\ \\text{A}\\)",
+        "\\(3\\ \\text{A}\\)"
+      ],
+      "topic": "EMF, Internal Resistance and Kirchhoff's Rules",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Terminal voltage",
+      "text": "For the same circuit (emf \\(12\\ \\text{V}\\), \\(r=1\\ \\Omega\\), external \\(R=5\\ \\Omega\\)), the terminal voltage of the cell is",
+      "options": [
+        "\\(12\\ \\text{V}\\)",
+        "\\(2\\ \\text{V}\\)",
+        "\\(11\\ \\text{V}\\)",
+        "\\(10\\ \\text{V}\\)"
+      ],
+      "topic": "EMF, Internal Resistance and Kirchhoff's Rules",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Heat produced by a current",
+      "text": "A current of \\(4\\ \\text{A}\\) flows through a \\(5\\ \\Omega\\) resistor for \\(10\\ \\text{s}\\). The heat produced is",
+      "options": [
+        "\\(200\\ \\text{J}\\)",
+        "\\(80\\ \\text{J}\\)",
+        "\\(2000\\ \\text{J}\\)",
+        "\\(800\\ \\text{J}\\)"
+      ],
+      "topic": "Electrical Power and Heating",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Electrical energy in kWh",
+      "text": "A \\(2\\ \\text{kW}\\) heater runs for \\(3\\ \\text{h}\\). The electrical energy consumed is",
+      "options": [
+        "\\(1.5\\ \\text{kWh}\\)",
+        "\\(6\\ \\text{kWh}\\)",
+        "\\(5\\ \\text{kWh}\\)",
+        "\\(0.67\\ \\text{kWh}\\)"
+      ],
+      "topic": "Electrical Power and Heating",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "units",
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Balanced Wheatstone bridge",
+      "text": "In a balanced Wheatstone bridge the arms \\(P=10\\ \\Omega\\), \\(Q=20\\ \\Omega\\) and \\(R=30\\ \\Omega\\) (with \\(P/Q=R/S\\)). The fourth arm \\(S\\) equals",
+      "options": [
+        "\\(15\\ \\Omega\\)",
+        "\\(6\\ \\Omega\\)",
+        "\\(60\\ \\Omega\\)",
+        "\\(40\\ \\Omega\\)"
+      ],
+      "topic": "Series and Parallel Combinations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Temperature dependence of resistance",
+      "text": "On heating, the resistance of a metallic conductor and that of an intrinsic semiconductor, respectively,",
+      "options": [
+        "decreases and increases",
+        "increases in both",
+        "increases and decreases",
+        "decreases in both"
+      ],
+      "topic": "Ohm's Law and Resistance",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Mixed network current",
+      "text": "A \\(6\\ \\Omega\\) and a \\(3\\ \\Omega\\) resistor in parallel are connected in series with a \\(4\\ \\Omega\\) resistor across a \\(12\\ \\text{V}\\) battery of negligible internal resistance. The current drawn from the battery is",
+      "options": [
+        "\\(1\\ \\text{A}\\)",
+        "\\(3\\ \\text{A}\\)",
+        "\\(2\\ \\text{A}\\)",
+        "\\(1.33\\ \\text{A}\\)"
+      ],
+      "topic": "Series and Parallel Combinations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Potentiometer comparison of emfs",
+      "text": "In a potentiometer, cells \\(E_1\\) and \\(E_2\\) balance at \\(60\\ \\text{cm}\\) and \\(40\\ \\text{cm}\\) respectively. The ratio \\(E_1:E_2\\) is",
+      "options": [
+        "\\(2:3\\)",
+        "\\(3:2\\)",
+        "\\(1:1\\)",
+        "\\(9:4\\)"
+      ],
+      "topic": "EMF, Internal Resistance and Kirchhoff's Rules",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Internal resistance from two readings",
+      "text": "A cell sends a current of \\(1\\ \\text{A}\\) through an external resistance of \\(2\\ \\Omega\\) and \\(0.5\\ \\text{A}\\) through \\(5\\ \\Omega\\). The internal resistance of the cell is",
+      "options": [
+        "\\(2\\ \\Omega\\)",
+        "\\(0.5\\ \\Omega\\)",
+        "\\(3\\ \\Omega\\)",
+        "\\(1\\ \\Omega\\)"
+      ],
+      "topic": "EMF, Internal Resistance and Kirchhoff's Rules",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Maximum power transfer",
+      "text": "A cell of emf \\(10\\ \\text{V}\\) and internal resistance \\(2\\ \\Omega\\) supplies a variable load. The maximum power delivered to the load is",
+      "options": [
+        "\\(25\\ \\text{W}\\)",
+        "\\(50\\ \\text{W}\\)",
+        "\\(12.5\\ \\text{W}\\)",
+        "\\(6.25\\ \\text{W}\\)"
+      ],
+      "topic": "Electrical Power and Heating",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Loop with opposing cells",
+      "text": "Two cells of emf \\(10\\ \\text{V}\\) and \\(4\\ \\text{V}\\) (negligible internal resistance) are connected in series with their polarities opposing, along with a total resistance of \\(3\\ \\Omega\\). The current in the circuit is",
+      "options": [
+        "\\(4.67\\ \\text{A}\\)",
+        "\\(2\\ \\text{A}\\)",
+        "\\(3\\ \\text{A}\\)",
+        "\\(1.33\\ \\text{A}\\)"
+      ],
+      "topic": "EMF, Internal Resistance and Kirchhoff's Rules",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p17-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Bulbs in series",
+      "text": "A \\(100\\ \\text{W}\\) and a \\(60\\ \\text{W}\\) bulb, both rated for \\(220\\ \\text{V}\\), are connected in series across a \\(220\\ \\text{V}\\) supply. Which bulb glows brighter?",
+      "options": [
+        "the \\(60\\ \\text{W}\\) bulb",
+        "the \\(100\\ \\text{W}\\) bulb",
+        "both equally",
+        "neither glows"
+      ],
+      "topic": "Electrical Power and Heating",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order",
+        "misconception"
+      ]
+    }
+  ]
+}

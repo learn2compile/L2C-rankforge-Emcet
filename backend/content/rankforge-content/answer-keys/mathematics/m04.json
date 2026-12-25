@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "M04",
+  "answerKeys": [
+    {
+      "questionId": "rf-mathematics-m04-q001",
+      "correctIndex": 1,
+      "explanation": "Since \\(i^4=1\\), \\(i^{25}=(i^4)^6\\cdot i=i\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q002",
+      "correctIndex": 3,
+      "explanation": "The conjugate of \\(a+ib\\) is \\(a-ib\\), so the conjugate of \\(3-4i\\) is \\(3+4i\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q003",
+      "correctIndex": 2,
+      "explanation": "\\(|a+ib|=\\sqrt{a^2+b^2}=\\sqrt{9+16}=5\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q004",
+      "correctIndex": 0,
+      "explanation": "\\((2+3i)(1-i)=2-2i+3i-3i^2=2+i+3=5+i\\), so the real part is \\(5\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q005",
+      "correctIndex": 3,
+      "explanation": "\\(i+(-1)+(-i)+1=0\\). Four consecutive powers of \\(i\\) always add to zero."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q006",
+      "correctIndex": 2,
+      "explanation": "\\((1+i)^2=2i\\), so \\((1+i)^8=(2i)^4=16i^4=16\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q007",
+      "correctIndex": 1,
+      "explanation": "Multiply numerator and denominator by \\(1+i\\): \\(\\dfrac{(1+i)^2}{1-i^2}=\\dfrac{2i}{2}=i\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q008",
+      "correctIndex": 0,
+      "explanation": "The point lies in the first quadrant with \\(\\tan\\theta=\\sqrt3\\), so \\(\\theta=\\pi/3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q009",
+      "correctIndex": 1,
+      "explanation": "\\(\\dfrac{4+i}{2-3i}=\\dfrac{(4+i)(2+3i)}{13}=\\dfrac{5+14i}{13}\\). Hence \\(x=\\tfrac5{13},y=\\tfrac{14}{13}\\) and \\(13(x+y)=19\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q010",
+      "correctIndex": 3,
+      "explanation": "\\((2+3i)^2=4+12i-9=-5+12i\\), so \\(2+3i\\) is a square root (the other is \\(-2-3i\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q011",
+      "correctIndex": 3,
+      "explanation": "The points equidistant from \\(1\\) and \\(-1\\) lie on the perpendicular bisector of the segment joining them, which is the imaginary axis (\\(x=0\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q012",
+      "correctIndex": 0,
+      "explanation": "\\(\\omega^{100}=\\omega\\), \\(\\omega^{200}=\\omega^2\\), \\(\\omega^{300}=1\\), so the sum is \\(1+\\omega+\\omega^2=0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q013",
+      "correctIndex": 3,
+      "explanation": "Using \\(1+\\omega+\\omega^2=0\\): \\(1+\\omega=-\\omega^2\\) and \\(1+\\omega^2=-\\omega\\). Each cube equals \\(-1\\), so the sum is \\(-2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q014",
+      "correctIndex": 2,
+      "explanation": "The point \\((-1,-1)\\) lies in the third quadrant, at angle \\(-\\pi+\\pi/4=-3\\pi/4\\), which lies in \\((-\\pi,\\pi]\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q015",
+      "correctIndex": 0,
+      "explanation": "With \\(a=z+1/z=1\\): \\(z^3+1/z^3=a^3-3a=1-3=-2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q016",
+      "correctIndex": 1,
+      "explanation": "For \\(|z|=1\\), \\(\\bar z=1/z\\). Then \\(\\overline{w}=\\dfrac{1/z-1}{1/z+1}=\\dfrac{1-z}{1+z}=-w\\) for \\(w=\\dfrac{z-1}{z+1}\\), so \\(w\\) is purely imaginary."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q017",
+      "correctIndex": 2,
+      "explanation": "\\(\\sqrt3+i=2e^{i\\pi/6}\\), so \\((\\sqrt3+i)^n=2^ne^{in\\pi/6}\\) is real when \\(n\\pi/6\\) is a multiple of \\(\\pi\\); the least positive \\(n\\) is \\(6\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q018",
+      "correctIndex": 0,
+      "explanation": "Each block of four consecutive powers sums to \\(0\\). There are \\(506\\) complete blocks (\\(2024\\) terms); the remaining terms are \\(i^{2025}+i^{2026}=i-1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q019",
+      "correctIndex": 2,
+      "explanation": "The roots of \\(z^6-1=0\\) have product \\((-1)^6\\cdot(-1)=-1\\) (constant term \\(-1\\) divided by leading coefficient \\(1\\), times \\((-1)^6\\))."
+    },
+    {
+      "questionId": "rf-mathematics-m04-q020",
+      "correctIndex": 1,
+      "explanation": "The region is a disc with centre \\(4i\\) and radius \\(3\\). The farthest point from the origin is \\(4+3=7\\) away along the imaginary axis."
+    }
+  ]
+}

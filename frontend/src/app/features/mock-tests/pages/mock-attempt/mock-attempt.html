@@ -1,0 +1,49 @@
+<div class="page">
+  @switch (status()) {
+    @case ('loading') { <app-loading-state label="Loading your test" [count]="2" /> }
+    @case ('error') { <app-error-state title="Could not load this test" [message]="loadError()" (retry)="load()" /> }
+    @case ('ready') {
+      @let a = detail()!.attempt;
+      @if (a.status === 'submitted') {
+        @let r = detail()!.result!;
+        <p class="back"><a routerLink="/mock-tests">&larr; All mock tests</a></p>
+        <app-page-header eyebrow="Results" [title]="a.title" description="Scored by the server." />
+        @if (a.autoSubmitted) { <app-notice variant="info" title="Submitted automatically">Time ran out, so your saved answers were submitted for you.</app-notice> }
+        @if (a.includesDemo) { <app-notice variant="info" title="Demo test">These questions are generated development content and have not been reviewed by a subject expert.</app-notice> }
+        @if ((a.windowEvents ?? 0) > 0) { <app-notice variant="pending" title="Window changes recorded">You left the exam window {{ a.windowEvents }} {{ a.windowEvents === 1 ? 'time' : 'times' }}. In a real exam centre this is not possible, so practise staying on the exam screen.</app-notice> }
+        <section class="score" aria-label="Score">
+          <p class="big"><strong>{{ r.score }}</strong> <span>/ {{ r.maxScore }}</span></p>
+          <ul class="stats"><li><strong>{{ r.correct }}</strong>Correct</li><li><strong>{{ r.incorrect }}</strong>Wrong</li><li><strong>{{ r.unanswered }}</strong>Skipped</li><li><strong>{{ spent() }}</strong>Time used</li></ul>
+          @if (r.xpAwarded > 0) { <p class="xp">+{{ r.xpAwarded }} XP</p> }
+        </section>
+        <section aria-labelledby="by-subject"><h2 id="by-subject" class="h">By subject</h2>
+          <table class="subjects"><thead><tr><th>Subject</th><th>Score</th><th>Right</th><th>Wrong</th><th>Skipped</th></tr></thead>
+            <tbody>@for (s of r.subjects; track s.subject) { <tr><td>{{ subjectName(s.subject) }}</td><td>{{ s.score }} / {{ s.maxScore }}</td><td>{{ s.correct }}</td><td>{{ s.incorrect }}</td><td>{{ s.unanswered }}</td></tr> }</tbody></table>
+        </section>
+        <section aria-labelledby="review"><h2 id="review" class="h">Review</h2>
+          <div class="filters" role="group" aria-label="Filter questions">
+            @for (f of filters; track f.id) { <button type="button" class="chip" [class.on]="filter() === f.id" [attr.aria-pressed]="filter() === f.id" (click)="filter.set(f.id)">{{ f.label }}</button> }
+          </div>
+          <ol class="review">
+            @for (q of reviewed(); track q.position) {
+              <li [class]="'rv ' + verdict(q)">
+                <p class="meta">Question {{ q.position }} · {{ subjectName(q.subject) }} · <strong>{{ verdictLabel(q) }}</strong></p>
+                <h3 class="stem"><app-math [text]="q.stem" /></h3>
+                <ul class="ropts">
+                  @for (o of q.options; track o.position) {
+                    <li [class.right]="o.position === q.correctPosition" [class.yours]="o.position === q.selectedPosition">
+                      <span class="letter">{{ letter(o.position) }}</span><span class="body"><app-math [text]="o.body" /></span>
+                      @if (o.position === q.correctPosition) { <em>Correct answer</em> } @else if (o.position === q.selectedPosition) { <em>Your answer</em> }
+                    </li>
+                  }
+                </ul>
+                @if (q.explanation) { <p class="why"><strong>Why: </strong><app-math [text]="q.explanation" /></p> }
+              </li>
+            } @empty { <li class="none">No questions in this view.</li> }
+          </ol>
+        </section>
+        <p class="end"><a class="primary" routerLink="/mock-tests">Back to mock tests</a></p>
+      }
+    }
+  }
+</div>

@@ -1,0 +1,439 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "CHEMISTRY",
+  "chapter": {
+    "id": "C05",
+    "name": "Stoichiometry"
+  },
+  "questions": [
+    {
+      "id": "rf-chemistry-c05-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Moles from mass",
+      "text": "The number of moles in \\(18\\ \\text{g}\\) of water (\\(\\text{H}_2\\text{O}\\); \\(\\text{H}=1,\\ \\text{O}=16\\)) is",
+      "options": [
+        "18",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Molar mass of carbon dioxide",
+      "text": "The molar mass of \\(\\text{CO}_2\\) (\\(\\text{C}=12,\\ \\text{O}=16\\)) is",
+      "options": [
+        "\\(28\\ \\text{g mol}^{-1}\\)",
+        "\\(44\\ \\text{g mol}^{-1}\\)",
+        "\\(32\\ \\text{g mol}^{-1}\\)",
+        "\\(56\\ \\text{g mol}^{-1}\\)"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Avogadro number",
+      "text": "The number of molecules in one mole of a substance is approximately",
+      "options": [
+        "\\(6.022\\times10^{-23}\\)",
+        "\\(6.022\\times10^{23}\\)",
+        "\\(3.011\\times10^{23}\\)",
+        "\\(6.022\\times10^{26}\\)"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Molar volume",
+      "text": "One mole of an ideal gas occupies approximately what volume at \\(0^\\circ\\text{C}\\) and \\(1\\ \\text{atm}\\)?",
+      "options": [
+        "\\(24.8\\ \\text{L}\\)",
+        "\\(1\\ \\text{L}\\)",
+        "\\(22.4\\ \\text{L}\\)",
+        "\\(11.2\\ \\text{L}\\)"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Balanced equation",
+      "text": "Which is the correctly balanced equation for the formation of water from its elements?",
+      "options": [
+        "\\(\\text{H}_2+\\text{O}_2\\rightarrow\\text{H}_2\\text{O}\\)",
+        "\\(\\text{H}_2+2\\text{O}_2\\rightarrow2\\text{H}_2\\text{O}\\)",
+        "\\(2\\text{H}_2+2\\text{O}_2\\rightarrow2\\text{H}_2\\text{O}\\)",
+        "\\(2\\text{H}_2+\\text{O}_2\\rightarrow2\\text{H}_2\\text{O}\\)"
+      ],
+      "topic": "Balanced Equations and Limiting Reagent",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "balancing"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Moles of carbon dioxide",
+      "text": "The number of moles in \\(11\\ \\text{g}\\) of \\(\\text{CO}_2\\) is",
+      "options": [
+        "0.25",
+        "0.5",
+        "4",
+        "2.5"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Mass from moles",
+      "text": "The mass of \\(0.5\\) mol of \\(\\text{NaOH}\\) (\\(\\text{Na}=23,\\ \\text{O}=16,\\ \\text{H}=1\\)) is",
+      "options": [
+        "\\(20\\ \\text{g}\\)",
+        "\\(40\\ \\text{g}\\)",
+        "\\(80\\ \\text{g}\\)",
+        "\\(10\\ \\text{g}\\)"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Empirical formula",
+      "text": "A compound contains \\(40\\%\\) C, \\(6.7\\%\\) H and \\(53.3\\%\\) O by mass (\\(\\text{C}=12,\\ \\text{H}=1,\\ \\text{O}=16\\)). Its empirical formula is",
+      "options": [
+        "\\(\\text{CHO}\\)",
+        "\\(\\text{CH}_2\\text{O}\\)",
+        "\\(\\text{C}_2\\text{H}_4\\text{O}\\)",
+        "\\(\\text{CH}_4\\text{O}\\)"
+      ],
+      "topic": "Empirical and Molecular Formulae",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Molecules in a given mass",
+      "text": "The number of water molecules in \\(1.8\\ \\text{g}\\) of water is",
+      "options": [
+        "\\(6.022\\times10^{23}\\)",
+        "\\(1.8\\times10^{23}\\)",
+        "\\(6.022\\times10^{22}\\)",
+        "\\(6.022\\times10^{21}\\)"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Molarity",
+      "text": "The molarity of a solution containing \\(4\\ \\text{g}\\) of \\(\\text{NaOH}\\) (\\(M=40\\ \\text{g mol}^{-1}\\)) in \\(500\\ \\text{mL}\\) of solution is",
+      "options": [
+        "\\(0.1\\ \\text{M}\\)",
+        "\\(0.4\\ \\text{M}\\)",
+        "\\(2\\ \\text{M}\\)",
+        "\\(0.2\\ \\text{M}\\)"
+      ],
+      "topic": "Concentration of Solutions",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Mass of product from combustion",
+      "text": "The mass of \\(\\text{CO}_2\\) produced by the complete combustion of \\(12\\ \\text{g}\\) of carbon is",
+      "options": [
+        "\\(44\\ \\text{g}\\)",
+        "\\(22\\ \\text{g}\\)",
+        "\\(12\\ \\text{g}\\)",
+        "\\(88\\ \\text{g}\\)"
+      ],
+      "topic": "Balanced Equations and Limiting Reagent",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "stoichiometry"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Gas volume from a reaction",
+      "text": "\\(2.4\\ \\text{g}\\) of magnesium (\\(\\text{Mg}=24\\)) reacts with excess dilute HCl: \\(\\text{Mg}+2\\text{HCl}\\rightarrow\\text{MgCl}_2+\\text{H}_2\\). The volume of \\(\\text{H}_2\\) at \\(0^\\circ\\text{C}\\), \\(1\\ \\text{atm}\\) is",
+      "options": [
+        "\\(22.4\\ \\text{L}\\)",
+        "\\(4.48\\ \\text{L}\\)",
+        "\\(2.24\\ \\text{L}\\)",
+        "\\(0.224\\ \\text{L}\\)"
+      ],
+      "topic": "Balanced Equations and Limiting Reagent",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "stoichiometry"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Dilution",
+      "text": "\\(100\\ \\text{mL}\\) of a \\(2\\ \\text{M}\\) solution is diluted with water to \\(500\\ \\text{mL}\\). The new molarity is",
+      "options": [
+        "\\(0.2\\ \\text{M}\\)",
+        "\\(10\\ \\text{M}\\)",
+        "\\(1\\ \\text{M}\\)",
+        "\\(0.4\\ \\text{M}\\)"
+      ],
+      "topic": "Concentration of Solutions",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Mass percentage",
+      "text": "The mass percentage of oxygen in water (\\(\\text{H}_2\\text{O}\\)) is approximately",
+      "options": [
+        "\\(11.1\\%\\)",
+        "\\(88.9\\%\\)",
+        "\\(50\\%\\)",
+        "\\(94.4\\%\\)"
+      ],
+      "topic": "Mole Concept and Molar Mass",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Molality",
+      "text": "\\(18\\ \\text{g}\\) of glucose (\\(M=180\\ \\text{g mol}^{-1}\\)) is dissolved in \\(500\\ \\text{g}\\) of water. The molality of the solution is",
+      "options": [
+        "\\(0.1\\ \\text{m}\\)",
+        "\\(0.36\\ \\text{m}\\)",
+        "\\(2\\ \\text{m}\\)",
+        "\\(0.2\\ \\text{m}\\)"
+      ],
+      "topic": "Concentration of Solutions",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Limiting reagent",
+      "text": "\\(2\\) mol of \\(\\text{H}_2\\) and \\(1.5\\) mol of \\(\\text{O}_2\\) react: \\(2\\text{H}_2+\\text{O}_2\\rightarrow2\\text{H}_2\\text{O}\\). The mass of water formed is",
+      "options": [
+        "\\(54\\ \\text{g}\\)",
+        "\\(36\\ \\text{g}\\)",
+        "\\(27\\ \\text{g}\\)",
+        "\\(18\\ \\text{g}\\)"
+      ],
+      "topic": "Balanced Equations and Limiting Reagent",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "limiting-reagent",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Molecular formula from empirical formula",
+      "text": "A hydrocarbon has the empirical formula \\(\\text{CH}_2\\) and a molar mass of \\(84\\ \\text{g mol}^{-1}\\). Its molecular formula is",
+      "options": [
+        "\\(\\text{C}_6\\text{H}_{12}\\)",
+        "\\(\\text{C}_3\\text{H}_6\\)",
+        "\\(\\text{C}_4\\text{H}_8\\)",
+        "\\(\\text{C}_6\\text{H}_6\\)"
+      ],
+      "topic": "Empirical and Molecular Formulae",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Combustion analysis",
+      "text": "\\(0.56\\ \\text{g}\\) of a hydrocarbon on complete combustion gives \\(1.76\\ \\text{g}\\) of \\(\\text{CO}_2\\) and \\(0.72\\ \\text{g}\\) of \\(\\text{H}_2\\text{O}\\). The percentage of carbon in the hydrocarbon is approximately",
+      "options": [
+        "\\(14.3\\%\\)",
+        "\\(75\\%\\)",
+        "\\(92.3\\%\\)",
+        "\\(85.7\\%\\)"
+      ],
+      "topic": "Empirical and Molecular Formulae",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Neutralisation stoichiometry",
+      "text": "The mass of \\(\\text{H}_2\\text{SO}_4\\) (\\(M=98\\)) needed to neutralise exactly \\(40\\ \\text{g}\\) of \\(\\text{NaOH}\\) is (\\(2\\text{NaOH}+\\text{H}_2\\text{SO}_4\\rightarrow\\text{Na}_2\\text{SO}_4+2\\text{H}_2\\text{O}\\))",
+      "options": [
+        "\\(98\\ \\text{g}\\)",
+        "\\(24.5\\ \\text{g}\\)",
+        "\\(49\\ \\text{g}\\)",
+        "\\(196\\ \\text{g}\\)"
+      ],
+      "topic": "Balanced Equations and Limiting Reagent",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "stoichiometry",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-chemistry-c05-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Decomposition of potassium chlorate",
+      "text": "\\(12.25\\ \\text{g}\\) of \\(\\text{KClO}_3\\) (\\(M=122.5\\)) decomposes completely: \\(2\\text{KClO}_3\\rightarrow2\\text{KCl}+3\\text{O}_2\\). The mass of \\(\\text{O}_2\\) released is",
+      "options": [
+        "\\(4.8\\ \\text{g}\\)",
+        "\\(3.2\\ \\text{g}\\)",
+        "\\(9.6\\ \\text{g}\\)",
+        "\\(1.6\\ \\text{g}\\)"
+      ],
+      "topic": "Balanced Equations and Limiting Reagent",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "stoichiometry",
+        "higher-order"
+      ]
+    }
+  ]
+}

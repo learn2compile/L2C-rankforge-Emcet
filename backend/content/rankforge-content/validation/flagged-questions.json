@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "note": "Heuristic flags only. EVERY question in this release is UNVERIFIED and needs subject-expert review; these entries mark the ones most likely to be disputed.",
+  "flagged": [
+    {
+      "questionId": "rf-chemistry-c01-q015",
+      "chapterId": "C01",
+      "reasons": [
+        "Wavelength values depend on the Rydberg constant used; confirm rounding.",
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c01-q018",
+      "chapterId": "C01",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c05-q003",
+      "chapterId": "C05",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c05-q004",
+      "chapterId": "C05",
+      "reasons": [
+        "Molar volume depends on the STP convention (0 °C and 1 atm gives 22.4 L; IUPAC 1 bar gives 22.7 L). Confirm the convention used by the exam board.",
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c05-q012",
+      "chapterId": "C05",
+      "reasons": [
+        "Molar volume depends on the STP convention (0 °C and 1 atm gives 22.4 L; IUPAC 1 bar gives 22.7 L). Confirm the convention used by the exam board."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c05-q014",
+      "chapterId": "C05",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c05-q018",
+      "chapterId": "C05",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c07-q014",
+      "chapterId": "C07",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c07-q015",
+      "chapterId": "C07",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c07-q016",
+      "chapterId": "C07",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c07-q017",
+      "chapterId": "C07",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c07-q018",
+      "chapterId": "C07",
+      "reasons": [
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    },
+    {
+      "questionId": "rf-chemistry-c07-q020",
+      "chapterId": "C07",
+      "reasons": [
+        "pH of a very dilute strong acid: water autoionisation matters; some textbooks accept 7. Confirm the expected answer.",
+        "Numerical answer is approximate; confirm acceptable rounding."
+      ],
+      "status": "NEEDS_EXPERT_REVIEW"
+    }
+  ]
+}

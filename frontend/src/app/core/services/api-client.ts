@@ -19,13 +19,18 @@ export class ApiClient {
   get<T>(path: string): Promise<T> {
     return firstValueFrom(this.http.get<T>(`${API_BASE_URL}${path}`, { withCredentials: true }));
   }
-  async post<T>(path: string, body: unknown = {}): Promise<T> {
+  /** `headers` is for the few calls that need one (for example `Idempotency-Key` on checkout). */
+  async post<T>(path: string, body: unknown = {}, headers: Record<string, string> = {}): Promise<T> {
     await this.ensureCsrf();
-    return firstValueFrom(this.http.post<T>(`${API_BASE_URL}${path}`, body, { withCredentials: true }));
+    return firstValueFrom(this.http.post<T>(`${API_BASE_URL}${path}`, body, { withCredentials: true, headers }));
   }
   async put<T>(path: string, body: unknown = {}): Promise<T> {
     await this.ensureCsrf();
     return firstValueFrom(this.http.put<T>(`${API_BASE_URL}${path}`, body, { withCredentials: true }));
+  }
+  async delete<T>(path: string): Promise<T> {
+    await this.ensureCsrf();
+    return firstValueFrom(this.http.delete<T>(`${API_BASE_URL}${path}`, { withCredentials: true }));
   }
   errorMessage(error: unknown): string { return apiErrorMessage(error); }
 

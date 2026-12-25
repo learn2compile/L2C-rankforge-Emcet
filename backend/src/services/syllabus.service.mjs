@@ -8,12 +8,12 @@ const pct = (done, total) => (total > 0 ? Math.round((done / total) * 100) : 0);
 export async function listSubjects(userId) {
   const result = await pool.query(
     `SELECT s.code, s.name,
-            (SELECT COUNT(*)::int FROM chapters c WHERE c.subject_id = s.id) AS chapters_total,
+            (SELECT COUNT(*)::int FROM chapters c WHERE c.subject_id = s.id AND c.is_active) AS chapters_total,
             COUNT(t.id)::int AS topics_total,
             COUNT(p.topic_id) FILTER (WHERE p.status = 'completed')::int AS topics_completed,
             COUNT(p.topic_id) FILTER (WHERE p.status = 'in_progress')::int AS topics_in_progress
      FROM subjects s
-     LEFT JOIN topics t ON t.subject_id = s.id
+     LEFT JOIN topics t ON t.subject_id = s.id AND t.is_active
      LEFT JOIN topic_progress p ON p.topic_id = t.id AND p.user_id = $1
      GROUP BY s.id ORDER BY s.position`, [userId]);
   const subjects = await Promise.all(result.rows.map(async (row) => ({
@@ -32,7 +32,7 @@ async function nextTopicFor(userId, subjectCode) {
     `SELECT t.id, t.name, c.name AS chapter_name FROM topics t
      JOIN subjects s ON s.id = t.subject_id LEFT JOIN chapters c ON c.id = t.chapter_id
      LEFT JOIN topic_progress p ON p.topic_id = t.id AND p.user_id = $1
-     WHERE s.code = $2 AND COALESCE(p.status, 'not_started') <> 'completed'
+     WHERE s.code = $2 AND t.is_active AND COALESCE(p.status, 'not_started') <> 'completed'
      ORDER BY (p.status = 'in_progress') DESC NULLS LAST, c.position NULLS LAST, t.position LIMIT 1`, [userId, subjectCode]);
   return r.rowCount ? { id: r.rows[0].id, name: r.rows[0].name, chapter: r.rows[0].chapter_name } : null;
 }
@@ -45,9 +45,9 @@ export async function getSubject(userId, code) {
             t.id AS topic_id, t.name AS topic_name, t.position AS topic_position, t.minutes, t.questions,
             COALESCE(p.status, 'not_started') AS status
      FROM chapters c
-     LEFT JOIN topics t ON t.chapter_id = c.id
+     LEFT JOIN topics t ON t.chapter_id = c.id AND t.is_active
      LEFT JOIN topic_progress p ON p.topic_id = t.id AND p.user_id = $1
-     WHERE c.subject_id = $2 ORDER BY c.position, t.position`, [userId, subject.id])).rows;
+     WHERE c.subject_id = $2 AND c.is_active ORDER BY c.position, t.position`, [userId, subject.id])).rows;
   const chapters = [];
   for (const row of rows) {
     let chapter = chapters.find((c) => c.id === row.chapter_id);
@@ -90,7 +90,7 @@ export async function getTopic(userId, topicId) {
   const order = (await pool.query(
     `SELECT t2.id, t2.name FROM topics t2 JOIN subjects s2 ON s2.id = t2.subject_id
      LEFT JOIN chapters c2 ON c2.id = t2.chapter_id
-     WHERE s2.code = $1 ORDER BY c2.position NULLS LAST, t2.position, t2.id`, [t.subject_code])).rows;
+     WHERE s2.code = $1 AND t2.is_active ORDER BY c2.position NULLS LAST, t2.position, t2.id`, [t.subject_code])).rows;
   const index = order.findIndex((o) => o.id === t.id);
   const ref = (o) => (o ? { id: o.id, name: o.name } : null);
   return {

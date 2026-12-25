@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "PHYSICS",
+  "chapter": {
+    "id": "P02",
+    "name": "Motion in a Straight Line"
+  },
+  "questions": [
+    {
+      "id": "rf-physics-p02-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Unit conversion of speed",
+      "text": "A car moves at \\(72\\ \\text{km/h}\\). Its speed in \\(\\text{m/s}\\) is",
+      "options": [
+        "\\(20\\ \\text{m/s}\\)",
+        "\\(72\\ \\text{m/s}\\)",
+        "\\(25\\ \\text{m/s}\\)",
+        "\\(15\\ \\text{m/s}\\)"
+      ],
+      "topic": "Speed, Velocity and Acceleration",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "units",
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Displacement and distance",
+      "text": "A runner moves \\(6\\ \\text{m}\\) forward along a straight line and then \\(2\\ \\text{m}\\) backward. The magnitude of the displacement is",
+      "options": [
+        "\\(4\\ \\text{m}\\)",
+        "\\(8\\ \\text{m}\\)",
+        "\\(2\\ \\text{m}\\)",
+        "\\(6\\ \\text{m}\\)"
+      ],
+      "topic": "Speed, Velocity and Acceleration",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "First equation of motion",
+      "text": "A body starts from rest with a uniform acceleration of \\(2\\ \\text{m/s}^2\\). Its velocity after \\(5\\ \\text{s}\\) is",
+      "options": [
+        "\\(5\\ \\text{m/s}\\)",
+        "\\(2.5\\ \\text{m/s}\\)",
+        "\\(25\\ \\text{m/s}\\)",
+        "\\(10\\ \\text{m/s}\\)"
+      ],
+      "topic": "Equations of Uniformly Accelerated Motion",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Time of free fall",
+      "text": "A stone is dropped from a height of \\(20\\ \\text{m}\\). Taking \\(g=10\\ \\text{m/s}^2\\), the time taken to reach the ground is",
+      "options": [
+        "\\(4\\ \\text{s}\\)",
+        "\\(1\\ \\text{s}\\)",
+        "\\(\\sqrt2\\ \\text{s}\\)",
+        "\\(2\\ \\text{s}\\)"
+      ],
+      "topic": "Free Fall and Vertical Motion",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Meaning of slope of a position-time graph",
+      "text": "The slope of a position–time (\\(x\\)–\\(t\\)) graph of a particle gives its",
+      "options": [
+        "acceleration",
+        "displacement",
+        "velocity",
+        "jerk"
+      ],
+      "topic": "Motion Graphs and Calculus Methods",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "graphs",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Displacement in time t",
+      "text": "A particle with initial velocity \\(5\\ \\text{m/s}\\) has a uniform acceleration of \\(2\\ \\text{m/s}^2\\). Its displacement in \\(4\\ \\text{s}\\) is",
+      "options": [
+        "\\(28\\ \\text{m}\\)",
+        "\\(20\\ \\text{m}\\)",
+        "\\(36\\ \\text{m}\\)",
+        "\\(16\\ \\text{m}\\)"
+      ],
+      "topic": "Equations of Uniformly Accelerated Motion",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Velocity-displacement relation",
+      "text": "A body accelerates uniformly at \\(5\\ \\text{m/s}^2\\) and its speed changes from \\(10\\ \\text{m/s}\\) to \\(20\\ \\text{m/s}\\). The distance covered is",
+      "options": [
+        "\\(30\\ \\text{m}\\)",
+        "\\(60\\ \\text{m}\\)",
+        "\\(15\\ \\text{m}\\)",
+        "\\(150\\ \\text{m}\\)"
+      ],
+      "topic": "Equations of Uniformly Accelerated Motion",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Maximum height",
+      "text": "A ball is thrown vertically upward at \\(20\\ \\text{m/s}\\). Taking \\(g=10\\ \\text{m/s}^2\\), the maximum height reached is",
+      "options": [
+        "\\(40\\ \\text{m}\\)",
+        "\\(10\\ \\text{m}\\)",
+        "\\(200\\ \\text{m}\\)",
+        "\\(20\\ \\text{m}\\)"
+      ],
+      "topic": "Free Fall and Vertical Motion",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Time of flight",
+      "text": "A ball is thrown vertically upward at \\(20\\ \\text{m/s}\\) (\\(g=10\\ \\text{m/s}^2\\)). It returns to the thrower after",
+      "options": [
+        "\\(2\\ \\text{s}\\)",
+        "\\(4\\ \\text{s}\\)",
+        "\\(8\\ \\text{s}\\)",
+        "\\(6\\ \\text{s}\\)"
+      ],
+      "topic": "Free Fall and Vertical Motion",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Stopping distance",
+      "text": "A car travelling at \\(20\\ \\text{m/s}\\) brakes with a uniform deceleration of \\(5\\ \\text{m/s}^2\\). The distance covered before it stops is",
+      "options": [
+        "\\(80\\ \\text{m}\\)",
+        "\\(40\\ \\text{m}\\)",
+        "\\(4\\ \\text{m}\\)",
+        "\\(20\\ \\text{m}\\)"
+      ],
+      "topic": "Equations of Uniformly Accelerated Motion",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Distance in the nth second",
+      "text": "A particle starts with a speed of \\(2\\ \\text{m/s}\\) and a uniform acceleration of \\(4\\ \\text{m/s}^2\\). The distance covered in the \\(5^{\\text{th}}\\) second is",
+      "options": [
+        "\\(50\\ \\text{m}\\)",
+        "\\(40\\ \\text{m}\\)",
+        "\\(22\\ \\text{m}\\)",
+        "\\(20\\ \\text{m}\\)"
+      ],
+      "topic": "Equations of Uniformly Accelerated Motion",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Average speed over two halves",
+      "text": "A vehicle covers the first half of a journey at \\(40\\ \\text{km/h}\\) and the second half at \\(60\\ \\text{km/h}\\). The average speed for the whole journey is",
+      "options": [
+        "\\(50\\ \\text{km/h}\\)",
+        "\\(52\\ \\text{km/h}\\)",
+        "\\(45\\ \\text{km/h}\\)",
+        "\\(48\\ \\text{km/h}\\)"
+      ],
+      "topic": "Speed, Velocity and Acceleration",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "misconception"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Displacement from a velocity-time graph",
+      "text": "The velocity of a body rises uniformly from \\(0\\) to \\(10\\ \\text{m/s}\\) in \\(5\\ \\text{s}\\) and then stays constant for another \\(5\\ \\text{s}\\). The total displacement is",
+      "options": [
+        "\\(75\\ \\text{m}\\)",
+        "\\(100\\ \\text{m}\\)",
+        "\\(50\\ \\text{m}\\)",
+        "\\(125\\ \\text{m}\\)"
+      ],
+      "topic": "Motion Graphs and Calculus Methods",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "graphs",
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Velocity from position function",
+      "text": "The position of a particle is \\(x=3t^2-2t+1\\) (SI units). Its velocity at \\(t=2\\ \\text{s}\\) is",
+      "options": [
+        "\\(12\\ \\text{m/s}\\)",
+        "\\(9\\ \\text{m/s}\\)",
+        "\\(10\\ \\text{m/s}\\)",
+        "\\(8\\ \\text{m/s}\\)"
+      ],
+      "topic": "Motion Graphs and Calculus Methods",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "calculus"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Distance in the last second",
+      "text": "A stone dropped from a tower takes \\(4\\ \\text{s}\\) to reach the ground (\\(g=10\\ \\text{m/s}^2\\)). The distance it covers in the last second is",
+      "options": [
+        "\\(45\\ \\text{m}\\)",
+        "\\(80\\ \\text{m}\\)",
+        "\\(35\\ \\text{m}\\)",
+        "\\(25\\ \\text{m}\\)"
+      ],
+      "topic": "Free Fall and Vertical Motion",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Velocity during upward-downward motion",
+      "text": "A stone is thrown vertically upward at \\(30\\ \\text{m/s}\\) (\\(g=10\\ \\text{m/s}^2\\), upward taken positive). After \\(4\\ \\text{s}\\) its velocity is",
+      "options": [
+        "\\(10\\ \\text{m/s}\\) downward",
+        "\\(10\\ \\text{m/s}\\) upward",
+        "\\(70\\ \\text{m/s}\\) downward",
+        "zero"
+      ],
+      "topic": "Free Fall and Vertical Motion",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step",
+        "sign-convention"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Relative motion catch-up",
+      "text": "Car B is \\(100\\ \\text{m}\\) behind car A on a straight road. A moves at \\(20\\ \\text{m/s}\\) and B at \\(30\\ \\text{m/s}\\) in the same direction. B overtakes A after",
+      "options": [
+        "\\(5\\ \\text{s}\\)",
+        "\\(20\\ \\text{s}\\)",
+        "\\(10\\ \\text{s}\\)",
+        "\\(2\\ \\text{s}\\)"
+      ],
+      "topic": "Speed, Velocity and Acceleration",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "relative-motion"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Two-stage motion",
+      "text": "A car starts from rest with an acceleration of \\(2\\ \\text{m/s}^2\\) for \\(10\\ \\text{s}\\) and then moves at constant velocity for another \\(5\\ \\text{s}\\). The total distance covered is",
+      "options": [
+        "\\(100\\ \\text{m}\\)",
+        "\\(200\\ \\text{m}\\)",
+        "\\(150\\ \\text{m}\\)",
+        "\\(250\\ \\text{m}\\)"
+      ],
+      "topic": "Equations of Uniformly Accelerated Motion",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Distance in the fifth second of free fall",
+      "text": "A body falls freely from rest (\\(g=10\\ \\text{m/s}^2\\)). The distance it covers in the \\(5^{\\text{th}}\\) second is",
+      "options": [
+        "\\(125\\ \\text{m}\\)",
+        "\\(45\\ \\text{m}\\)",
+        "\\(80\\ \\text{m}\\)",
+        "\\(25\\ \\text{m}\\)"
+      ],
+      "topic": "Free Fall and Vertical Motion",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p02-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Distance with a changing velocity",
+      "text": "A particle moves with velocity \\(v=4t-t^2\\) (SI units). The distance it covers in the first \\(4\\ \\text{s}\\) is",
+      "options": [
+        "\\(\\dfrac{64}{3}\\ \\text{m}\\)",
+        "\\(\\dfrac{32}{3}\\ \\text{m}\\)",
+        "\\(8\\ \\text{m}\\)",
+        "\\(16\\ \\text{m}\\)"
+      ],
+      "topic": "Motion Graphs and Calculus Methods",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "calculus",
+        "higher-order"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "M19",
+  "answerKeys": [
+    {
+      "questionId": "rf-mathematics-m19-q001",
+      "correctIndex": 1,
+      "explanation": "By the power rule \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\), so the derivative is \\(5x^4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q002",
+      "correctIndex": 0,
+      "explanation": "The derivative of \\(\\sin x\\) is \\(\\cos x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q003",
+      "correctIndex": 1,
+      "explanation": "By the chain rule, \\(\\dfrac{d}{dx}e^{2x}=e^{2x}\\cdot2=2e^{2x}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q004",
+      "correctIndex": 2,
+      "explanation": "The derivative of \\(\\ln x\\) is \\(1/x\\) for \\(x>0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q005",
+      "correctIndex": 3,
+      "explanation": "\\(f'(x)=6x+2\\), so \\(f'(1)=8\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q006",
+      "correctIndex": 1,
+      "explanation": "By the product rule: \\(1\\cdot\\sin x+x\\cdot\\cos x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q007",
+      "correctIndex": 1,
+      "explanation": "The outer derivative is \\(\\cos(3x^2)\\) and the inner derivative is \\(6x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q008",
+      "correctIndex": 0,
+      "explanation": "\\(\\dfrac{(x+1)\\cdot1-x\\cdot1}{(x+1)^2}=\\dfrac1{(x+1)^2}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q009",
+      "correctIndex": 3,
+      "explanation": "\\(\\ln y=x\\ln x\\Rightarrow y'=y(1+\\ln x)\\). At \\(x=1\\): \\(1\\cdot(1+0)=1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q010",
+      "correctIndex": 0,
+      "explanation": "\\(f'(x)=\\dfrac1{1+x^2}\\), so \\(f'(1)=\\dfrac12\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q011",
+      "correctIndex": 0,
+      "explanation": "Differentiating: \\(2x+2y\\,y'=0\\Rightarrow y'=-x/y=-3/4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q012",
+      "correctIndex": 2,
+      "explanation": "\\(\\dfrac{dy}{dx}=\\dfrac{3t^2}{2t}=\\dfrac{3t}{2}\\); at \\(t=2\\) this is \\(3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q013",
+      "correctIndex": 2,
+      "explanation": "\\(y'=e^x(\\sin x+\\cos x)\\) and \\(y''=e^x(\\sin x+\\cos x)+e^x(\\cos x-\\sin x)=2e^x\\cos x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q014",
+      "correctIndex": 3,
+      "explanation": "\\(f'(x)=\\dfrac{x}{\\sqrt{x^2+1}}\\). At \\(x=\\sqrt3\\): \\(\\dfrac{\\sqrt3}{2}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q015",
+      "correctIndex": 2,
+      "explanation": "\\(y'=\\dfrac{\\sec x\\tan x+\\sec^2x}{\\sec x+\\tan x}=\\sec x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q016",
+      "correctIndex": 3,
+      "explanation": "Put \\(x=\\sin\\theta\\): \\(2x\\sqrt{1-x^2}=\\sin2\\theta\\), so \\(y=2\\theta=2\\sin^{-1}x\\) in this range and \\(y'=\\dfrac2{\\sqrt{1-x^2}}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q017",
+      "correctIndex": 3,
+      "explanation": "With \\(t=\\ln x\\), \\(xy'=\\dfrac{dy}{dt}\\) and \\(x^2y''+xy'=\\dfrac{d^2y}{dt^2}=-y\\). Hence the expression equals \\(0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q018",
+      "correctIndex": 1,
+      "explanation": "\\(\\dfrac{d(\\sin x)}{d(\\cos x)}=\\dfrac{\\cos x}{-\\sin x}=-\\cot x\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q019",
+      "correctIndex": 0,
+      "explanation": "Each modulus term has a corner at its zero, \\(x=1\\) and \\(x=2\\). At each of these the one-sided derivatives differ, so \\(f\\) is not differentiable at exactly \\(2\\) points."
+    },
+    {
+      "questionId": "rf-mathematics-m19-q020",
+      "correctIndex": 2,
+      "explanation": "\\(y'=x^x(1+\\ln x)\\). At \\(x=e\\): \\(e^e(1+1)=2e^e\\)."
+    }
+  ]
+}

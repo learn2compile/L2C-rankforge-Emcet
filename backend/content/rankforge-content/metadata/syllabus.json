@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "syllabusVersion": "provisional-2026-secondary-sources",
+  "status": "PROVISIONAL",
+  "verifiedAgainstOfficialDocument": false,
+  "exams": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "year": 2026,
+  "note": "The chapter structure follows the Intermediate (Class XI and XII) MPC syllabus as described by secondary education websites. The official syllabus is published by the exam conveners (JNTU Kakinada for AP EAPCET, JNTU Hyderabad for TS EAPCET) and was NOT downloaded or verified. Replace this file once the official document has been checked.",
+  "secondarySourcesConsulted": [
+    "education.sakshi.com (AP EAPCET Engineering 2026 chemistry units)",
+    "manabadi.co.in",
+    "apeducationhub.com",
+    "selectyouruniversity.com",
+    "collegeforum.in",
+    "promilo.com",
+    "careers360.com"
+  ],
+  "officialSourceToCheck": "cets.apsche.ap.gov.in (AP EAPCET) and the TS EAPCET portal of the convener university",
+  "subjectSummary": [
+    {
+      "subject": "MATHEMATICS",
+      "chapters": 25
+    },
+    {
+      "subject": "PHYSICS",
+      "chapters": 22
+    },
+    {
+      "subject": "CHEMISTRY",
+      "chapters": 29
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "C01",
+  "answerKeys": [
+    {
+      "questionId": "rf-chemistry-c01-q001",
+      "correctIndex": 1,
+      "explanation": "Neutrons \\(=\\) mass number \\(-\\) atomic number \\(=23-11=12\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q002",
+      "correctIndex": 0,
+      "explanation": "James Chadwick discovered the neutron in 1932. Thomson discovered the electron and Rutherford the nucleus."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q003",
+      "correctIndex": 3,
+      "explanation": "The capacity of a shell is \\(2n^2=2(4)=8\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q004",
+      "correctIndex": 1,
+      "explanation": "An \\(s\\) orbital (\\(l=0\\)) is spherically symmetric about the nucleus."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q005",
+      "correctIndex": 1,
+      "explanation": "For \\(l=1\\), \\(m_l=-1,0,+1\\), giving \\(2l+1=3\\) orbitals."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q006",
+      "correctIndex": 3,
+      "explanation": "A neutral Fe atom has \\(26\\) electrons. Removing two gives \\(24\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q007",
+      "correctIndex": 2,
+      "explanation": "\\(r_n\\propto n^2\\), so \\(r_3/r_1=9\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q008",
+      "correctIndex": 0,
+      "explanation": "\\(E_2=-\\dfrac{13.6}{4}=-3.4\\ \\text{eV}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q009",
+      "correctIndex": 1,
+      "explanation": "\\(m_l\\) takes the values \\(-l\\) to \\(+l\\), i.e. \\(-2,-1,0,1,2\\), which are \\(2l+1=5\\) values."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q010",
+      "correctIndex": 0,
+      "explanation": "A half-filled \\(d\\) subshell is extra stable, so one \\(4s\\) electron moves to \\(3d\\): \\([\\text{Ar}]\\,3d^54s^1\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q011",
+      "correctIndex": 1,
+      "explanation": "\\(\\lambda=\\dfrac h{mv}\\), so \\(\\lambda\\propto1/v\\); doubling \\(v\\) halves \\(\\lambda\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q012",
+      "correctIndex": 2,
+      "explanation": "Radial nodes \\(=n-l-1=3-1-1=1\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q013",
+      "correctIndex": 3,
+      "explanation": "Heisenberg\\'s principle: \\(\\Delta x\\cdot\\Delta p\\ge\\dfrac{h}{4\\pi}\\); position and momentum cannot both be known exactly at the same time."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q014",
+      "correctIndex": 0,
+      "explanation": "By Hund\\'s rule the three \\(2p\\) electrons occupy separate orbitals with parallel spins, giving \\(3\\) unpaired electrons."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q015",
+      "correctIndex": 3,
+      "explanation": "\\(\\dfrac1\\lambda=R\\left(\\dfrac1{2^2}-\\dfrac1{3^2}\\right)=1.097\\times10^7\\times\\dfrac5{36}\\Rightarrow\\lambda\\approx656\\ \\text{nm}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q016",
+      "correctIndex": 2,
+      "explanation": "The number of orbitals in shell \\(n\\) is \\(n^2=16\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q017",
+      "correctIndex": 2,
+      "explanation": "Mn is \\([\\text{Ar}]3d^54s^2\\). \\(\\text{Mn}^{2+}\\) loses the \\(4s^2\\) electrons, leaving \\(3d^5\\), with \\(5\\) unpaired electrons."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q018",
+      "correctIndex": 3,
+      "explanation": "\\(\\lambda=\\dfrac{12.27}{\\sqrt{150}}=\\dfrac{12.27}{12.25}\\approx1.0\\ \\text{\\AA}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q019",
+      "correctIndex": 2,
+      "explanation": "\\(E_2=-13.6\\times\\dfrac{4}{4}=-13.6\\ \\text{eV}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c01-q020",
+      "correctIndex": 0,
+      "explanation": "For a given \\(n\\), \\(l\\) can only be \\(0,1,\\dots,n-1\\). For \\(n=3\\), \\(l=3\\) is not allowed."
+    }
+  ]
+}

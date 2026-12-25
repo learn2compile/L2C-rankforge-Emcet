@@ -1,6 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
+  --page-max: 1120px;
+  --page-narrow: 780px;
   color-scheme: light;
   --background-50: 0.985 0.004 95;
   --background-100: 0.970 0.006 95;

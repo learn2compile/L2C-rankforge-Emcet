@@ -1,0 +1,105 @@
+@switch (status()) {
+  @case ('loading') { <div class="boot"><app-loading-state label="Loading your exam" [count]="2" /></div> }
+  @case ('error') { <div class="boot"><app-error-state title="Could not open the exam" [message]="loadError()" (retry)="load()" /></div> }
+  @case ('ready') {
+    @let a = attempt();
+    @let q = current();
+    <div class="exam" [style.--zoom]="zoom()">
+      <header class="top">
+        <div class="brand"><strong>{{ a.title }}</strong><span>AP / TS EAPCET · Engineering @if (a.includesDemo) { · <em>Demo content</em> }</span></div>
+        <div class="who"><span class="avatar" aria-hidden="true">{{ (candidate()?.name ?? 'C').charAt(0) }}</span><span class="name">{{ candidate()?.name ?? 'Candidate' }}</span></div>
+        <div class="clock" [class.low]="left() <= 600" role="timer" aria-label="Time left"><span class="lbl">Time left</span><span class="val">{{ clock() }}</span></div>
+        <div class="tools-top">
+          <button type="button" class="mini" (click)="zoomBy(-0.1)" aria-label="Smaller text">A−</button>
+          <button type="button" class="mini" (click)="zoomBy(0.1)" aria-label="Larger text">A+</button>
+          <button type="button" class="mini" (click)="instructionsOpen.set(true)">Instructions</button>
+          <button type="button" class="mini palette-toggle" (click)="paletteOpen.set(true)">Palette</button>
+        </div>
+      </header>
+
+      <nav class="tabs" aria-label="Sections">
+        @for (s of a.sections; track s.subject; let i = $index) {
+          <button type="button" class="tab" [class.on]="i === sectionIndex()" [attr.aria-current]="i === sectionIndex() ? 'true' : null" (click)="goSection(i)">{{ s.name }} <span>{{ s.to - s.from + 1 }}</span></button>
+        }
+      </nav>
+
+      @if (notice()) { <p class="notice" role="status">{{ notice() }}</p> }
+      @if (windowEvents() > 0) { <p class="events">Left the exam window {{ windowEvents() }} {{ windowEvents() === 1 ? 'time' : 'times' }} (recorded).</p> }
+      @if (actionError()) { <p class="error" role="alert">{{ actionError() }}</p> }
+
+      <div class="body">
+        <main class="qpanel">
+          <div class="qhead">
+            <strong>Question {{ q.position - section().from + 1 }}</strong>
+            <span class="muted">of {{ section().name }} · overall {{ q.position }}/{{ a.totalQuestions }}</span>
+            <span class="marks">Marks: {{ marks() }} · Negative: 0</span>
+          </div>
+          <div class="qtext"><app-math [text]="q.stem" /></div>
+          <div class="options" role="radiogroup" aria-label="Options">
+            @for (o of q.options; track o.position) {
+              <button type="button" role="radio" class="opt" [class.chosen]="draft() === o.position" [attr.aria-checked]="draft() === o.position" (click)="pick(o.position)">
+                <span class="radio" aria-hidden="true"></span><span class="letter">{{ letter(o.position) }}</span><span class="otext"><app-math [text]="o.body" /></span>
+              </button>
+            }
+          </div>
+          @if (unsaved()) { <p class="hint">Your choice is not saved yet. Press <strong>Save &amp; Next</strong> to keep it.</p> }
+        </main>
+
+        <aside class="side" [class.open]="paletteOpen()" aria-label="Question palette">
+          <div class="side-head"><strong>{{ section().name }}</strong><button type="button" class="mini close" (click)="paletteOpen.set(false)">Close</button></div>
+          <ul class="legend">
+            <li><span class="pq answered">{{ sectionCounts().answered }}</span>Answered</li>
+            <li><span class="pq not-answered">{{ sectionCounts()['not-answered'] }}</span>Not answered</li>
+            <li><span class="pq not-visited">{{ sectionCounts()['not-visited'] }}</span>Not visited</li>
+            <li><span class="pq marked">{{ sectionCounts().marked }}</span>Marked for review</li>
+            <li class="wide"><span class="pq answered-marked">{{ sectionCounts()['answered-marked'] }}</span>Answered and marked for review (will be evaluated)</li>
+          </ul>
+          <div class="grid">
+            @for (p of sectionQuestions(); track p.position) {
+              <button type="button" [class]="'pq ' + status_(p)" [class.current]="p.position === q.position" [attr.aria-label]="'Question ' + p.position + ', ' + statusText(p)" [attr.aria-current]="p.position === q.position ? 'true' : null" (click)="open(p.position)">{{ p.position - section().from + 1 }}</button>
+            }
+          </div>
+          <button type="button" class="submit" (click)="summaryOpen.set(true)">Submit test</button>
+        </aside>
+      </div>
+
+      <footer class="actions">
+        <div class="l">
+          <button type="button" class="btn mark" (click)="markNext()">Mark for review &amp; next</button>
+          <button type="button" class="btn clear" (click)="clearResponse()" [disabled]="draft() === null && q.selectedPosition === null">Clear response</button>
+        </div>
+        <div class="r">
+          <button type="button" class="btn nav" (click)="back()" [disabled]="q.position === 1">Back</button>
+          <button type="button" class="btn nav" (click)="next()" [disabled]="q.position === a.totalQuestions">Next</button>
+          <button type="button" class="btn save" (click)="saveNext()">Save &amp; next</button>
+        </div>
+      </footer>
+
+      @if (needsFullscreen()) {
+        <div class="gate" role="alertdialog" aria-modal="true" aria-labelledby="fs-title">
+          <div class="gate-box"><h2 id="fs-title">Continue in full screen</h2>
+            <p>The exam runs in full screen with no tab switching. Your time keeps running while you are away, and your saved answers are safe.</p>
+            <button type="button" class="btn save" (click)="enterFullscreen()">Enter full screen</button></div>
+        </div>
+      }
+
+      @if (instructionsOpen()) {
+        <div class="gate" role="dialog" aria-modal="true" aria-labelledby="in-title"><div class="gate-box wide"><h2 id="in-title">Instructions</h2>
+          <ul>@for (i of instructions(); track i) { <li>{{ i }}</li> } @empty { <li>Choose one option, then press Save &amp; Next. Answers are counted only after they are saved.</li> }</ul>
+          <button type="button" class="btn nav" (click)="instructionsOpen.set(false)">Close</button></div></div>
+      }
+
+      @if (summaryOpen()) {
+        <div class="gate" role="alertdialog" aria-modal="true" aria-labelledby="sum-title"><div class="gate-box wide">
+          <h2 id="sum-title">Test summary</h2>
+          <div class="table-wrap"><table class="summary"><thead><tr><th>Section</th><th>Questions</th><th>Answered</th><th>Not answered</th><th>Marked</th><th>Answered &amp; marked</th><th>Not visited</th></tr></thead>
+            <tbody>@for (r of summaryRows(); track r.name) { <tr><td>{{ r.name }}</td><td>{{ r.total }}</td><td>{{ r.answered }}</td><td>{{ r['not-answered'] }}</td><td>{{ r.marked }}</td><td>{{ r['answered-marked'] }}</td><td>{{ r['not-visited'] }}</td></tr> }</tbody></table></div>
+          <p><strong>Are you sure you want to submit?</strong> You cannot change your answers after submitting. Only saved answers are counted.</p>
+          @if (submitAction.error()) { <p class="error" role="alert">{{ submitAction.error() }}</p> }
+          <div class="row"><button type="button" class="btn nav" (click)="summaryOpen.set(false)">No, go back</button>
+            <button type="button" class="btn save" [disabled]="submitAction.pending()" (click)="submitAction.run()">{{ submitAction.pending() ? 'Submitting…' : 'Yes, submit' }}</button></div>
+        </div></div>
+      }
+    </div>
+  }
+}

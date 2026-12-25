@@ -1,46 +1,63 @@
-# RankForge – Study Plan + Subjects & Syllabus + App Shell (implementation notes)
+# RankForge – implementation notes (state at 2026-12-20, all screens on the shared layer)
 
-## What changed
-Backend (plain JS, Express 5, Postgres): migrations 002/003, study-plan, syllabus and profile APIs, generic migration runner, 27 tests.
-Frontend (Angular 21): one authenticated shell (header, desktop sidebar, 4-tab bottom nav, hamburger drawer), `/learn` feature (Study plan, Subjects, Subject details), exam context (AP/TS), API client with CSRF + 401 handling, dashboard/workspace stripped of duplicate chrome.
+## Contents of this ZIP
+- `frontend/src/`  – complete Angular `src` folder (replace your `src/`)
+- `backend/`       – complete backend without `node_modules` and without `.env` (run `npm install`, create your own `.env` from `.env.example`, then `npm run db:migrate`)
+- `docs/`          – this file
 
-## Route map
-| Path | Component | Notes |
+## Route map (frontend)
+| Path | Screen | Data |
 |---|---|---|
-| `/`, `/auth/*` | landing, auth | public, prerendered |
+| `/`, `/auth/*` | Landing, auth | public, prerendered |
 | `/home` | Dashboard | **sample data**, banner shown |
-| `/learn` | LearnHomePage | live data from study-plan + syllabus APIs; sections load/fail independently |
-| `/learn/study-plan` | StudyPlanComponent | live API |
-| `/learn/subjects` | SubjectsPage | live API |
-| `/learn/subjects/:code` | SubjectDetailsPage | live API |
-| `/learn/topics/:id` | TopicDetailsPage | live API; status + prev/next; lesson notes/practice shown as "not available yet" |
-| practice, mock-tests, revision, analytics, achievements, notifications, profile, subscription, settings, help, feedback | WorkspacePage | honest placeholders |
-| `/study-plan`, `/subjects` | redirects to `/learn/...` | legacy |
+| `/learn` | Learning home | live (study-plan + syllabus APIs) |
+| `/learn/study-plan` | Study plan | live |
+| `/learn/subjects`, `/learn/subjects/:code` | Subjects, Subject details | live |
+| `/learn/topics/:id` | Topic details | live; notes/practice shown as "not available yet" |
+| `/practice` | Practice home | live syllabus + verified question counts; sessions not built |
+| `/mock-tests` | Mock tests home | live syllabus progress; tests not built |
+| `/profile` | Profile | real signed-in account (name, email, phone, verification) + exam |
+| `/settings` | Settings | real: change exam (AP/TS) via profile API |
+| `/help` | Help | static guidance with real links |
+| revision, analytics, achievements, notifications, subscription, feedback | Honest "not available yet" pages | no sample numbers, no do-nothing buttons |
+| `/study-plan`, `/subjects` | redirect to `/learn/...` | legacy |
+| anything else | 404 page | |
 
-## API
-`GET /api/v1/study-plan`, `PUT /goals`, `POST /missions/:id/start|complete`, `POST /bonus`;
-`GET /api/v1/syllabus/subjects`, `GET /subjects/:code`, `GET /topics/:id`, `PUT /topics/:id/progress`;
-`GET /api/v1/profile`, `PUT /profile/exam`. Server owns XP/level/streak; XP awards are idempotent.
+## Shared layer (`src/app/shared`, `src/app/core`)
+- Shell: `shared/layouts/authenticated-layout` (header, desktop sidebar, 4-tab bottom nav, drawer, toast host, offline banner)
+- Components: notice, page-header, status-pill, subject-badge, icon, progress-bar, feedback-states (loading / error / empty), toast host
+- Helpers: `core/utils/async-resource.ts` (`AsyncResource`, `AsyncAction`), `core/services/api-client.ts` (CSRF + typed calls), `core/errors/global-error-handler.ts`, `core/services/network-status.service.ts`, `shared/components/toast/toast.service.ts`
+- Rule of thumb: whole-screen load failure -> `<app-error-state>` with retry; inline problem -> `<app-notice>`; short confirmation -> `ToastService`.
 
-## Verification actually run
-- Backend `npm test` vs Postgres 16: 29/29 pass; migrations idempotent.
-- `ng build` production: success, 8 routes prerendered, no budget warnings.
-- `ng test`: 27/27 pass (includes Learning Home and Topic details specs).
-- Live browser (Chromium) with real backend at 320/390/768/1280: no horizontal overflow on /home, /learn/study-plan, /learn/subjects, /learn/subjects/math; drawer opens as dialog and closes on Escape; topic start→complete persists after reload. Only console errors: Google Fonts blocked by sandbox network.
-- Not done: Lighthouse/a11y audit, real-device testing, cross-browser (Firefox/Safari).
+## Backend API
+- Auth (existing) `/api/v1/auth/*`
+- `GET /api/v1/study-plan`, `PUT /goals`, `POST /missions/:id/start|complete`, `POST /bonus`
+- `GET /api/v1/syllabus/subjects`, `GET /subjects/:code`, `GET /topics/:id`, `PUT /topics/:id/progress`
+- `GET /api/v1/profile`, `PUT /profile/exam`
+- `GET /api/v1/practice/overview` (counts only; verified questions and demo questions are counted separately; never content or keys)
+- Question files live in `backend/content/questions/` (format, rules and commands in its README). `npm run questions:validate`, `npm run questions:import [-- --dry-run]`, `npm run questions:remove-demo`. `demo-questions.json` holds 30 clearly labelled DEMO questions (10 per subject, `source.kind: demo`); they are refused in production unless `--allow-demo`, and are never counted as verified content.
+- Migrations 002 study plan, 003 syllabus, 004 question bank, 005 demo question kind; `npm run db:migrate` applies new ones once each.
 
-## Deviations / limitations
-- Kept existing orange identity tokens, not the spec's purple suggestion.
-- Backend is JS, spec says TypeScript.
-- Syllabus/topics/chapters are a **starter seed**, not the official AP/TS syllabus. Replace before launch.
-- Mission completion is self-reported until practice sessions exist (bounded: 3/day, bonus cap 3/day).
-- Dashboard numbers are still hardcoded samples.
-- Cause of an intermittent `ctx.theme is not a function` in the full test run was not identified; making `theme` a prototype method fixed it.
-- Build check used a harness with font inlining disabled (sandbox has no internet); your own config is unchanged.
-- Run `npm run migrate` before starting the backend.
+## Verification that was actually run
+- Backend `npm test` on PostgreSQL 16: 48/48 pass (migrations applied twice, idempotent).
+- Frontend `ng test`: 51/51 pass. Production `ng build`: success, 8 routes prerendered, no budget warnings.
+- Live Chromium run against the real backend: all 18 routes (dashboard, learn x5, topic, practice, mock tests, 9 placeholders/account pages, 404) at 320, 390, 768 and 1280 px: no horizontal overflow, exactly one h1 per page, shell present, no stuck loading or error states, no console/page errors (Google Fonts requests were blocked by the sandbox network only). Offline banner and 404 page checked. Screenshots at 390 px were reviewed by eye for Subject details, Learn home, Settings.
+- Not done: Firefox/Safari, real devices, Lighthouse/accessibility audit, load testing.
+- Build check used a harness with font inlining off (sandbox has no internet); your `angular.json` is unchanged.
 
-## Security notes found in the backend you shared
-- A `.env` was inside the ZIP (removed from my copy). Rotate anything real in it.
-- Google sign-in linking can take over an unverified password account (pre-hijacking); only link when the email is verified on both sides.
-- OTP rate limit is per-IP only; add a per-phone limit.
-- `.env.example` DATABASE_URL has an unescaped `@` in the password; README mentions a missing docker-compose.yml.
+## Known limitations / deviations
+- Kept the existing orange identity tokens rather than the spec's purple suggestion.
+- Backend is plain JavaScript (as your original), not TypeScript as the spec says.
+- Syllabus chapters/topics are a **starter seed**, not the official AP/TS syllabus. Replace before launch.
+- Only 30 demo questions exist (simple, written for development; not exam material and not reviewed by a subject teacher). No real questions are loaded. Practice sessions, mock tests, results, revision, analytics, achievements, notifications, profile, subscription, settings, help and feedback are not built (placeholders say so).
+- Mission completion is self-reported until practice sessions exist (bounded: 3 per day, bonus cap 3 per day).
+- Dashboard still shows hardcoded sample numbers (labelled "Preview data"). Study plan and Dashboard use the shared notice but keep their older internal layout; the Study plan stylesheet (~1,500 lines) still contains unused rules from its former standalone page.
+- Profile cannot edit name/email/phone; settings has only the exam choice; feedback cannot be sent (no endpoint). The old placeholder pages showed sample analytics numbers and buttons that did nothing; those were removed.
+- Toasts exist only inside the signed-in shell.
+- One test (`theme is not a function`) failed only in full runs earlier; making `theme` a prototype method fixed it, root cause unidentified.
+
+## Security findings in the backend you shared
+- A `.env` was inside your ZIP (not included here). Rotate any real secrets it held.
+- Google sign-in linking can take over an unverified password account (pre-hijacking). Link only when the email is verified on both sides.
+- OTP rate limit is per IP only; add a per-phone limit.
+- `.env.example` DATABASE_URL has an unescaped `@` in the password; README mentions a `docker-compose.yml` that does not exist.

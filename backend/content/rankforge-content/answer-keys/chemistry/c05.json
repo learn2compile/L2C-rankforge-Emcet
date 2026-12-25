@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "C05",
+  "answerKeys": [
+    {
+      "questionId": "rf-chemistry-c05-q001",
+      "correctIndex": 2,
+      "explanation": "Molar mass of \\(\\text{H}_2\\text{O}=18\\ \\text{g mol}^{-1}\\), so \\(n=18/18=1\\) mol."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q002",
+      "correctIndex": 1,
+      "explanation": "\\(12+2(16)=44\\ \\text{g mol}^{-1}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q003",
+      "correctIndex": 1,
+      "explanation": "The Avogadro constant is \\(6.022\\times10^{23}\\ \\text{mol}^{-1}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q004",
+      "correctIndex": 2,
+      "explanation": "At \\(273\\ \\text{K}\\) and \\(1\\ \\text{atm}\\), \\(V_m=22.4\\ \\text{L mol}^{-1}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q005",
+      "correctIndex": 3,
+      "explanation": "Only \\(2\\text{H}_2+\\text{O}_2\\rightarrow2\\text{H}_2\\text{O}\\) has \\(4\\) H and \\(2\\) O atoms on each side."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q006",
+      "correctIndex": 0,
+      "explanation": "\\(n=\\dfrac{11}{44}=0.25\\) mol."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q007",
+      "correctIndex": 0,
+      "explanation": "Molar mass \\(=40\\ \\text{g mol}^{-1}\\); mass \\(=0.5\\times40=20\\ \\text{g}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q008",
+      "correctIndex": 1,
+      "explanation": "Moles: C \\(=40/12=3.33\\), H \\(=6.7/1=6.7\\), O \\(=53.3/16=3.33\\). Ratio \\(1:2:1\\), so \\(\\text{CH}_2\\text{O}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q009",
+      "correctIndex": 2,
+      "explanation": "\\(n=1.8/18=0.1\\) mol, so the molecules \\(=0.1\\times6.022\\times10^{23}=6.022\\times10^{22}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q010",
+      "correctIndex": 3,
+      "explanation": "\\(n=4/40=0.1\\) mol; \\(V=0.5\\ \\text{L}\\); \\(M=0.1/0.5=0.2\\ \\text{M}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q011",
+      "correctIndex": 0,
+      "explanation": "\\(\\text{C}+\\text{O}_2\\rightarrow\\text{CO}_2\\): \\(1\\) mol C (\\(12\\ \\text{g}\\)) gives \\(1\\) mol \\(\\text{CO}_2\\) (\\(44\\ \\text{g}\\))."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q012",
+      "correctIndex": 2,
+      "explanation": "\\(n(\\text{Mg})=2.4/24=0.1\\) mol gives \\(0.1\\) mol \\(\\text{H}_2\\), i.e. \\(0.1\\times22.4=2.24\\ \\text{L}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q013",
+      "correctIndex": 3,
+      "explanation": "\\(M_1V_1=M_2V_2\\Rightarrow M_2=\\dfrac{2\\times100}{500}=0.4\\ \\text{M}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q014",
+      "correctIndex": 1,
+      "explanation": "\\(\\dfrac{16}{18}\\times100=88.9\\%\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q015",
+      "correctIndex": 3,
+      "explanation": "\\(n=18/180=0.1\\) mol; mass of solvent \\(=0.5\\ \\text{kg}\\); molality \\(=0.1/0.5=0.2\\ \\text{mol kg}^{-1}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q016",
+      "correctIndex": 1,
+      "explanation": "\\(2\\) mol \\(\\text{H}_2\\) needs only \\(1\\) mol \\(\\text{O}_2\\), so \\(\\text{H}_2\\) is limiting and gives \\(2\\) mol \\(\\text{H}_2\\text{O}=36\\ \\text{g}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q017",
+      "correctIndex": 0,
+      "explanation": "Empirical mass \\(=14\\). \\(84/14=6\\), so the molecular formula is \\(6\\times\\text{CH}_2=\\text{C}_6\\text{H}_{12}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q018",
+      "correctIndex": 3,
+      "explanation": "Mass of C \\(=1.76\\times\\dfrac{12}{44}=0.48\\ \\text{g}\\). Percentage \\(=\\dfrac{0.48}{0.56}\\times100=85.7\\%\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q019",
+      "correctIndex": 2,
+      "explanation": "\\(40\\ \\text{g}\\) \\(\\text{NaOH}=1\\) mol, which needs \\(0.5\\) mol \\(\\text{H}_2\\text{SO}_4=0.5\\times98=49\\ \\text{g}\\)."
+    },
+    {
+      "questionId": "rf-chemistry-c05-q020",
+      "correctIndex": 0,
+      "explanation": "\\(n(\\text{KClO}_3)=0.1\\) mol gives \\(\\tfrac32\\times0.1=0.15\\) mol \\(\\text{O}_2=0.15\\times32=4.8\\ \\text{g}\\)."
+    }
+  ]
+}

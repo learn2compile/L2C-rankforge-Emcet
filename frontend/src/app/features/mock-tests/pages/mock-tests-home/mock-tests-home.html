@@ -1,36 +1,49 @@
 <div class="page">
-  <app-page-header eyebrow="Mock tests" title="Mock tests" description="Timed tests help you build exam stamina and find the gaps that practice alone can hide." />
+  <app-page-header eyebrow="Mock tests" title="Mock tests" description="Timed tests build exam stamina and show the gaps that practice alone can hide." />
 
-  <app-notice variant="pending" title="Mock tests are not available yet">
-    No test papers have been published, so you cannot start an attempt today. RankForge will not show sample tests, scores or rank estimates. When tests open, each one will say whether it is an official past paper or a RankForge practice test.
-  </app-notice>
-
-  <section class="coverage" aria-labelledby="coverage-title">
-    <h2 id="coverage-title" class="section-title">Get ready with the syllabus</h2>
-    @if (syllabus.overview(); as data) {
-      <div class="coverage-card">
-        <p class="coverage-value"><strong>{{ data.overall.progressPercent }}%</strong>
-          <span>{{ data.overall.topicsCompleted }} of {{ data.overall.topicsTotal }} topics completed</span></p>
-        <app-progress-bar [value]="data.overall.progressPercent" label="Overall syllabus progress" />
-        <div class="links">
-          <a routerLink="/learn/subjects">Continue your syllabus<app-icon name="chevron-right" /></a>
-          <a routerLink="/learn/study-plan">Open your study plan<app-icon name="chevron-right" /></a>
-        </div>
-      </div>
-    } @else if (syllabus.overviewError()) {
-      <app-error-state title="Could not load your progress" [message]="syllabus.overviewError()" (retry)="reload()" />
-    } @else {
-      <app-loading-state label="Loading your progress" [count]="1" />
-    }
-  </section>
-
-  <section aria-labelledby="planned-title">
-    <h2 id="planned-title" class="section-title">What mock tests will include</h2>
-    <ul class="planned">
-      @for (item of planned; track item.title) {
-        <li><div><h3>{{ item.title }}</h3><p>{{ item.description }}</p></div><app-status-pill>Planned</app-status-pill></li>
+  @switch (mocks.tests.status()) {
+    @case ('loading') { <app-loading-state label="Loading mock tests" [count]="2" /> }
+    @case ('error') { <app-error-state title="Could not load mock tests" [message]="mocks.tests.error()" (retry)="mocks.tests.reload()" /> }
+    @case ('ready') {
+      @if (mocks.tests.data()!.tests.length === 0) {
+        <app-empty-state title="No mock tests yet" message="No test papers have been published. RankForge will not show sample scores or rank estimates." />
+      } @else {
+        @if (mocks.tests.data()!.tests.some(t => t.usesDemoQuestions)) {
+          <app-notice variant="info" title="Demo tests">Tests marked "Demo" use RankForge development questions that no subject expert has reviewed. They are for trying the screens, not for judging your preparation.</app-notice>
+        }
+        <ul class="tests">
+          @for (t of mocks.tests.data()!.tests; track t.code) {
+            <li class="test">
+              <div class="top">
+                <h2>{{ t.title }}</h2>
+                <span class="pills">
+                  @if (t.usesDemoQuestions) { <app-status-pill variant="warning">Demo</app-status-pill> }
+                  @if (t.isOfficialPattern) { <app-status-pill variant="success">EAPCET paper pattern</app-status-pill> } @else { <app-status-pill>Not the official pattern</app-status-pill> }
+                </span>
+              </div>
+              @if (t.description) { <p class="desc">{{ t.description }}</p> }
+              <dl class="facts">
+                <div><dt>Questions</dt><dd>{{ t.totalQuestions }}</dd></div>
+                <div><dt>Time</dt><dd>{{ t.durationMinutes }} min</dd></div>
+                <div class="wide"><dt>Marking</dt><dd>{{ marking(t) }}</dd></div>
+              </dl>
+              <p class="sections">{{ t.sections.map(s => s.name + ' ' + s.questions).join(' · ') }}</p>
+              @if (t.lastResult; as last) {
+                <p class="last">Last score: <strong>{{ last.score }} / {{ last.maxScore }}</strong> · <a [routerLink]="['/mock-tests/attempts', last.attemptId]">Review</a></p>
+              }
+              @if (!t.startable) { <p class="unavailable" role="status">{{ t.unavailableReason }}</p> }
+              <div class="actions">
+                @if (t.openAttempt; as open) {
+                  <a class="btn primary" [routerLink]="['/exam', open.id]">Resume exam</a>
+                } @else if (t.startable) {
+                  <a class="btn primary" [routerLink]="['/mock-tests', t.code]">View and start</a>
+                }
+              </div>
+            </li>
+          }
+        </ul>
+        <p class="history-link"><a routerLink="/mock-tests/attempts">Your mock test history</a></p>
       }
-    </ul>
-    <p class="fine-print">The paper pattern and marking will follow the official format for your exam year, and will be confirmed before the first test is published.</p>
-  </section>
+    }
+  }
 </div>

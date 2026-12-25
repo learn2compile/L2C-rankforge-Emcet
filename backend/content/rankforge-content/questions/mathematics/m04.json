@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "MATHEMATICS",
+  "chapter": {
+    "id": "M04",
+    "name": "Complex Numbers"
+  },
+  "questions": [
+    {
+      "id": "rf-mathematics-m04-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Powers of i",
+      "text": "The value of \\(i^{25}\\) is",
+      "options": [
+        "\\(-1\\)",
+        "\\(i\\)",
+        "\\(-i\\)",
+        "\\(1\\)"
+      ],
+      "topic": "Algebra of Complex Numbers",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Conjugate of a complex number",
+      "text": "The conjugate of \\(3-4i\\) is",
+      "options": [
+        "\\(-3+4i\\)",
+        "\\(-3-4i\\)",
+        "\\(4-3i\\)",
+        "\\(3+4i\\)"
+      ],
+      "topic": "Modulus, Conjugate and Argument",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Modulus of a complex number",
+      "text": "The modulus of \\(3+4i\\) is",
+      "options": [
+        "\\(7\\)",
+        "\\(\\sqrt{7}\\)",
+        "\\(5\\)",
+        "\\(25\\)"
+      ],
+      "topic": "Modulus, Conjugate and Argument",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Product of complex numbers",
+      "text": "The real part of \\((2+3i)(1-i)\\) is",
+      "options": [
+        "\\(5\\)",
+        "\\(-1\\)",
+        "\\(2\\)",
+        "\\(1\\)"
+      ],
+      "topic": "Algebra of Complex Numbers",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Sum of consecutive powers of i",
+      "text": "The value of \\(i+i^2+i^3+i^4\\) is",
+      "options": [
+        "\\(1\\)",
+        "\\(-1\\)",
+        "\\(i\\)",
+        "\\(0\\)"
+      ],
+      "topic": "Algebra of Complex Numbers",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Higher power of 1+i",
+      "text": "The value of \\((1+i)^8\\) is",
+      "options": [
+        "\\(8\\)",
+        "\\(16i\\)",
+        "\\(16\\)",
+        "\\(-16\\)"
+      ],
+      "topic": "Algebra of Complex Numbers",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Quotient of complex numbers",
+      "text": "The value of \\(\\dfrac{1+i}{1-i}\\) is",
+      "options": [
+        "\\(-i\\)",
+        "\\(i\\)",
+        "\\(1\\)",
+        "\\(-1\\)"
+      ],
+      "topic": "Algebra of Complex Numbers",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Principal argument",
+      "text": "The principal argument of \\(1+i\\sqrt3\\) is",
+      "options": [
+        "\\(\\dfrac{\\pi}{3}\\)",
+        "\\(\\dfrac{\\pi}{6}\\)",
+        "\\(\\dfrac{2\\pi}{3}\\)",
+        "\\(\\dfrac{\\pi}{4}\\)"
+      ],
+      "topic": "Modulus, Conjugate and Argument",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Solving a complex equation",
+      "text": "If \\(x+iy=\\dfrac{4+i}{2-3i}\\) with \\(x,y\\) real, then \\(13(x+y)\\) equals",
+      "options": [
+        "\\(5\\)",
+        "\\(19\\)",
+        "\\(14\\)",
+        "\\(9\\)"
+      ],
+      "topic": "Algebra of Complex Numbers",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Square root of a complex number",
+      "text": "A square root of \\(-5+12i\\) is",
+      "options": [
+        "\\(3+2i\\)",
+        "\\(2-3i\\)",
+        "\\(1+6i\\)",
+        "\\(2+3i\\)"
+      ],
+      "topic": "Roots of Complex Numbers and Unity",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "numerical"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Locus from equal distances",
+      "text": "The locus of \\(z\\) satisfying \\(|z-1|=|z+1|\\) is",
+      "options": [
+        "the real axis",
+        "a circle of radius 1",
+        "the line \\(y=x\\)",
+        "the imaginary axis"
+      ],
+      "topic": "Locus in the Argand Plane",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Powers of the cube root of unity",
+      "text": "If \\(\\omega\\) is a non-real cube root of unity, then \\(\\omega^{100}+\\omega^{200}+\\omega^{300}\\) equals",
+      "options": [
+        "\\(0\\)",
+        "\\(1\\)",
+        "\\(3\\)",
+        "\\(\\omega\\)"
+      ],
+      "topic": "Roots of Complex Numbers and Unity",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Identity with cube roots of unity",
+      "text": "If \\(\\omega\\) is a non-real cube root of unity, then \\((1+\\omega)^3+(1+\\omega^2)^3\\) equals",
+      "options": [
+        "\\(2\\)",
+        "\\(0\\)",
+        "\\(-1\\)",
+        "\\(-2\\)"
+      ],
+      "topic": "Roots of Complex Numbers and Unity",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Argument in the third quadrant",
+      "text": "The principal argument of \\(-1-i\\) is",
+      "options": [
+        "\\(\\dfrac{3\\pi}{4}\\)",
+        "\\(-\\dfrac{\\pi}{4}\\)",
+        "\\(-\\dfrac{3\\pi}{4}\\)",
+        "\\(\\dfrac{\\pi}{4}\\)"
+      ],
+      "topic": "Modulus, Conjugate and Argument",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "misconception"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Using z + 1/z",
+      "text": "If \\(z+\\dfrac1z=1\\), then \\(z^3+\\dfrac1{z^3}\\) equals",
+      "options": [
+        "\\(-2\\)",
+        "\\(2\\)",
+        "\\(0\\)",
+        "\\(1\\)"
+      ],
+      "topic": "Roots of Complex Numbers and Unity",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Purely imaginary quotient",
+      "text": "If \\(|z|=1\\) and \\(z\\neq-1\\), then \\(\\dfrac{z-1}{z+1}\\) is",
+      "options": [
+        "purely real and positive",
+        "purely imaginary",
+        "purely real and negative",
+        "of modulus 2"
+      ],
+      "topic": "Modulus, Conjugate and Argument",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Smallest power giving a real number",
+      "text": "The least positive integer \\(n\\) for which \\((\\sqrt3+i)^n\\) is real is",
+      "options": [
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(6\\)",
+        "\\(12\\)"
+      ],
+      "topic": "Modulus, Conjugate and Argument",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Long sum of powers of i",
+      "text": "The value of \\(i+i^2+i^3+\\cdots+i^{2026}\\) is",
+      "options": [
+        "\\(-1+i\\)",
+        "\\(0\\)",
+        "\\(i\\)",
+        "\\(-1\\)"
+      ],
+      "topic": "Algebra of Complex Numbers",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Product of roots of unity",
+      "text": "The product of all the sixth roots of unity is",
+      "options": [
+        "\\(1\\)",
+        "\\(0\\)",
+        "\\(-1\\)",
+        "\\(i\\)"
+      ],
+      "topic": "Roots of Complex Numbers and Unity",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m04-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Greatest modulus on a disc",
+      "text": "If \\(|z-4i|\\le3\\), the greatest value of \\(|z|\\) is",
+      "options": [
+        "\\(5\\)",
+        "\\(7\\)",
+        "\\(4\\)",
+        "\\(3\\)"
+      ],
+      "topic": "Locus in the Argand Plane",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    }
+  ]
+}

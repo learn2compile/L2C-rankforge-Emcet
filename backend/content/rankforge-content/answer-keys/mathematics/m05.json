@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "chapterId": "M05",
+  "answerKeys": [
+    {
+      "questionId": "rf-mathematics-m05-q001",
+      "correctIndex": 3,
+      "explanation": "\\(D=b^2-4ac=25-24=1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q002",
+      "correctIndex": 1,
+      "explanation": "\\(x^2-5x+6=(x-2)(x-3)\\), so the roots are \\(2\\) and \\(3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q003",
+      "correctIndex": 2,
+      "explanation": "For \\(ax^2+bx+c=0\\) the sum of roots is \\(-b/a=7/2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q004",
+      "correctIndex": 3,
+      "explanation": "The product of roots is \\(c/a=3/2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q005",
+      "correctIndex": 0,
+      "explanation": "Equal roots need \\(D=0\\): \\(16-4k=0\\Rightarrow k=4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q006",
+      "correctIndex": 1,
+      "explanation": "\\(\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=9-2=7\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q007",
+      "correctIndex": 2,
+      "explanation": "Sum of roots \\(=-1\\), product \\(=-6\\), so the equation is \\(x^2-(-1)x+(-6)=x^2+x-6=0\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q008",
+      "correctIndex": 1,
+      "explanation": "Real roots need \\(m^2-16\\ge0\\), i.e. \\(m\\le-4\\) or \\(m\\ge4\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q009",
+      "correctIndex": 3,
+      "explanation": "\\((x-2)(x-3)<0\\) holds strictly between the roots, so \\(x\\in(2,3)\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q010",
+      "correctIndex": 2,
+      "explanation": "\\(x^2-6x+11=(x-3)^2+2\\ge2\\), with equality at \\(x=3\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q011",
+      "correctIndex": 2,
+      "explanation": "\\(\\dfrac1\\alpha+\\dfrac1\\beta=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=\\dfrac{5/2}{1/2}=5\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q012",
+      "correctIndex": 0,
+      "explanation": "\\(\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)=27-9=18\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q013",
+      "correctIndex": 3,
+      "explanation": "Putting \\(x=4\\): \\(16+4p+12=0\\Rightarrow p=-7\\). Equal roots need \\(p^2=4q\\Rightarrow q=\\dfrac{49}{4}\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q014",
+      "correctIndex": 2,
+      "explanation": "Let \\(t=|x|\\): \\(t^2-3t+2=0\\Rightarrow t=1,2\\). Each positive value gives two solutions \\(x=\\pm t\\), so there are \\(4\\) solutions."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q015",
+      "correctIndex": 1,
+      "explanation": "\\(\\sum\\alpha=6,\\ \\sum\\alpha\\beta=11\\), so \\(\\sum\\alpha^2=36-2(11)=14\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q016",
+      "correctIndex": 1,
+      "explanation": "\\(\\sum\\alpha=2,\\ \\sum\\alpha\\beta=1\\), so \\(\\sum\\alpha^2=4-2(1)=2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q017",
+      "correctIndex": 0,
+      "explanation": "The sign changes at \\(1,2,3\\). For \\(x>3\\) the product is positive; it is negative on \\((2,3)\\), positive on \\((1,2)\\) and negative for \\(x<1\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q018",
+      "correctIndex": 3,
+      "explanation": "We need \\(k>0\\) and \\(D=16-4k^2<0\\Rightarrow k^2>4\\). Together these give \\(k>2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q019",
+      "correctIndex": 0,
+      "explanation": "\\(5-4x-x^2=9-(x+2)^2\\le9\\), with maximum \\(9\\) at \\(x=-2\\)."
+    },
+    {
+      "questionId": "rf-mathematics-m05-q020",
+      "correctIndex": 0,
+      "explanation": "\\((\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta=p^2-4q\\). If the roots differ by 1, then \\(p^2-4q=1\\)."
+    }
+  ]
+}

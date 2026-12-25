@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "MATHEMATICS",
+  "chapter": {
+    "id": "M06",
+    "name": "Permutations and Combinations"
+  },
+  "questions": [
+    {
+      "id": "rf-mathematics-m06-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Factorial",
+      "text": "The value of \\(5!\\) is",
+      "options": [
+        "\\(24\\)",
+        "\\(60\\)",
+        "\\(120\\)",
+        "\\(720\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Permutations of r objects",
+      "text": "The value of \\({}^6P_2\\) is",
+      "options": [
+        "\\(15\\)",
+        "\\(12\\)",
+        "\\(36\\)",
+        "\\(30\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Combinations of r objects",
+      "text": "The value of \\({}^7C_3\\) is",
+      "options": [
+        "\\(210\\)",
+        "\\(21\\)",
+        "\\(35\\)",
+        "\\(70\\)"
+      ],
+      "topic": "Combinations",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Symmetry of combinations",
+      "text": "The value of \\({}^{10}C_8\\) is",
+      "options": [
+        "\\(45\\)",
+        "\\(90\\)",
+        "\\(10\\)",
+        "\\(80\\)"
+      ],
+      "topic": "Combinations",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Arrangement of distinct letters",
+      "text": "The number of arrangements of all the letters of the word CAT is",
+      "options": [
+        "\\(3\\)",
+        "\\(6\\)",
+        "\\(9\\)",
+        "\\(8\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "direct"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Arrangements with repeated letters",
+      "text": "The number of distinct arrangements of the letters of the word LEVEL is",
+      "options": [
+        "\\(120\\)",
+        "\\(30\\)",
+        "\\(60\\)",
+        "\\(15\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Numbers without repetition",
+      "text": "The number of 4-digit numbers that can be formed from the digits \\(1,2,3,4,5\\) without repetition is",
+      "options": [
+        "\\(120\\)",
+        "\\(625\\)",
+        "\\(24\\)",
+        "\\(5\\cdot4\\cdot3=60\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Selection with a condition",
+      "text": "A committee of 3 is chosen from 5 men and 4 women. The number of committees with at least one woman is",
+      "options": [
+        "\\(74\\)",
+        "\\(84\\)",
+        "\\(10\\)",
+        "\\(64\\)"
+      ],
+      "topic": "Distribution and Selection",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Circular arrangement",
+      "text": "The number of ways 6 people can sit around a circular table is",
+      "options": [
+        "\\(720\\)",
+        "\\(60\\)",
+        "\\(24\\)",
+        "\\(120\\)"
+      ],
+      "topic": "Circular and Restricted Permutations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Diagonals of a polygon",
+      "text": "The number of diagonals of a decagon (10 sides) is",
+      "options": [
+        "\\(45\\)",
+        "\\(40\\)",
+        "\\(30\\)",
+        "\\(35\\)"
+      ],
+      "topic": "Combinations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Finding n from a permutation value",
+      "text": "If \\({}^nP_2=56\\), then \\(n\\) equals",
+      "options": [
+        "\\(7\\)",
+        "\\(9\\)",
+        "\\(14\\)",
+        "\\(8\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Finding n from combinations",
+      "text": "If \\({}^nC_2={}^nC_5\\), then \\(n\\) equals",
+      "options": [
+        "\\(10\\)",
+        "\\(7\\)",
+        "\\(3\\)",
+        "\\(5\\)"
+      ],
+      "topic": "Combinations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Large arrangement with repeats",
+      "text": "The number of arrangements of the letters of the word MATHEMATICS is",
+      "options": [
+        "\\(39916800\\)",
+        "\\(4989600\\)",
+        "\\(19958400\\)",
+        "\\(9979200\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Triangles from points",
+      "text": "The number of triangles formed by 12 points in a plane, no three being collinear, is",
+      "options": [
+        "\\(220\\)",
+        "\\(1320\\)",
+        "\\(66\\)",
+        "\\(440\\)"
+      ],
+      "topic": "Combinations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Vowels together",
+      "text": "The number of arrangements of the letters of EQUATION in which all the vowels come together is",
+      "options": [
+        "\\(720\\)",
+        "\\(5040\\)",
+        "\\(2880\\)",
+        "\\(14400\\)"
+      ],
+      "topic": "Circular and Restricted Permutations",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Counting numbers divisible by 5",
+      "text": "The number of 5-digit numbers divisible by 5 that have no repeated digit is",
+      "options": [
+        "\\(3024\\)",
+        "\\(6048\\)",
+        "\\(5712\\)",
+        "\\(2688\\)"
+      ],
+      "topic": "Fundamental Principle and Permutations",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Non-negative integer solutions",
+      "text": "The number of non-negative integer solutions of \\(x+y+z=10\\) is",
+      "options": [
+        "\\(120\\)",
+        "\\(36\\)",
+        "\\(66\\)",
+        "\\(220\\)"
+      ],
+      "topic": "Distribution and Selection",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Dividing distinct objects",
+      "text": "The number of ways 6 distinct books can be divided between two students A and B so that each receives 3 books is",
+      "options": [
+        "\\(10\\)",
+        "\\(20\\)",
+        "\\(40\\)",
+        "\\(720\\)"
+      ],
+      "topic": "Distribution and Selection",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Non-adjacent seating",
+      "text": "5 boys and 3 girls sit in a row so that no two girls sit together. The number of arrangements is",
+      "options": [
+        "\\(14400\\)",
+        "\\(4320\\)",
+        "\\(720\\)",
+        "\\(40320\\)"
+      ],
+      "topic": "Circular and Restricted Permutations",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-mathematics-m06-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Rectangles on a chessboard",
+      "text": "The number of rectangles (of all sizes) on an \\(8\\times8\\) chessboard is",
+      "options": [
+        "\\(204\\)",
+        "\\(64\\)",
+        "\\(784\\)",
+        "\\(1296\\)"
+      ],
+      "topic": "Combinations",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "note": "Chapter list and mapping are PROVISIONAL. No official APSCHE/TSCHE syllabus document was verified. Only chapters with status ACTIVE have questions.",
+  "chapters": [
+    {
+      "id": "M01",
+      "subject": "MATHEMATICS",
+      "code": "M01",
+      "name": "Functions",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 1,
+      "status": "PLANNED",
+      "topics": [
+        "Types of Functions",
+        "Composition and Inverse"
+      ]
+    },
+    {
+      "id": "M02",
+      "subject": "MATHEMATICS",
+      "code": "M02",
+      "name": "Mathematical Induction",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 2,
+      "status": "PLANNED",
+      "topics": [
+        "Principle of Induction"
+      ]
+    },
+    {
+      "id": "M03",
+      "subject": "MATHEMATICS",
+      "code": "M03",
+      "name": "Matrices and Determinants",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 3,
+      "status": "PLANNED",
+      "topics": [
+        "Matrix Algebra",
+        "Determinants",
+        "Inverse and Linear Systems"
+      ]
+    },
+    {
+      "id": "M04",
+      "subject": "MATHEMATICS",
+      "code": "M04",
+      "name": "Complex Numbers",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 4,
+      "status": "ACTIVE",
+      "topics": [
+        "Algebra of Complex Numbers",
+        "Modulus, Conjugate and Argument",
+        "Roots of Complex Numbers and Unity",
+        "Locus in the Argand Plane"
+      ]
+    },
+    {
+      "id": "M05",
+      "subject": "MATHEMATICS",
+      "code": "M05",
+      "name": "Quadratic Expressions and Theory of Equations",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 5,
+      "status": "ACTIVE",
+      "topics": [
+        "Roots and Discriminant",
+        "Sum and Product of Roots",
+        "Quadratic Inequalities",
+        "Theory of Equations"
+      ]
+    },
+    {
+      "id": "M06",
+      "subject": "MATHEMATICS",
+      "code": "M06",
+      "name": "Permutations and Combinations",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 6,
+      "status": "ACTIVE",
+      "topics": [
+        "Fundamental Principle and Permutations",
+        "Circular and Restricted Permutations",
+        "Combinations",
+        "Distribution and Selection"
+      ]
+    },
+    {
+      "id": "M07",
+      "subject": "MATHEMATICS",
+      "code": "M07",
+      "name": "Binomial Theorem",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 7,
+      "status": "PLANNED",
+      "topics": [
+        "Binomial Expansion",
+        "General and Middle Terms"
+      ]
+    },
+    {
+      "id": "M08",
+      "subject": "MATHEMATICS",
+      "code": "M08",
+      "name": "Partial Fractions",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 8,
+      "status": "PLANNED",
+      "topics": [
+        "Resolving into Partial Fractions"
+      ]
+    },
+    {
+      "id": "M09",
+      "subject": "MATHEMATICS",
+      "code": "M09",
+      "name": "Trigonometric Ratios and Identities",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 9,
+      "status": "PLANNED",
+      "topics": [
+        "Ratios and Transformations",
+        "Multiple and Sub-multiple Angles"
+      ]
+    },
+    {
+      "id": "M10",
+      "subject": "MATHEMATICS",
+      "code": "M10",
+      "name": "Trigonometric Equations",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 10,
+      "status": "PLANNED",
+      "topics": [
+        "General Solutions"
+      ]
+    },
+    {
+      "id": "M11",
+      "subject": "MATHEMATICS",
+      "code": "M11",
+      "name": "Inverse Trigonometric Functions",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 11,
+      "status": "PLANNED",
+      "topics": [
+        "Principal Values and Identities"
+      ]
+    },
+    {
+      "id": "M12",
+      "subject": "MATHEMATICS",
+      "code": "M12",
+      "name": "Properties of Triangles",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 12,
+      "status": "PLANNED",
+      "topics": [
+        "Sine and Cosine Rules",
+        "Circles Related to a Triangle"
+      ]
+    },
+    {
+      "id": "M13",
+      "subject": "MATHEMATICS",
+      "code": "M13",
+      "name": "Vector Algebra",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 13,
+      "status": "PLANNED",
+      "topics": [
+        "Vector Operations",
+        "Dot and Cross Products"
+      ]
+    },
+    {
+      "id": "M14",
+      "subject": "MATHEMATICS",
+      "code": "M14",
+      "name": "Straight Lines",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 14,
+      "status": "PLANNED",
+      "topics": [
+        "Equations of Lines",
+        "Distance and Angle"
+      ]
+    },
+    {
+      "id": "M15",
+      "subject": "MATHEMATICS",
+      "code": "M15",
+      "name": "Circles",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 15,
+      "status": "PLANNED",
+      "topics": [
+        "Equation of a Circle",
+        "Tangents and Normals"
+      ]
+    },
+    {
+      "id": "M16",
+      "subject": "MATHEMATICS",
+      "code": "M16",
+      "name": "Conic Sections",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 16,
+      "status": "PLANNED",
+      "topics": [
+        "Parabola",
+        "Ellipse",
+        "Hyperbola"
+      ]
+    },
+    {
+      "id": "M17",
+      "subject": "MATHEMATICS",
+      "code": "M17",
+      "name": "Three-Dimensional Geometry",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 17,
+      "status": "PLANNED",
+      "topics": [
+        "Direction Cosines and Planes"
+      ]
+    },
+    {
+      "id": "M18",
+      "subject": "MATHEMATICS",
+      "code": "M18",
+      "name": "Limits and Continuity",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 18,
+      "status": "PLANNED",
+      "topics": [
+        "Limits",
+        "Continuity"
+      ]
+    },
+    {
+      "id": "M19",
+      "subject": "MATHEMATICS",
+      "code": "M19",
+      "name": "Differentiation",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 19,
+      "status": "ACTIVE",
+      "topics": [
+        "Basic Derivatives",
+        "Product, Quotient and Chain Rules",
+        "Implicit and Parametric Differentiation",
+        "Higher Order and Special Cases"
+      ]
+    },
+    {
+      "id": "M20",
+      "subject": "MATHEMATICS",
+      "code": "M20",
+      "name": "Applications of Derivatives",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 20,
+      "status": "PLANNED",
+      "topics": [
+        "Tangents, Normals and Monotonicity",
+        "Maxima and Minima"
+      ]
+    },
+    {
+      "id": "M21",
+      "subject": "MATHEMATICS",
+      "code": "M21",
+      "name": "Integration",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 21,
+      "status": "PLANNED",
+      "topics": [
+        "Standard Integrals",
+        "Methods of Integration"
+      ]
+    },
+    {
+      "id": "M22",
+      "subject": "MATHEMATICS",
+      "code": "M22",
+      "name": "Definite Integrals",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 22,
+      "status": "PLANNED",
+      "topics": [
+        "Properties and Area"
+      ]
+    },
+    {
+      "id": "M23",
+      "subject": "MATHEMATICS",
+      "code": "M23",
+      "name": "Differential Equations",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 23,
+      "status": "PLANNED",
+      "topics": [
+        "Order, Degree and Solutions"
+      ]
+    },
+    {
+      "id": "M24",
+      "subject": "MATHEMATICS",
+      "code": "M24",
+      "name": "Probability",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 24,
+      "status": "PLANNED",
+      "topics": [
+        "Conditional Probability",
+        "Random Variables and Distributions"
+      ]
+    },
+    {
+      "id": "M25",
+      "subject": "MATHEMATICS",
+      "code": "M25",
+      "name": "Statistics",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 25,
+      "status": "PLANNED",
+      "topics": [
+        "Measures of Dispersion"
+      ]
+    },
+    {
+      "id": "P01",
+      "subject": "PHYSICS",
+      "code": "P01",
+      "name": "Units and Measurements",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 1,
+      "status": "PLANNED",
+      "topics": [
+        "Units and Dimensions",
+        "Errors"
+      ]
+    },
+    {
+      "id": "P02",
+      "subject": "PHYSICS",
+      "code": "P02",
+      "name": "Motion in a Straight Line",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 2,
+      "status": "ACTIVE",
+      "topics": [
+        "Speed, Velocity and Acceleration",
+        "Equations of Uniformly Accelerated Motion",
+        "Free Fall and Vertical Motion",
+        "Motion Graphs and Calculus Methods"
+      ]
+    },
+    {
+      "id": "P03",
+      "subject": "PHYSICS",
+      "code": "P03",
+      "name": "Motion in a Plane",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 3,
+      "status": "PLANNED",
+      "topics": [
+        "Projectile Motion",
+        "Relative Motion"
+      ]
+    },
+    {
+      "id": "P04",
+      "subject": "PHYSICS",
+      "code": "P04",
+      "name": "Laws of Motion",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 4,
+      "status": "ACTIVE",
+      "topics": [
+        "Newton's Laws and Force",
+        "Momentum and Impulse",
+        "Friction",
+        "Connected Bodies and Lifts"
+      ]
+    },
+    {
+      "id": "P05",
+      "subject": "PHYSICS",
+      "code": "P05",
+      "name": "Work, Energy and Power",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 5,
+      "status": "ACTIVE",
+      "topics": [
+        "Work and Power",
+        "Kinetic and Potential Energy",
+        "Conservation of Energy",
+        "Collisions"
+      ]
+    },
+    {
+      "id": "P06",
+      "subject": "PHYSICS",
+      "code": "P06",
+      "name": "Rotational Motion",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 6,
+      "status": "PLANNED",
+      "topics": [
+        "Moment of Inertia and Torque",
+        "Angular Momentum"
+      ]
+    },
+    {
+      "id": "P07",
+      "subject": "PHYSICS",
+      "code": "P07",
+      "name": "Gravitation",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 7,
+      "status": "PLANNED",
+      "topics": [
+        "Gravitational Field and Orbits"
+      ]
+    },
+    {
+      "id": "P08",
+      "subject": "PHYSICS",
+      "code": "P08",
+      "name": "Mechanical Properties of Solids and Fluids",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 8,
+      "status": "PLANNED",
+      "topics": [
+        "Elasticity",
+        "Fluid Mechanics"
+      ]
+    },
+    {
+      "id": "P09",
+      "subject": "PHYSICS",
+      "code": "P09",
+      "name": "Thermal Properties of Matter",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 9,
+      "status": "PLANNED",
+      "topics": [
+        "Heat Transfer",
+        "Calorimetry"
+      ]
+    },
+    {
+      "id": "P10",
+      "subject": "PHYSICS",
+      "code": "P10",
+      "name": "Thermodynamics",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 10,
+      "status": "PLANNED",
+      "topics": [
+        "Laws of Thermodynamics"
+      ]
+    },
+    {
+      "id": "P11",
+      "subject": "PHYSICS",
+      "code": "P11",
+      "name": "Kinetic Theory",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 11,
+      "status": "PLANNED",
+      "topics": [
+        "Gas Laws and Molecular Speeds"
+      ]
+    },
+    {
+      "id": "P12",
+      "subject": "PHYSICS",
+      "code": "P12",
+      "name": "Oscillations",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 12,
+      "status": "PLANNED",
+      "topics": [
+        "Simple Harmonic Motion"
+      ]
+    },
+    {
+      "id": "P13",
+      "subject": "PHYSICS",
+      "code": "P13",
+      "name": "Waves",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 13,
+      "status": "PLANNED",
+      "topics": [
+        "Wave Motion",
+        "Sound Waves"
+      ]
+    },
+    {
+      "id": "P14",
+      "subject": "PHYSICS",
+      "code": "P14",
+      "name": "Ray Optics",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 14,
+      "status": "PLANNED",
+      "topics": [
+        "Reflection and Refraction",
+        "Optical Instruments"
+      ]
+    },
+    {
+      "id": "P15",
+      "subject": "PHYSICS",
+      "code": "P15",
+      "name": "Wave Optics",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 15,
+      "status": "PLANNED",
+      "topics": [
+        "Interference and Diffraction"
+      ]
+    },
+    {
+      "id": "P16",
+      "subject": "PHYSICS",
+      "code": "P16",
+      "name": "Electrostatics",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 16,
+      "status": "PLANNED",
+      "topics": [
+        "Electric Field and Potential",
+        "Capacitors"
+      ]
+    },
+    {
+      "id": "P17",
+      "subject": "PHYSICS",
+      "code": "P17",
+      "name": "Current Electricity",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 17,
+      "status": "ACTIVE",
+      "topics": [
+        "Ohm's Law and Resistance",
+        "Series and Parallel Combinations",
+        "EMF, Internal Resistance and Kirchhoff's Rules",
+        "Electrical Power and Heating"
+      ]
+    },
+    {
+      "id": "P18",
+      "subject": "PHYSICS",
+      "code": "P18",
+      "name": "Magnetic Effects of Current",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 18,
+      "status": "PLANNED",
+      "topics": [
+        "Magnetic Fields and Forces"
+      ]
+    },
+    {
+      "id": "P19",
+      "subject": "PHYSICS",
+      "code": "P19",
+      "name": "Electromagnetic Induction and Alternating Current",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 19,
+      "status": "PLANNED",
+      "topics": [
+        "Induction",
+        "AC Circuits"
+      ]
+    },
+    {
+      "id": "P20",
+      "subject": "PHYSICS",
+      "code": "P20",
+      "name": "Dual Nature of Radiation and Matter",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 20,
+      "status": "PLANNED",
+      "topics": [
+        "Photoelectric Effect"
+      ]
+    },
+    {
+      "id": "P21",
+      "subject": "PHYSICS",
+      "code": "P21",
+      "name": "Atoms and Nuclei",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 21,
+      "status": "PLANNED",
+      "topics": [
+        "Atomic Models",
+        "Nuclear Physics"
+      ]
+    },
+    {
+      "id": "P22",
+      "subject": "PHYSICS",
+      "code": "P22",
+      "name": "Semiconductor Devices",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 22,
+      "status": "PLANNED",
+      "topics": [
+        "Diodes and Transistors"
+      ]
+    },
+    {
+      "id": "C01",
+      "subject": "CHEMISTRY",
+      "code": "C01",
+      "name": "Atomic Structure",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 1,
+      "status": "ACTIVE",
+      "topics": [
+        "Subatomic Particles and Atomic Models",
+        "Bohr Model and Atomic Spectra",
+        "Quantum Numbers and Orbitals",
+        "Electronic Configuration"
+      ]
+    },
+    {
+      "id": "C02",
+      "subject": "CHEMISTRY",
+      "code": "C02",
+      "name": "Classification of Elements and Periodicity in Properties",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 2,
+      "status": "ACTIVE",
+      "topics": [
+        "Modern Periodic Law and Classification",
+        "Atomic and Ionic Radii",
+        "Ionisation Enthalpy and Electron Gain Enthalpy",
+        "Electronegativity and Chemical Behaviour"
+      ]
+    },
+    {
+      "id": "C03",
+      "subject": "CHEMISTRY",
+      "code": "C03",
+      "name": "Chemical Bonding and Molecular Structure",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 3,
+      "status": "PLANNED",
+      "topics": [
+        "Ionic and Covalent Bonding",
+        "Molecular Geometry"
+      ]
+    },
+    {
+      "id": "C04",
+      "subject": "CHEMISTRY",
+      "code": "C04",
+      "name": "States of Matter",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 4,
+      "status": "PLANNED",
+      "topics": [
+        "Gaseous State",
+        "Liquid State"
+      ]
+    },
+    {
+      "id": "C05",
+      "subject": "CHEMISTRY",
+      "code": "C05",
+      "name": "Stoichiometry",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 5,
+      "status": "ACTIVE",
+      "topics": [
+        "Mole Concept and Molar Mass",
+        "Empirical and Molecular Formulae",
+        "Balanced Equations and Limiting Reagent",
+        "Concentration of Solutions"
+      ]
+    },
+    {
+      "id": "C06",
+      "subject": "CHEMISTRY",
+      "code": "C06",
+      "name": "Thermodynamics",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 6,
+      "status": "PLANNED",
+      "topics": [
+        "First and Second Law"
+      ]
+    },
+    {
+      "id": "C07",
+      "subject": "CHEMISTRY",
+      "code": "C07",
+      "name": "Chemical Equilibrium and Acids-Bases",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 7,
+      "status": "ACTIVE",
+      "topics": [
+        "Law of Mass Action and Equilibrium Constants",
+        "Le Chatelier's Principle",
+        "pH and Ionic Equilibrium",
+        "Buffers and Solubility Equilibria"
+      ]
+    },
+    {
+      "id": "C08",
+      "subject": "CHEMISTRY",
+      "code": "C08",
+      "name": "Hydrogen and its Compounds",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 8,
+      "status": "PLANNED",
+      "topics": [
+        "Hydrogen",
+        "Water and Hydrogen Peroxide"
+      ]
+    },
+    {
+      "id": "C09",
+      "subject": "CHEMISTRY",
+      "code": "C09",
+      "name": "s-Block Elements",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 9,
+      "status": "PLANNED",
+      "topics": [
+        "Alkali Metals",
+        "Alkaline Earth Metals"
+      ]
+    },
+    {
+      "id": "C10",
+      "subject": "CHEMISTRY",
+      "code": "C10",
+      "name": "p-Block Elements (Groups 13 and 14)",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 10,
+      "status": "PLANNED",
+      "topics": [
+        "Boron Family",
+        "Carbon Family"
+      ]
+    },
+    {
+      "id": "C11",
+      "subject": "CHEMISTRY",
+      "code": "C11",
+      "name": "Environmental Chemistry",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 11,
+      "status": "PLANNED",
+      "topics": [
+        "Pollution"
+      ]
+    },
+    {
+      "id": "C12",
+      "subject": "CHEMISTRY",
+      "code": "C12",
+      "name": "Basic Principles of Organic Chemistry",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 12,
+      "status": "PLANNED",
+      "topics": [
+        "Nomenclature and Isomerism",
+        "Reaction Mechanisms"
+      ]
+    },
+    {
+      "id": "C13",
+      "subject": "CHEMISTRY",
+      "code": "C13",
+      "name": "Hydrocarbons",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 13,
+      "status": "PLANNED",
+      "topics": [
+        "Alkanes, Alkenes and Alkynes",
+        "Aromatic Hydrocarbons"
+      ]
+    },
+    {
+      "id": "C14",
+      "subject": "CHEMISTRY",
+      "code": "C14",
+      "name": "Solid State",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 14,
+      "status": "PLANNED",
+      "topics": [
+        "Crystal Lattices"
+      ]
+    },
+    {
+      "id": "C15",
+      "subject": "CHEMISTRY",
+      "code": "C15",
+      "name": "Solutions",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 15,
+      "status": "PLANNED",
+      "topics": [
+        "Colligative Properties"
+      ]
+    },
+    {
+      "id": "C16",
+      "subject": "CHEMISTRY",
+      "code": "C16",
+      "name": "Electrochemistry",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 16,
+      "status": "PLANNED",
+      "topics": [
+        "Cells and Conductance"
+      ]
+    },
+    {
+      "id": "C17",
+      "subject": "CHEMISTRY",
+      "code": "C17",
+      "name": "Chemical Kinetics",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 17,
+      "status": "PLANNED",
+      "topics": [
+        "Rate Laws"
+      ]
+    },
+    {
+      "id": "C18",
+      "subject": "CHEMISTRY",
+      "code": "C18",
+      "name": "Surface Chemistry",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 18,
+      "status": "PLANNED",
+      "topics": [
+        "Adsorption and Colloids"
+      ]
+    },
+    {
+      "id": "C19",
+      "subject": "CHEMISTRY",
+      "code": "C19",
+      "name": "General Principles of Metallurgy",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 19,
+      "status": "PLANNED",
+      "topics": [
+        "Extraction of Metals"
+      ]
+    },
+    {
+      "id": "C20",
+      "subject": "CHEMISTRY",
+      "code": "C20",
+      "name": "p-Block Elements (Groups 15 to 18)",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 20,
+      "status": "PLANNED",
+      "topics": [
+        "Nitrogen, Oxygen and Halogens"
+      ]
+    },
+    {
+      "id": "C21",
+      "subject": "CHEMISTRY",
+      "code": "C21",
+      "name": "d- and f-Block Elements",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 21,
+      "status": "PLANNED",
+      "topics": [
+        "Transition Elements"
+      ]
+    },
+    {
+      "id": "C22",
+      "subject": "CHEMISTRY",
+      "code": "C22",
+      "name": "Coordination Compounds",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 22,
+      "status": "PLANNED",
+      "topics": [
+        "Nomenclature and Bonding"
+      ]
+    },
+    {
+      "id": "C23",
+      "subject": "CHEMISTRY",
+      "code": "C23",
+      "name": "Haloalkanes and Haloarenes",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 23,
+      "status": "PLANNED",
+      "topics": [
+        "Substitution Reactions"
+      ]
+    },
+    {
+      "id": "C24",
+      "subject": "CHEMISTRY",
+      "code": "C24",
+      "name": "Alcohols, Phenols and Ethers",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 24,
+      "status": "PLANNED",
+      "topics": [
+        "Preparation and Properties"
+      ]
+    },
+    {
+      "id": "C25",
+      "subject": "CHEMISTRY",
+      "code": "C25",
+      "name": "Aldehydes, Ketones and Carboxylic Acids",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 25,
+      "status": "PLANNED",
+      "topics": [
+        "Carbonyl Chemistry"
+      ]
+    },
+    {
+      "id": "C26",
+      "subject": "CHEMISTRY",
+      "code": "C26",
+      "name": "Amines",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 26,
+      "status": "PLANNED",
+      "topics": [
+        "Amines"
+      ]
+    },
+    {
+      "id": "C27",
+      "subject": "CHEMISTRY",
+      "code": "C27",
+      "name": "Biomolecules",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 27,
+      "status": "PLANNED",
+      "topics": [
+        "Carbohydrates, Proteins and Nucleic Acids"
+      ]
+    },
+    {
+      "id": "C28",
+      "subject": "CHEMISTRY",
+      "code": "C28",
+      "name": "Polymers",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 28,
+      "status": "PLANNED",
+      "topics": [
+        "Types of Polymers"
+      ]
+    },
+    {
+      "id": "C29",
+      "subject": "CHEMISTRY",
+      "code": "C29",
+      "name": "Chemistry in Everyday Life",
+      "exam": [
+        "AP_EAPCET",
+        "TS_EAPCET"
+      ],
+      "syllabusVersion": "provisional-2026-secondary-sources",
+      "displayOrder": 29,
+      "status": "PLANNED",
+      "topics": [
+        "Drugs and Soaps"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "schemaVersion": "1.0",
+  "contentRelease": "rankforge-development-001",
+  "exam": [
+    "AP_EAPCET",
+    "TS_EAPCET"
+  ],
+  "subject": "PHYSICS",
+  "chapter": {
+    "id": "P05",
+    "name": "Work, Energy and Power"
+  },
+  "questions": [
+    {
+      "id": "rf-physics-p05-q001",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Work done by a force",
+      "text": "A force of \\(10\\ \\text{N}\\) moves a body \\(5\\ \\text{m}\\) in its own direction. The work done is",
+      "options": [
+        "\\(2\\ \\text{J}\\)",
+        "\\(15\\ \\text{J}\\)",
+        "\\(50\\ \\text{J}\\)",
+        "\\(0\\)"
+      ],
+      "topic": "Work and Power",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q002",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Kinetic energy",
+      "text": "The kinetic energy of a \\(2\\ \\text{kg}\\) body moving at \\(3\\ \\text{m/s}\\) is",
+      "options": [
+        "\\(18\\ \\text{J}\\)",
+        "\\(6\\ \\text{J}\\)",
+        "\\(9\\ \\text{J}\\)",
+        "\\(3\\ \\text{J}\\)"
+      ],
+      "topic": "Kinetic and Potential Energy",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q003",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Gravitational potential energy",
+      "text": "The potential energy of a \\(5\\ \\text{kg}\\) body at a height of \\(10\\ \\text{m}\\) (\\(g=10\\ \\text{m/s}^2\\)) is",
+      "options": [
+        "\\(50\\ \\text{J}\\)",
+        "\\(250\\ \\text{J}\\)",
+        "\\(500\\ \\text{J}\\)",
+        "\\(5000\\ \\text{J}\\)"
+      ],
+      "topic": "Kinetic and Potential Energy",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q004",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Power",
+      "text": "An engine does \\(600\\ \\text{J}\\) of work in \\(20\\ \\text{s}\\). Its power is",
+      "options": [
+        "\\(12000\\ \\text{W}\\)",
+        "\\(30\\ \\text{W}\\)",
+        "\\(3.3\\ \\text{W}\\)",
+        "\\(620\\ \\text{W}\\)"
+      ],
+      "topic": "Work and Power",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q005",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Unit of energy",
+      "text": "One joule is equal to",
+      "options": [
+        "\\(1\\ \\text{kg m s}^{-2}\\)",
+        "\\(1\\ \\text{kg m}^2\\text{s}^{-2}\\)",
+        "\\(1\\ \\text{kg m}^2\\text{s}^{-1}\\)",
+        "\\(1\\ \\text{kg m}^{-1}\\text{s}^{-2}\\)"
+      ],
+      "topic": "Work and Power",
+      "difficulty": "EASY",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "units"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q006",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Work at an angle",
+      "text": "A force of \\(10\\ \\text{N}\\) acting at \\(60^\\circ\\) to the displacement moves a body through \\(4\\ \\text{m}\\). The work done is",
+      "options": [
+        "\\(40\\ \\text{J}\\)",
+        "\\(34.6\\ \\text{J}\\)",
+        "\\(20\\ \\text{J}\\)",
+        "\\(5\\ \\text{J}\\)"
+      ],
+      "topic": "Work and Power",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q007",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Effect of doubling speed",
+      "text": "If the speed of a body is doubled, its kinetic energy becomes",
+      "options": [
+        "two times",
+        "half",
+        "unchanged",
+        "four times"
+      ],
+      "topic": "Kinetic and Potential Energy",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q008",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Speed after a fall",
+      "text": "A \\(2\\ \\text{kg}\\) body is dropped from a height of \\(20\\ \\text{m}\\) (\\(g=10\\ \\text{m/s}^2\\), no air resistance). Its speed on reaching the ground is",
+      "options": [
+        "\\(10\\ \\text{m/s}\\)",
+        "\\(20\\ \\text{m/s}\\)",
+        "\\(40\\ \\text{m/s}\\)",
+        "\\(14\\ \\text{m/s}\\)"
+      ],
+      "topic": "Conservation of Energy",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q009",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Work-energy theorem",
+      "text": "A \\(1000\\ \\text{kg}\\) car speeds up from \\(10\\ \\text{m/s}\\) to \\(20\\ \\text{m/s}\\). The work done by the net force is",
+      "options": [
+        "\\(5\\times10^4\\ \\text{J}\\)",
+        "\\(2\\times10^5\\ \\text{J}\\)",
+        "\\(1\\times10^5\\ \\text{J}\\)",
+        "\\(1.5\\times10^5\\ \\text{J}\\)"
+      ],
+      "topic": "Kinetic and Potential Energy",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "work-energy"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q010",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Energy stored in a spring",
+      "text": "A spring of force constant \\(200\\ \\text{N/m}\\) is compressed by \\(0.1\\ \\text{m}\\). The energy stored is",
+      "options": [
+        "\\(1\\ \\text{J}\\)",
+        "\\(2\\ \\text{J}\\)",
+        "\\(20\\ \\text{J}\\)",
+        "\\(10\\ \\text{J}\\)"
+      ],
+      "topic": "Kinetic and Potential Energy",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "formula-based"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q011",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Power of a lifting engine",
+      "text": "An engine lifts a \\(100\\ \\text{kg}\\) load at a constant speed of \\(2\\ \\text{m/s}\\) (\\(g=10\\ \\text{m/s}^2\\)). The power it delivers is",
+      "options": [
+        "\\(2000\\ \\text{W}\\)",
+        "\\(1000\\ \\text{W}\\)",
+        "\\(200\\ \\text{W}\\)",
+        "\\(500\\ \\text{W}\\)"
+      ],
+      "topic": "Work and Power",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q012",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Elastic collision of equal masses",
+      "text": "A body moving at \\(2\\ \\text{m/s}\\) collides head-on and elastically with an identical body at rest. The velocity of the first body after the collision is",
+      "options": [
+        "\\(2\\ \\text{m/s}\\)",
+        "\\(1\\ \\text{m/s}\\)",
+        "\\(-2\\ \\text{m/s}\\)",
+        "zero"
+      ],
+      "topic": "Collisions",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q013",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Perfectly inelastic collision",
+      "text": "A \\(2\\ \\text{kg}\\) body moving at \\(6\\ \\text{m/s}\\) collides with a \\(4\\ \\text{kg}\\) body at rest and they stick together. The common velocity is",
+      "options": [
+        "\\(2\\ \\text{m/s}\\)",
+        "\\(3\\ \\text{m/s}\\)",
+        "\\(4\\ \\text{m/s}\\)",
+        "\\(1\\ \\text{m/s}\\)"
+      ],
+      "topic": "Collisions",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q014",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Work done by gravity",
+      "text": "A \\(2\\ \\text{kg}\\) body falls through \\(5\\ \\text{m}\\) (\\(g=10\\ \\text{m/s}^2\\)). The work done by gravity is",
+      "options": [
+        "\\(100\\ \\text{J}\\)",
+        "\\(-100\\ \\text{J}\\)",
+        "\\(10\\ \\text{J}\\)",
+        "\\(50\\ \\text{J}\\)"
+      ],
+      "topic": "Work and Power",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "sign-convention"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q015",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Work to raise a body",
+      "text": "The minimum work needed to raise a \\(3\\ \\text{kg}\\) body slowly through \\(2\\ \\text{m}\\) (\\(g=10\\ \\text{m/s}^2\\)) is",
+      "options": [
+        "\\(6\\ \\text{J}\\)",
+        "\\(60\\ \\text{J}\\)",
+        "\\(30\\ \\text{J}\\)",
+        "\\(15\\ \\text{J}\\)"
+      ],
+      "topic": "Kinetic and Potential Energy",
+      "difficulty": "MEDIUM",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "application"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q016",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Energy lost in a collision",
+      "text": "In the perfectly inelastic collision of a \\(2\\ \\text{kg}\\) body at \\(6\\ \\text{m/s}\\) with a \\(4\\ \\text{kg}\\) body at rest, the kinetic energy lost is",
+      "options": [
+        "\\(12\\ \\text{J}\\)",
+        "\\(24\\ \\text{J}\\)",
+        "\\(36\\ \\text{J}\\)",
+        "\\(0\\)"
+      ],
+      "topic": "Collisions",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "multi-step",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q017",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Pendulum speed at the lowest point",
+      "text": "A pendulum bob is released from rest at a height of \\(0.8\\ \\text{m}\\) above its lowest point (\\(g=10\\ \\text{m/s}^2\\)). Its speed at the lowest point is",
+      "options": [
+        "\\(8\\ \\text{m/s}\\)",
+        "\\(2\\ \\text{m/s}\\)",
+        "\\(16\\ \\text{m/s}\\)",
+        "\\(4\\ \\text{m/s}\\)"
+      ],
+      "topic": "Conservation of Energy",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q018",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Work by a variable force",
+      "text": "A force \\(F=3x^2\\) (SI units) acts on a body along the \\(x\\)-axis. The work done in moving it from \\(x=0\\) to \\(x=2\\ \\text{m}\\) is",
+      "options": [
+        "\\(8\\ \\text{J}\\)",
+        "\\(12\\ \\text{J}\\)",
+        "\\(6\\ \\text{J}\\)",
+        "\\(24\\ \\text{J}\\)"
+      ],
+      "topic": "Work and Power",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "calculus",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q019",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Block on a smooth incline",
+      "text": "A \\(5\\ \\text{kg}\\) block slides from rest down a smooth incline of length \\(10\\ \\text{m}\\) inclined at \\(30^\\circ\\) (\\(g=10\\ \\text{m/s}^2\\)). Its speed at the bottom is",
+      "options": [
+        "\\(5\\ \\text{m/s}\\)",
+        "\\(20\\ \\text{m/s}\\)",
+        "\\(10\\ \\text{m/s}\\)",
+        "\\(14\\ \\text{m/s}\\)"
+      ],
+      "topic": "Conservation of Energy",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "conservation",
+        "higher-order"
+      ]
+    },
+    {
+      "id": "rf-physics-p05-q020",
+      "sourceId": null,
+      "type": "MCQ_SINGLE",
+      "name": "Coefficient of restitution from rebound",
+      "text": "A ball dropped from \\(10\\ \\text{m}\\) rebounds to a height of \\(6.4\\ \\text{m}\\). The coefficient of restitution is",
+      "options": [
+        "0.64",
+        "0.6",
+        "0.9",
+        "0.8"
+      ],
+      "topic": "Collisions",
+      "difficulty": "HARD",
+      "questionOrigin": "GENERATED",
+      "verificationStatus": "UNVERIFIED",
+      "contentStatus": "DEVELOPMENT",
+      "tags": [
+        "higher-order"
+      ]
+    }
+  ]
+}
